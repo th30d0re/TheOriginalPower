@@ -1,6 +1,7 @@
 import React from 'react';
 import {DefinitionCard, DrawLine, FitBox, KitSound, StageSceneFrame, StickFigure, useCue, useStageMs, type SceneProps} from '@stage';
 import {Copy, Panel, entered, frame} from './SceneUtils';
+import {BookExcerpt} from '../book/BookExcerpt';
 
 export function WorkingDefinition({segment}:SceneProps){
   const ms=useStageMs();
@@ -8,8 +9,9 @@ export function WorkingDefinition({segment}:SceneProps){
   const definition={x:120,y:190,w:760,h:750}, machine={x:940,y:190,w:860,h:750};
   return <StageSceneFrame segment={segment}><KitSound mode="beats">
     <Copy at={c.section} box={{x:120,y:105,w:1680,h:46}} size={34}>SECTION 2.2 · WORKING DEFINITION</Copy>
-    <Panel box={definition} at={c.working} seed={711}/><Panel box={machine} at={c.formal} accent="color/marker/race" seed={712}/>
-    <div style={{position:'absolute',left:definition.x,top:definition.y,width:definition.w,height:definition.h}}><DefinitionCard term="RACISM" definition="A system of oppression that weaponizes interpersonal bias, prejudice, and discrimination into structural mechanisms of exploitation and control." source="SECTION 2.2 · WORKING DEFINITION" paraphrased progress={entered(ms,c.working)} accent="color/fill/gold"/></div>
+    <Panel box={definition} at={c.formal} seed={711}/><Panel box={machine} at={c.formal} accent="color/marker/race" seed={712}/>
+    {/* The book's own definition: large while it is spoken, then docked in the left panel as the citation. */}
+    <BookExcerpt id="s2-2-racism-definition" aspect={2012/331} cite="THE ORIGINAL POWER · §2.2 · P. 41" at={c.working} box={{x:150,y:330,w:1620}} dockAt={c.formal} dock={{x:150,y:470,w:700}}/>
     <FitBox text="FORMAL INSTITUTIONALIZATION" x={980} y={226} size={27} weight={600} tag="PROCESS" startFrame={frame(c.formal)} durationFrames={16} textToken="color/text/primary" strokeToken="color/marker/race" fillToken="color/fill/panel-render" accentToken="color/marker/race" beat/>
     <StickFigure x={1090} y={430} group="neutral" emphasis={1} scale={1.7} pose="open" animate startFrame={frame(c.private)} durationFrames={20} beat/>
     <Copy at={c.private} box={{x:980,y:530,w:220,h:42}} size={24} align="center">PRIVATE ATTITUDES</Copy>
