@@ -12,7 +12,7 @@ export function RacismVectorEquation({segment}: SceneProps) {
   return <StageSceneFrame segment={segment}><KitSound mode="beats">
     <BootIn box={{x: 120, y: 110, w: 1680, h: 86}} startFrame={frame(cue.drawing)} durationFrames={20} mode="scan" strokeToken="color/line/hairline-strong" fillToken="color/fill/panel-render" glowToken="color/fill/gold" beat/>
     <DrawRect box={{x: 120, y: 110, w: 1680, h: 86}} startFrame={frame(cue.drawing)} durationFrames={20} strokeToken="color/line/hairline-strong" fillToken="color/fill/panel-render" glowToken="color/fill/gold"/>
-    <Label at={cue.susan} box={{x: 150, y: 132, w: 980, h: 34}} size={28}>SUSAN ABOOL-HAWA · INSTITUTIONAL POWER</Label>
+    <Label at={cue.susan} box={{x: 150, y: 132, w: 980, h: 34}} size={28}>SUSAN ABULHAWA · INSTITUTIONAL POWER</Label>
     <Label at={cue.aboolHawa} box={{x: 1210, y: 136, w: 550, h: 28}} size={20} tone="color/fill/gold">CONCEPTUAL FORMULATION</Label>
     <BootIn box={equationBox} startFrame={frame(cue.equation)} durationFrames={24} mode="scan" strokeToken="color/fill/gold" fillToken="color/fill/panel-render" glowToken="color/fill/gold" beat/>
     <DrawRect box={equationBox} startFrame={frame(cue.equation)} durationFrames={24} strokeToken="color/fill/gold" fillToken="color/fill/panel-render" glowToken="color/fill/gold"/>

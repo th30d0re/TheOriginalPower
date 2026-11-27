@@ -293,7 +293,7 @@ export function ProjectionGeometry({segment}: SceneProps) {
                 style={{
                   position: 'absolute',
                   right: 24,
-                  top: 70,
+                  top: 118,
                   font: '500 22px "IBM Plex Sans"',
                   color: color('color/fill/gold'),
                 }}
@@ -331,7 +331,7 @@ export function ProjectionGeometry({segment}: SceneProps) {
                 style={{
                   position: 'absolute',
                   right: 24,
-                  top: 70,
+                  top: 118,
                   font: '500 22px "IBM Plex Sans"',
                   color: color('color/marker/race'),
                 }}

@@ -1549,7 +1549,9 @@ function ConeSvg({
           rx={(RB * SC).toFixed(1)}
           ry={Math.max(0.8, RB * SC * se).toFixed(1)}
           fill={BASE_O_DEF.color}
-          fillOpacity={isODeployed ? 0.75 : 0.30}
+          // Below the base plane the camera is the observer inside O looking up the axis (the Flat
+          // Ceiling): O surrounds the viewer, so its fill must not paint over I's white underside.
+          fillOpacity={el < 0 ? 0.08 : isODeployed ? 0.75 : 0.30}
           stroke={BASE_O_DEF.color}
           strokeWidth={2}
           strokeDasharray="7 5"
@@ -1630,7 +1632,8 @@ function ConeSvg({
               })}
             </g>
           )}
-          {/* Underside shadow when looking from below */}
+          {/* Underside shadow when looking from below. Kept faint: from inside O the Flat Ceiling is
+              I's white underside, and a 0.34 black wash turned it grey. */}
           {el < -0.5 && (
             <ellipse
               cx={p.x.toFixed(1)}
@@ -1638,7 +1641,7 @@ function ConeSvg({
               rx={rx.toFixed(1)}
               ry={ry.toFixed(1)}
               fill="#000"
-              fillOpacity={0.34}
+              fillOpacity={0.06}
             />
           )}
           {/* Tier Label */}

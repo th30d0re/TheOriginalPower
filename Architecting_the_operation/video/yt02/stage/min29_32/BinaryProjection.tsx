@@ -189,7 +189,7 @@ export function BinaryProjection({segment}: SceneProps) {
           ))}
           <Text
             at={cue.uniform}
-            box={{x: ingroupBox.x + 1150, y: ingroupBox.y + 24, w: 380, h: 40}}
+            box={{x: 1100, y: 24, w: 430, h: 40}}
             size={22}
             tone="color/fill/gold"
             align="right"

@@ -21,10 +21,10 @@ export function PartitionEquation({segment}: SceneProps) {
     <Copy at={c.partition} box={{x: 120, y: 158, w: 1680, h: 28}} size={20} tone="color/fill/gold" align="center">TOTAL POPULATION U · DISJOINT UNION · EMPTY INTERSECTION</Copy>
     <Panel box={{x: 210, y: 215, w: 1500, h: 205}} at={c.equals} beat />
     <EquationTerms equation="Eq. 2.1 · binary partition (row 1)" ms={ms} box={{x: 280, y: 248, w: 1360, h: 62}} fontSize={44} align="center"
-      tokens={[{term: 'U', revealAt: c.population}, {text: ' = ', revealAt: c.equals}, {term: 'I', revealAt: c.disjoint}, {text: ' disjoint union ', revealAt: c.disjoint}, {term: 'O', revealAt: c.disjoint}]}
+      tokens={[{term: 'U', revealAt: c.population}, {text: ' = ', revealAt: c.equals}, {term: 'I', revealAt: c.disjoint}, {text: ' ∪̇', revealAt: c.disjoint}, {term: 'O', revealAt: c.disjoint}]}
       pulses={{U: [c.population], I: [c.disjoint, c.capitalI], O: [c.disjoint, c.capitalO]}} />
     <EquationTerms equation="Eq. 2.1 · binary partition (row 2)" ms={ms} box={{x: 280, y: 322, w: 1360, h: 62}} fontSize={40} align="center"
-      tokens={[{term: 'I', revealAt: c.intersection}, {text: ' intersection ', revealAt: c.intersection}, {term: 'O', revealAt: c.intersection}, {text: ' = empty set', revealAt: c.empty}]}
+      tokens={[{term: 'I', revealAt: c.intersection}, {text: ' ∩ ', revealAt: c.intersection}, {term: 'O', revealAt: c.intersection}, {text: ' = ∅', revealAt: c.empty}]}
       pulses={{I: [c.intersection, c.capitalI], O: [c.intersection, c.capitalO]}} />
     <Panel box={{x: 120, y: 505, w: 720, h: 300}} at={c.capitalI} beat />
     <Tag at={c.capitalI} text="I" x={158} y={480} />
@@ -38,9 +38,9 @@ export function PartitionEquation({segment}: SceneProps) {
     <Copy at={c.policed} box={{x: 850, y: 625, w: 220, h: 28}} size={20} tone="color/marker/race" align="center">POLICED BOUNDARY</Copy>
     <Copy at={c.rule} box={{x: 255, y: 818, w: 560, h: 26}} size={19} tone="color/marker/race">RULE · INTERSECTION = EMPTY SET</Copy>
     <Tag at={c.law} text="ONE BOX ONLY" x={855} y={812} accent="color/marker/race" />
-    <Panel box={{x: 255, y: 855, w: 1410, h: 100}} at={c.requirement} accent="color/marker/race" beat />
-    <Copy at={c.gradient} box={{x: 285, y: 872, w: 1350, h: 28}} size={23} align="center">REQUIREMENT 2 · PROTECTED PARTITION MAINTAINS ITS INTERNAL GRADIENT</Copy>
-    <Copy at={c.forbids} box={{x: 285, y: 908, w: 1350, h: 24}} size={19} tone="color/text/soft" align="center">EMPTY INTERSECTION · LAW FORBIDS OCCUPYING BOTH BOXES AT ONCE</Copy>
-    <DrawLine points={[[600, 942], [1320, 942]]} startFrame={frame(c.both)} durationFrames={16} strokeToken="color/marker/race" strokeWidth={3} beat />
+    <Panel box={{x: 255, y: 885, w: 1410, h: 100}} at={c.requirement} accent="color/marker/race" beat />
+    <Copy at={c.gradient} box={{x: 285, y: 902, w: 1350, h: 28}} size={23} align="center">REQUIREMENT 2 · PROTECTED PARTITION MAINTAINS ITS INTERNAL GRADIENT</Copy>
+    <Copy at={c.forbids} box={{x: 285, y: 938, w: 1350, h: 24}} size={19} tone="color/text/soft" align="center">EMPTY INTERSECTION · LAW FORBIDS OCCUPYING BOTH BOXES AT ONCE</Copy>
+    <DrawLine points={[[600, 972], [1320, 972]]} startFrame={frame(c.both)} durationFrames={16} strokeToken="color/marker/race" strokeWidth={3} beat />
   </KitSound></StageSceneFrame>;
 }

@@ -294,9 +294,10 @@ export function IATLatency({segment}: SceneProps) {
             </Label>
           </div>
 
-          {/* Left & Right Response Keys (height 136, text span 100 -> 36 px slack) */}
+          {/* Left & Right Response Keys (height 136, text span 100 -> 36 px slack).
+              Boxed with the sorting monitor at t44Test; drawing them at t44Screen left KEY A / KEY B unboxed for ~13 s. */}
           <div data-response-keys={ms >= cue.t44Sorting ? 'true' : undefined} style={{opacity: Math.max(0.85, sortingP)}}>
-            <Panel startMs={cue.t44Screen} id="key-left" box={L.keyLeft} accent="color/fill/gold">
+            <Panel startMs={cue.t44Test + 260} id="key-left" box={L.keyLeft} accent="color/fill/gold">
               <span aria-hidden="true" style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 4, background: gold}} />
             </Panel>
             <Label id="key-left-label" box={{x: 185, y: 678, w: 400, h: 36}} size={28} weight={650} sans align="center" ink={gold}>
@@ -306,7 +307,7 @@ export function IATLatency({segment}: SceneProps) {
               PAIRING: FACE A + pleasant
             </Label>
 
-            <Panel startMs={cue.t44Screen} id="key-right" box={L.keyRight} accent="color/fill/gold">
+            <Panel startMs={cue.t44Test + 420} id="key-right" box={L.keyRight} accent="color/fill/gold">
               <span aria-hidden="true" style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: 4, background: gold}} />
             </Panel>
             <Label id="key-right-label" box={{x: 795, y: 678, w: 400, h: 36}} size={28} weight={650} sans align="center" ink={gold}>

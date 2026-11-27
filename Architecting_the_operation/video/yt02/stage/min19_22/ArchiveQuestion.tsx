@@ -57,7 +57,8 @@ export function ArchiveQuestion({segment}: SceneProps) {
       <Copy at={c.definitions} box={{x: leftCard.x + 36, y: leftCard.y + 315, w: 480, h: 40}} size={26} tone="color/marker/race">
         4. RACISM (EXTRACTION)
       </Copy>
-      <Copy at={c.archive} box={{x: leftCard.x + 36, y: leftCard.y + 390, w: 480, h: 56}} size={22} tone="color/text/soft">
+      {/* Follows the definitions list it summarises; keyed to "archive" it appeared before its card existed. */}
+      <Copy at={c.definitions + 700} box={{x: leftCard.x + 36, y: leftCard.y + 390, w: 480, h: 56}} size={22} tone="color/text/soft">
         Precise definitions make the empirical question testable against archives.
       </Copy>
       <StickFigure
