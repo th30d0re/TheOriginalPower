@@ -2,6 +2,7 @@ import React from 'react';
 import {DefinitionCard, useCue, useStageMs} from '@stage';
 import {EquationTerms} from '../equations';
 import {Arrow, Copy, FitBox, KitSound, Panel, StageSceneFrame, StickFigure, frame, type SceneProps} from './shared';
+import {BookExcerpt} from '../book/BookExcerpt';
 
 export function ConventionalEquation({segment}: SceneProps) {
   const ms = useStageMs();
@@ -130,6 +131,8 @@ export function ConventionalEquation({segment}: SceneProps) {
             SystemicOutcomes: [c.outcomes],
           }}
         />
+        {/* Book excerpt (author rule 2026-11-26): show the book when the narration quotes it. */}
+        <BookExcerpt id="eq2-5-tier3" aspect={2019/154} cite="THE ORIGINAL POWER · EQ. 2.5, FOOTNOTE · P. 39" at={useCue('t83Taxonomy').at} box={{x:150,y:365,w:1620}} outAt={useCue('t84Read').at}/>
       </KitSound>
     </StageSceneFrame>
   );

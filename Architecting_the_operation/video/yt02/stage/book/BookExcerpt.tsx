@@ -9,6 +9,9 @@ import {Img, staticFile} from 'remotion';
 // The excerpt enters large at `at` so the passage is readable while it is spoken, then, when
 // `dockAt` is given, shrinks into `dock` and stays as the scene's citation. Width drives the
 // layout; height follows the crop's aspect ratio (`aspect` = width / height of the PNG).
+// `dim` darkens the scene inside the border while the card is up (and while it is large, when it
+// docks), for scenes where the card has to sit over existing content. Place the element last in the
+// scene so it draws on top.
 
 type Slot = {x: number; y: number; w: number};
 
@@ -21,11 +24,12 @@ export type BookExcerptProps = {
   dockAt?: number;
   dock?: Slot;
   outAt?: number;
+  dim?: boolean;
 };
 
 const PAPER = '#F3EEE4';
 
-export function BookExcerpt({id, aspect, cite, at, box, dockAt, dock, outAt}: BookExcerptProps) {
+export function BookExcerpt({id, aspect, cite, at, box, dockAt, dock, outAt, dim = false}: BookExcerptProps) {
   const ms = useStageMs();
   if (ms < at || (outAt !== undefined && ms >= outAt + 400)) return null;
   const enter = cubicOut(progress(ms, at, at + 520));
@@ -38,7 +42,7 @@ export function BookExcerpt({id, aspect, cite, at, box, dockAt, dock, outAt}: Bo
   const imgH = w / aspect;
   const citeSize = lerp(22, 16);
   const pad = lerp(26, 14);
-  return <div data-book-excerpt={id} data-box={`${Math.round(x)} ${Math.round(y)} ${Math.round(w)} ${Math.round(imgH + pad * 2 + citeSize * 1.9)}`}
+  const card = <div data-book-excerpt={id} data-box={`${Math.round(x)} ${Math.round(y)} ${Math.round(w)} ${Math.round(imgH + pad * 2 + citeSize * 1.9)}`}
     style={{position: 'absolute', left: x, top: y + 18 * (1 - enter), width: w, opacity: enter * leave}}>
     <div style={{font: `600 ${citeSize}px "IBM Plex Mono"`, letterSpacing: 1.2, color: color('color/fill/gold'), marginBottom: citeSize * 0.5, whiteSpace: 'nowrap'}}>
       {cite}
@@ -48,4 +52,9 @@ export function BookExcerpt({id, aspect, cite, at, box, dockAt, dock, outAt}: Bo
       <Img src={staticFile(`stage/YT02v2_ov/book/${id}.png`)} style={{display: 'block', width: '100%', height: 'auto'}}/>
     </div>
   </div>;
+  if (!dim) return card;
+  return <>
+    <div data-book-excerpt-dim={id} style={{position: 'absolute', left: 40, top: 40, right: 40, bottom: 40, background: color('color/bg/field'), opacity: 0.88 * enter * leave * (1 - move)}}/>
+    {card}
+  </>;
 }

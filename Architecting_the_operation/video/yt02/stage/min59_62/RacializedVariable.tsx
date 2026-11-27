@@ -2,6 +2,7 @@ import React from 'react';
 import {DrawLine, DrawRect, Flicker, FitBox, KitSound, StageSceneFrame, useCue, useStageMs, type SceneProps} from '@stage';
 import {EquationTerms} from '../equations';
 import {Copy, Panel, frame} from './shared';
+import {BookExcerpt} from '../book/BookExcerpt';
 
 // Turn 276: the narration's formal vocabulary isolates the constructed mapping as an equation.
 export function RacializedVariable({segment}:SceneProps) {
@@ -20,5 +21,7 @@ export function RacializedVariable({segment}:SceneProps) {
     <Panel box={{x:980,y:650,w:600,h:150}} at={c.phenotype}/>
     <Copy at={c.phenotype} box={{x:1020,y:690,w:520,h:34}} size={28} align="center">VISIBLE PHENOTYPE</Copy>
     <Copy at={c.function} box={{x:500,y:875,w:920,h:28}} size={21} align="center" mono tone="color/text/soft">A SOCIAL MAPPING, LEGALLY CODED</Copy>
+    {/* Book excerpt (author rule 2026-11-26): show the book when the narration quotes it. */}
+    <BookExcerpt id="american-racial-function" aspect={2022/354} cite="THE ORIGINAL POWER · EQ. 3.10 · P. 102" at={useCue('t276Formal').at} box={{x:210,y:240,w:1500}} outAt={useCue('t276Written').at} dim/>
   </KitSound></StageSceneFrame>;
 }

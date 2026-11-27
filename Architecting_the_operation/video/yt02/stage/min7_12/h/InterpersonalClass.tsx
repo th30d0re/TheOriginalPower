@@ -2,6 +2,7 @@ import React from 'react';
 import {BootIn, Flicker, KitSound, useCue, useStageMs, type SceneProps} from '@stage';
 import {color} from '../../tokens';
 import {StageSceneFrame} from '../../min3_7/shared';
+import {BookExcerpt} from '../../book/BookExcerpt';
 import {
   GroupDirectionField,
   Label,
@@ -620,6 +621,8 @@ export function InterpersonalClass({segment}: SceneProps) {
       >
         Greenwald & Banaji 1995 · Allport 1954 · Fiske 1998
       </Label>
+    {/* Book excerpt (author rule 2026-11-26): show the book when the narration quotes it. */}
+    <BookExcerpt id="s2-interpersonal-usage" aspect={2011/256} cite="THE ORIGINAL POWER · CHAPTER 2 · P. 41" at={useCue('t61Original').at} box={{x:210,y:400,w:1500}} dim/>
     </KitSound></StageSceneFrame>
   );
 }

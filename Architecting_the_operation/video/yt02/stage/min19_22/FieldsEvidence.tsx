@@ -1,6 +1,7 @@
 import React from 'react';
 import {DrawLine, FitBox, useCue, type SceneProps} from '@stage';
 import {Box, Copy, Scene, frame} from './shared';
+import {BookExcerpt} from '../book/BookExcerpt';
 
 export function FieldsEvidence({segment}: SceneProps) {
   const c = {
@@ -113,6 +114,8 @@ export function FieldsEvidence({segment}: SceneProps) {
       <Copy at={c.oppressed} box={{x: 360, y: 915, w: 1200, h: 34}} size={25} tone="color/fill/gold" mono>
         VALIDATES CAUSAL REVERSAL · EQUATION 2.6
       </Copy>
+      {/* Book excerpt (author rule 2026-11-26): show the book when the narration quotes it. */}
+      <BookExcerpt id="s2-fields-quote" aspect={2019/156} cite="THE ORIGINAL POWER · CHAPTER 2 · P. 39" at={useCue('t102Quotes').at} box={{x:150,y:420,w:1620}} outAt={useCue('t102People').at + 600} dim/>
     </Scene>
   );
 }

@@ -3,6 +3,7 @@ import {BootIn, DrawRect, KitSound, cubicInOut, cubicOut, progress, useCue, useS
 import {color} from '../../tokens';
 import {NEURAL_FIELD, NeuralField, PersonMark, StageSceneFrame} from '../shared';
 import {Label, SceneSource, leave, lineAttrs, pathFrom, shapeAttrs, type LayoutBox, type Point} from '../d/sceneUtils';
+import {BookExcerpt} from '../../book/BookExcerpt';
 
 const enter=(ms:number,at:number,duration=520)=>cubicOut(progress(ms,at,at+duration));
 const move=(ms:number,at:number,duration=680)=>cubicInOut(progress(ms,at,at+duration));
@@ -167,5 +168,7 @@ export function HostWetware({segment}:SceneProps) {
       {ms>=cue.survival&&<Label id="survival" box={T.survival} size={21} ls={1.2} align="center" ink={gold} opacity={survivalP}>SURVIVAL-RELEVANT CATEGORIZATION</Label>}
       {ms>=cue.consequences&&<Label id="consequence" box={T.consequence} size={21} ls={1} align="center" ink={red} opacity={consequenceP}>IMMEDIATE PHYSICAL CONSEQUENCE</Label>}
     </div>}
+    {/* Book excerpt (author rule 2026-11-26): show the book when the narration quotes it. */}
+    <BookExcerpt id="pref-host-wetware" aspect={2022/405} cite="THE ORIGINAL POWER · PREFACE · P. LXI" at={useCue('t25Terminology').at} box={{x:150,y:688,w:900}} outAt={useCue('t26Bandwidth').at}/>
   </StageSceneFrame></KitSound>;
 }
