@@ -8356,7 +8356,7 @@ The central insight is that $P_{\text{lead}}$ was not applied uniformly. Because
     height=9.5cm,
     axis y line*=right,
     axis x line=none,
-    ylabel={Per-Capita Lead in Gasoline (arbitrary units, shifted +22 yrs)},
+    ylabel={Lead Used in Gasoline (\% of 1970 peak, shifted +22 yrs)},
     xmin=1960, xmax=2020,
     enlarge x limits={0.04, 0.01},
     ymin=0, ymax=120,
@@ -8365,15 +8365,19 @@ The central insight is that $P_{\text{lead}}$ was not applied uniformly. Because
     legend style={at={(0.98,0.98)}, anchor=north east, font=\small},
 ]
 \addplot[thick, red!60!black, mark=triangle*, dashed] coordinates {
-    (1960, 42) (1963, 52) (1966, 62) (1969, 78)
-    (1972, 92) (1975, 100) (1978, 95) (1980, 80)
-    (1982, 60) (1985, 38) (1988, 22) (1990, 12)
-    (1993, 6) (1995, 3) (1997, 2) (2000, 1)
+    (1963, 17.4) (1964, 18) (1965, 23.5) (1966, 29.8) (1967, 27.2) (1968, 17.2)
+    (1969, 28.1) (1970, 30.1) (1971, 34) (1972, 40.9) (1973, 46.1) (1974, 52.7)
+    (1975, 58.3) (1976, 57.6) (1977, 59.3) (1978, 68.9) (1979, 63.6) (1980, 57.2)
+    (1981, 57.5) (1982, 58.8) (1983, 61) (1984, 60.7) (1985, 69.2) (1986, 80.2)
+    (1987, 80.9) (1988, 88.6) (1989, 88.7) (1990, 94) (1991, 97.4) (1992, 100)
+    (1993, 94.9) (1994, 99.9) (1995, 98.5) (1996, 89.9) (1997, 74.9) (1998, 86.1)
+    (1999, 83.6) (2000, 70.5) (2001, 74) (2002, 50.6) (2003, 44.1) (2004, 47.2)
+    (2005, 35.3) (2006, 31.2) (2007, 18.1) (2008, 11.3)
 };
 \addlegendentry{Lead (shifted +22 years)}
 \end{axis}
 \end{tikzpicture}
-\caption{\textbf{The Toxin Pre-Processor: Lead Exposure Predicts the Crime Surge.} Per-capita gasoline lead data shifted forward by 22 years (right axis) tracks violent crime and firearm homicide (left axis) with high fidelity. The generation exposed to peak lead in the early 1970s reached peak offending age in the early 1990s. Both curves decline in tandem as the detoxified generation ages into adulthood. Firearm homicide scaled $\times$10 for visual comparability. Sources: Nevin (2007); Reyes (2007); EPA historical gasoline lead data; FBI UCR; CDC WONDER.}
+\caption{\textbf{The Toxin Pre-Processor: Lead Use and Violent Crime, 22 Years Apart.} Lead used in gasoline, shifted forward by 22 years (right axis), tracks the violent crime rate (left axis) at $r = 0.88$. Lead use peaked in 1970 and violent crime peaked in 1991. The correlation covers 1963--2008. The lead hypothesis reads the match as a cohort effect: children exposed around 1970 reached their early twenties around 1992. Firearm homicide scaled $\times$10 for visual comparability. Sources: U.S.\ Bureau of Mines, \textit{Minerals Yearbooks}, 1941--1986; Nevin (2007); Reyes (2007); FBI UCR; CDC WONDER.}
 \label{fig:lead_crime}
 \end{figure}
 
@@ -8855,11 +8859,11 @@ The preceding analysis establishes that $P_{\text{lead}}$ manufactured the viole
 
 This extension of $P_{\text{lead}}$ into the intimate sphere has never been made in the published literature. Environmental epidemiology operationalizes outcomes as aggregate crime; IPV scholarship analyzes domestic violence through psychosocial frameworks (intergenerational transmission, minority stress, coercive control). These literatures occupy separate disciplinary silos. The result is a gap that is intellectually obvious once identified but institutionally invisible because no discipline owns both sides of the question.
 
-Analysis of 30 years of FBI Supplementary Homicide Report data (1976--2005), disaggregated by race, gender, and victim-offender relationship type, reveals temporal patterns that align with the lead-crime lag model with precision \cite{fox_zawitz2007, paulozzi_iph, puzone_iph}.
+Analysis of 30 years of FBI Supplementary Homicide Report data (1976--2005), disaggregated by race, gender, and victim-offender relationship type, shows where the pattern overlaps the lead-crime lag model and where it departs from it \cite{fox_zawitz2007, paulozzi_iph, puzone_iph}.
 
 \subsubsection{Divergent Trajectories: The Black Female IPH Plateau}
 
-Over the full study period (1976--2005), intimate partner homicide (IPH) declined across all race-gender groups, but at markedly different rates: Black male IPH fell 83\%, White male IPH fell 61\%, Black female IPH fell 52\%, and White female IPH fell only 6\%. All other groups declined continuously. Black female IPH exhibited a secondary peak cluster during 1986--1993---the exact window predicted by the lead-crime lag model for the generation born during peak gasoline lead exposure in the late 1960s and early 1970s.
+Over the full study period (1976--2005), intimate partner homicide (IPH) declined across all race-gender groups, but at markedly different rates: Black male IPH fell 83\%, White male IPH fell 61\%, Black female IPH fell 52\%, and White female IPH fell only 6\%. Counts for Black men and White men fell substantially over the full period, with some year-to-year reversals. Black female IPH held a plateau during 1986--1993, a window that overlaps the one the lead-crime lag model predicts for the generation born during peak gasoline lead exposure.
 
 \begin{figure}[H]
 \centering
@@ -8929,7 +8933,7 @@ Over the full study period (1976--2005), intimate partner homicide (IPH) decline
 \label{fig:iph_race_gender}
 \end{figure}
 
-This plateau becomes more pronounced when adjusted for population growth. Using Census intercensal estimates, the Black female population grew approximately 25\% from 1976 to 1993. The persistence of IPH counts in the 480--530 range against a growing denominator means the \textit{rate} was sustained at an elevated level during precisely the years $P_{\text{lead}}$ predicts maximum behavioral effects from the peak-exposed male cohort. Figure~\ref{fig:bf_iph_lead_rr} overlays this pattern against the shifted lead exposure curve.
+From 1986 to 1993, Black female counts held between 473 and 533 a year while Black male counts fell from 522 to 331. Figure~\ref{fig:bf_iph_lead_rr} places this plateau against the shifted lead curve. The overlap covers those years only, and it does not identify a cause.
 
 \begin{figure}[H]
 \centering
@@ -8937,7 +8941,7 @@ This plateau becomes more pronounced when adjusted for population growth. Using 
 \begin{axis}[
     width=0.95\textwidth,
     height=9cm,
-    title={\textbf{Black Female IPH vs.\ Per-Capita Gasoline Lead (Shifted +22 Years)}},
+    title={\textbf{Black Female IPH and Gasoline Lead (Shifted +22 Years)}},
     xlabel={Year (IPH Data Timeline)},
     ylabel={Black Female IPH Victims},
     axis y line*=left,
@@ -8970,7 +8974,7 @@ This plateau becomes more pronounced when adjusted for population growth. Using 
     height=9cm,
     axis y line*=right,
     axis x line=none,
-    ylabel={Per-Capita Gasoline Lead (arb.\ units, shifted +22 yrs)},
+    ylabel={Lead Used in Gasoline (\% of 1970 peak, shifted +22 yrs)},
     xmin=1975, xmax=2006,
     ymin=0, ymax=120,
     ylabel style={teal!70!black},
@@ -8978,14 +8982,16 @@ This plateau becomes more pronounced when adjusted for population growth. Using 
     legend style={at={(0.98,0.98)}, anchor=north east, font=\small, draw=gray!50},
 ]
 \addplot[thick, teal!70!black, mark=triangle*, mark options={fill=teal!70!black}, dashed] coordinates {
-    (1976,58) (1978,68) (1980,80) (1982,92) (1984,100)
-    (1986,95) (1988,80) (1990,60) (1992,38) (1994,22)
-    (1996,12) (1998,6) (2000,3) (2002,2)
+    (1976, 57.6) (1977, 59.3) (1978, 68.9) (1979, 63.6) (1980, 57.2) (1981, 57.5)
+    (1982, 58.8) (1983, 61) (1984, 60.7) (1985, 69.2) (1986, 80.2) (1987, 80.9)
+    (1988, 88.6) (1989, 88.7) (1990, 94) (1991, 97.4) (1992, 100) (1993, 94.9)
+    (1994, 99.9) (1995, 98.5) (1996, 89.9) (1997, 74.9) (1998, 86.1) (1999, 83.6)
+    (2000, 70.5) (2001, 74) (2002, 50.6) (2003, 44.1) (2004, 47.2) (2005, 35.3)
 };
 \addlegendentry{Gasoline Lead (shifted +22 yrs)}
 \end{axis}
 \end{tikzpicture}
-\caption{\textbf{Black Female IPH Overlaid with Lead Exposure (Shifted +22 Years).} Per-capita gasoline lead data (right axis, teal dashed) shifted forward by 22 years to align with peak offending age. The Black female IPH plateau during 1986--1993 (shaded) coincides with the peak of the shifted lead curve. Both curves decline in tandem after the lead-predicted window. Sources: FBI SHR \cite{fox_zawitz2007}; EPA historical gasoline lead data via \cite{nevin2007}.}
+\caption{\textbf{Black Female IPH Overlaid with Lead Exposure (Shifted +22 Years).} Lead used in gasoline (right axis, teal dashed) is shifted forward by 22 years. The plateau in Black female IPH during 1986--1993 (shaded) overlaps the rise of the shifted lead curve. The two paths diverge after 1993, and both are lower by 2005. Across the full period the two series are nearly uncorrelated ($r = 0.08$), because the highest counts come in 1976. Sources: FBI SHR \cite{fox_zawitz2007}; U.S.\ Bureau of Mines, \textit{Minerals Yearbooks}.}
 \label{fig:bf_iph_lead_rr}
 \end{figure}
 
@@ -9272,7 +9278,7 @@ If $P_{\text{deindustrial}}$ provided the economic void and $P_{\text{lead}}$ pr
 
 Following the introduction of crack cocaine, the drug quickly saturated impoverished urban neighborhoods. Unlike powder cocaine (expensive and associated with affluent consumers) crack was synthesized to be highly addictive, produced a brief but intense euphoria, and was sold in inexpensive, single-dose increments. This retail model resulted in an explosive proliferation of open-air drug markets. In the absence of legitimate employment (destroyed by $P_{\text{deindustrial}}$), the illicit drug trade became one of the few lucrative economic engines available to young, disenfranchised urban men.
 
-Because participants in illicit markets cannot rely on the state for dispute resolution, contract enforcement, or protection from theft, \textbf{violence became the primary mechanism for regulating the market}. Between 1984 and 1994, the homicide rate for Black males aged 14 to 17 \textbf{more than doubled}, and the rate for those aged 18 to 24 increased nearly as much. The homicide rate for older demographics remained essentially flat, indicating that the violence was hyper-concentrated in the youth demographic actively participating in the street-level drug trade \cite{bjs_homicide_trends}.
+Because participants in illicit markets cannot rely on the state for dispute resolution, contract enforcement, or protection from theft, \textbf{violence became the primary mechanism for regulating the market}. Between 1984 and 1993, the homicide victimization rate for Black males aged 14 to 17 \textbf{quadrupled}, and the rate for those aged 18 to 24 rose 2.7 times. The rate for those aged 25 and older moved from 64.6 to 68.3 per 100,000, so the increase was concentrated among the young \cite{bjs_homicide_trends}.
 
 Simultaneously, a massive ``supply shock'' in cheap, easily concealable handguns transformed the pattern of urban violence. Prior to the 1980s, youth gang conflicts were largely mediated by physical altercations. The sudden influx of firearms converted localized, non-fatal disputes into lethal encounters. The symbiotic relationship between the lucrative crack trade and widespread firearm availability acted as a major \textbf{force multiplier}, pushing the national homicide rate to its 1991 peak.
 
@@ -9292,7 +9298,7 @@ The isomorphism with the Prohibition algorithm analyzed later in this chapter (s
     axis y line*=left,
     xmin=1978, xmax=2002,
     enlarge x limits={0.04, 0.01},
-    ymin=0, ymax=160,
+    ymin=0, ymax=240,
     xtick={1980,1985,1990,1995,2000},
     xticklabel style={rotate=45, anchor=east, font=\small, /pgf/number format/1000 sep={}},
     grid=major,
@@ -9303,28 +9309,29 @@ The isomorphism with the Prohibition algorithm analyzed later in this chapter (s
     legend style={at={(0.02,0.98)}, anchor=north west, font=\footnotesize},
 ]
 \addplot[thick, red!80!black, mark=*] coordinates {
-    (1980, 68) (1984, 52) (1988, 90) (1991, 145) (1993, 150) (1997, 72) (2000, 58)
+    (1980, 96.7) (1981, 89.7) (1982, 82.6) (1983, 75) (1984, 68) (1985, 73.3)
+    (1986, 87.9) (1987, 96.4) (1988, 109.5) (1989, 128.3) (1990, 151) (1991, 173.7)
+    (1992, 171.8) (1993, 183.5) (1994, 176.2) (1995, 148.9) (1996, 138.2) (1997, 136.5)
+    (1998, 117.4) (1999, 102.4) (2000, 100.6)
 };
-\addlegendentry{Ages 18--24 (All)}
+\addlegendentry{Ages 18--24}
 \addplot[thick, orange!80!black, mark=square*] coordinates {
-    (1980, 16) (1984, 12) (1988, 32) (1991, 58) (1993, 62) (1997, 24) (2000, 14)
+    (1980, 26.3) (1981, 23) (1982, 22.3) (1983, 21.4) (1984, 18.4) (1985, 23.7)
+    (1986, 26.8) (1987, 36.2) (1988, 43.3) (1989, 54.3) (1990, 59) (1991, 71.9)
+    (1992, 67.3) (1993, 76.4) (1994, 71.6) (1995, 63.2) (1996, 52.2) (1997, 42)
+    (1998, 32.8) (1999, 31) (2000, 25.8)
 };
-\addlegendentry{Ages 14--17 (All)}
+\addlegendentry{Ages 14--17}
 \addplot[thick, blue!60!black, mark=triangle*, dashed] coordinates {
-    (1980, 18) (1984, 16) (1988, 17) (1991, 19) (1993, 18) (1997, 14) (2000, 12)
+    (1980, 94.8) (1981, 93.2) (1982, 79.5) (1983, 70.7) (1984, 64.6) (1985, 62.4)
+    (1986, 70.2) (1987, 64) (1988, 69.2) (1989, 70.5) (1990, 74.4) (1991, 72.7)
+    (1992, 67.6) (1993, 68.3) (1994, 64.3) (1995, 56.4) (1996, 50) (1997, 45.5)
+    (1998, 40.6) (1999, 36.5) (2000, 38.1)
 };
-\addlegendentry{Ages 25+ (All)}
-\addplot[very thick, red!50!black, mark=pentagon*, densely dotted, mark size=3pt] coordinates {
-    (1980, 54) (1984, 40) (1988, 78) (1991, 131) (1993, 137) (1997, 60) (2000, 48)
-};
-\addlegendentry{Ages 18--24 (Firearm)}
-\addplot[very thick, orange!50!black, mark=pentagon*, densely dotted, mark size=3pt] coordinates {
-    (1980, 11) (1984, 8) (1988, 27) (1991, 52) (1993, 56) (1997, 19) (2000, 10)
-};
-\addlegendentry{Ages 14--17 (Firearm)}
-\draw[densely dotted, purple!70!black] (axis cs:1986,0) -- (axis cs:1986,160);
+\addlegendentry{Ages 25+}
+\draw[densely dotted, purple!70!black] (axis cs:1986,0) -- (axis cs:1986,240);
 \node[rotate=90, anchor=south, font=\tiny, purple!70!black, fill=white, inner sep=1pt] at (axis cs:1986,100) {Anti-Drug Abuse Act (1986)};
-\draw[densely dotted, red!60!black] (axis cs:1994,0) -- (axis cs:1994,160);
+\draw[densely dotted, red!60!black] (axis cs:1994,0) -- (axis cs:1994,240);
 \node[rotate=90, anchor=south, font=\tiny, red!60!black, fill=white, inner sep=1pt] at (axis cs:1994,100) {1994 Crime Bill};
 \end{axis}
 \begin{axis}[
@@ -9334,20 +9341,22 @@ The isomorphism with the Prohibition algorithm analyzed later in this chapter (s
     axis x line=none,
     xmin=1978, xmax=2002,
     enlarge x limits={0.04, 0.01},
-    ymin=0, ymax=120,
-    ylabel={Per-capita lead in gasoline (arb.\ units, 17-yr lag)},
+    ymin=0, ymax=140,
+    ylabel={Lead used in gasoline (\% of 1970 peak, 17-yr lag)},
     ylabel style={red!60!black},
     mark size=2.5pt,
     legend style={at={(0.98,0.98)}, anchor=north east, font=\footnotesize},
 ]
 \addplot[thick, red!60!black, mark=triangle*, dashed] coordinates {
-    (1980, 52) (1982, 59) (1984, 67) (1986, 78) (1988, 87) (1990, 95)
-    (1991, 96) (1993, 98) (1995, 95) (1997, 80) (2000, 53)
+    (1980, 69.2) (1981, 80.2) (1982, 80.9) (1983, 88.6) (1984, 88.7) (1985, 94)
+    (1986, 97.4) (1987, 100) (1988, 94.9) (1989, 99.9) (1990, 98.5) (1991, 89.9)
+    (1992, 74.9) (1993, 86.1) (1994, 83.6) (1995, 70.5) (1996, 74) (1997, 50.6)
+    (1998, 44.1) (1999, 47.2) (2000, 35.3)
 };
 \addlegendentry{National lead (17-yr lag)}
 \end{axis}
 \end{tikzpicture}
-\caption[The Youth Execution]{\textbf{The Youth Execution: Firearm Homicide Concentrated in the Lead-Exposed Generation.} Homicide rates for Black males aged 14--17 and 18--24 spike dramatically during 1984--1994, driven almost entirely by firearm killings (dotted lines). Ages 25+ remain flat---confirming the violence was concentrated in the youth demographic entering the crack trade. Right axis: lagged national lead exposure tracks the cohort trajectory. Sources: BJS Homicide Trends; CDC WONDER; Nevin (2007).}
+\caption[The Youth Execution]{\textbf{The Youth Execution: Homicide Concentrated Among Young Black Males.} From 1984 to 1993 the homicide victimization rate for Black males rose from 18.4 to 76.4 per 100,000 at ages 14--17 and from 68.0 to 183.5 at ages 18--24. Ages 25 and older moved from 64.6 to 68.3. Right axis: lead used in gasoline seventeen years earlier. Sources: FBI SHR via Bureau of Justice Statistics \cite{fox_zawitz2007}; U.S.\ Bureau of Mines, \textit{Minerals Yearbooks}.}
 \label{fig:youth_homicide}
 \end{figure}
 
@@ -9435,16 +9444,16 @@ This is the chapter's answer to any analysis that treats contingent or bottom-up
 \begin{axis}[
     width=0.9\textwidth,
     height=7cm,
-    title={\textbf{Estimated Contributions to the 1990s Crime Decline}},
+    title={\textbf{Estimated Contributions to the Fall in Homicide, 1991--2001}},
     xbar,
     bar width=14pt,
-    xlabel={Estimated Contribution (\%)},
-    symbolic y coords={Other,Lead Abatement,Abortion Access,Crack Waning,More Police,Incarceration},
+    xlabel={Percentage points of a 43-point decline},
+    symbolic y coords={Gun Control Laws,Policing Strategy,Capital Punishment,More Police,Crack Waning,Abortion Access,Incarceration},
     ytick=data,
     yticklabel style={font=\small},
     xticklabel style={/pgf/number format/1000 sep={}},
-    xmin=0, xmax=40,
-    xtick={0,5,10,15,20,25,30,35},
+    xmin=0, xmax=15,
+    xtick={0,3,6,9,12,15},
     grid=major,
     grid style={dashed, gray!40},
     every axis title/.style={font=\bfseries\small, at={(0.5,1.05)}},
@@ -9452,16 +9461,17 @@ This is the chapter's answer to any analysis that treats contingent or bottom-up
     nodes near coords style={font=\small\bfseries, anchor=west},
 ]
 \addplot[fill=red!50, draw=red!70] coordinates {
-    (12,Other)
-    (15,Lead Abatement)
-    (12,Abortion Access)
+    (0,Gun Control Laws)
+    (1,Policing Strategy)
+    (1.5,Capital Punishment)
+    (5.5,More Police)
     (6,Crack Waning)
-    (10,More Police)
-    (33,Incarceration)
+    (10,Abortion Access)
+    (12,Incarceration)
 };
 \end{axis}
 \end{tikzpicture}
-\caption[The Diagnostic Proof]{\textbf{The Diagnostic Proof: What Actually Ended the Crime Wave.} Incarceration contributed 33\% through temporary incapacitation, but subsequent research (National Research Council, 2014) found sharply diminishing returns after 1990. The decline was overwhelmingly driven by non-carceral corrections: lead abatement, crack market stabilization, demographic shifts, and improved policing deployment---all of which operated independently of mass incarceration. Sources: Levitt (2004); Brennan Center (2015); Nevin (2007).}
+\caption[The Diagnostic Proof]{\textbf{The Diagnostic Proof: What Ended the Crime Wave.} Levitt credits prison growth with 12 points of the 43-point fall in homicide between 1991 and 2001. Legalized abortion, the waning of crack, and more police account for 21.5 points together. He credits gun control laws with none. Levitt made no estimate for lead. Source: \cite[Table 5]{levitt2004}.}
 \label{fig:crime_decline}
 \end{figure}
 \chapter{The Full Algorithm: Demographic Paradox, Cannibalization, and the 5-Tier Reveal (1994--Present)}
@@ -10966,7 +10976,7 @@ The territorial lines and gangland rivalries that defined New England through th
 
 Because participants in an illicit black market cannot access the state's legal mechanisms for dispute resolution (they cannot sue a supplier for breach of contract, nor call the police if their inventory is stolen) violence becomes the mandatory, structural mechanism for enforcing contracts, collecting debts, and protecting market share \cite{hoplofobia_prohibition}. During the Prohibition era, this reliance on ``competitive violence'' caused a staggering surge in the national homicide rate, mirroring the later spikes observed during the 1980s crack cocaine epidemic.
 
-Prior to Prohibition, the national homicide rate hovered between 4.5 and 6 deaths per 100,000 population. Following the Volstead Act, this rate began a sustained climb, peaking at approximately 9.8 homicides per 100,000 residents in 1933---a 78 percent increase over the pre-Prohibition baseline \cite{bjs_homicide, cdc_homicide}.
+From 1910 to 1919, the recorded homicide rate averaged 6.1 deaths per 100,000 population. It climbed through Prohibition and peaked at 9.7 in 1933, 60 percent above that average \cite{bjs_homicide, cdc_homicide}.
 
 \begin{figure}[htbp]
 \centering
@@ -10993,25 +11003,16 @@ Prior to Prohibition, the national homicide rate hovered between 4.5 and 6 death
     },
 ]
 \addplot[color=red, mark=*, mark size=2.5, very thick] coordinates {
-(1910,4.6)
-(1912,5.2)
-(1915,5.9)
-(1918,6.5)
-(1920,6.8)
-(1922,7.4)
-(1925,8.6)
-(1927,8.4)
-(1929,8.8)
-(1931,9.2)
-(1933,9.8)
-(1935,8.4)
-(1936,8.0)
-(1938,6.8)
-(1940,6.2)
+(1910, 4.6) (1911, 5.5) (1912, 5.4) (1913, 6.1) (1914, 6.2) (1915, 5.9)
+    (1916, 6.3) (1917, 6.9) (1918, 6.5) (1919, 7.2) (1920, 6.8) (1921, 8.1)
+    (1922, 8) (1923, 7.8) (1924, 8.1) (1925, 8.3) (1926, 8.4) (1927, 8.4)
+    (1928, 8.6) (1929, 8.4) (1930, 8.8) (1931, 9.2) (1932, 9) (1933, 9.7)
+    (1934, 9.5) (1935, 8.3) (1936, 8) (1937, 7.6) (1938, 6.8) (1939, 6.4)
+    (1940, 6.3)
 };
 \addlegendentry{Homicide Rate}
-\addplot[name path=baseline_top, draw=none] coordinates {(1908,6)(1920,6)};
-\addplot[name path=baseline_bot, draw=none] coordinates {(1908,4.5)(1920,4.5)};
+\addplot[name path=baseline_top, draw=none] coordinates {(1908,7.2)(1920,7.2)};
+\addplot[name path=baseline_bot, draw=none] coordinates {(1908,4.6)(1920,4.6)};
 \addplot[fill=green!15] fill between[of=baseline_top and baseline_bot];
 \draw[dotted, thick, blue!70] (axis cs:1920,3) -- (axis cs:1920,11);
 \node[rotate=90, anchor=south, font=\scriptsize, fill=white, inner sep=1pt] at (axis cs:1920,6.5) {Volstead Act (1920)};
@@ -11024,10 +11025,10 @@ Prior to Prohibition, the national homicide rate hovered between 4.5 and 6 death
 \draw[dotted, thick, purple!70] (axis cs:1934,3) -- (axis cs:1934,11);
 \node[rotate=90, anchor=south, font=\scriptsize, fill=white, inner sep=1pt] at (axis cs:1934,6.5) {NFA (1934)};
 \node[font=\scriptsize, fill=green!10, rounded corners, inner sep=2pt] at (axis cs:1914,4.8) {Pre-Prohibition Baseline};
-\node[font=\scriptsize, fill=red!10, rounded corners, inner sep=2pt] at (axis cs:1926,10.5) {+78\% over baseline};
+\node[font=\scriptsize, fill=red!10, rounded corners, inner sep=2pt] at (axis cs:1926,10.5) {+60\% over baseline};
 \end{axis}
 \end{tikzpicture}
-\caption{U.S. homicide rate trajectory showing the direct correspondence between Prohibition (1920--1933) and the surge in lethal violence. The rate climbed 78\% above pre-Prohibition baselines, peaking in 1933, then fell sharply following Repeal. The green band marks the pre-Prohibition baseline range (4.5--6.0 per 100,000). The NFA was enacted \textit{after} the violence had already peaked and begun to decline---the legislative ``response'' arrived after the crisis had resolved itself.}
+\caption{U.S. homicide rate trajectory before, during and after Prohibition (1920--1933). The rate peaked in 1933 at 9.7, 60\% above its 1910--1919 average of 6.1, then fell sharply following Repeal. The green band marks the 1910--1919 range (4.6--7.2 per 100,000). The NFA was enacted in 1934, one year after the peak, when the rate stood at 9.5.}
 \label{fig:homicide-rate}
 \end{figure}
 
@@ -11074,8 +11075,8 @@ This divergence is analytically devastating. It proves that the surge in murders
 
 Public health data corroborates. In New Orleans, despite Prohibition enforcement, the death rate from liver cirrhosis \textit{rose} by 25.1 percent between 1920 and 1929---indicating that massive quantities of toxic illicit alcohol were still being consumed \cite{homicide_mortality}. When Prohibition ended in 1933, the cirrhosis death rate plummeted by 34.7 percent over the next decade as the market re-regulated, mirroring the simultaneous collapse in the national homicide rate. The ``noble experiment'' poisoned consumption.
 
-\paragraph{The Dual-Era Proof: Identical Algorithms, Identical Outputs.}
-The algorithmic isomorphism between the two prohibition eras becomes undeniable when their homicide trajectories are overlaid on a common timeline. Both eras are aligned at their respective pre-prohibition baselines (1910 and 1960). Both trajectories peak at approximately \textbf{9.8 homicides per 100,000} (the identical lethal zenith) before declining only when the underlying market dynamics shifted (repeal of Prohibition; natural waning of crack markets). The substances changed; the architecture produced the same output to the same decimal place.
+\paragraph{The Dual-Era Comparison: One Algorithm, Two Peaks.}
+The parallel between the two prohibition eras becomes visible when their homicide trajectories are overlaid on a common timeline. Both eras are aligned at their respective pre-prohibition baselines (1910 and 1960). The first era peaks at \textbf{9.7 homicides per 100,000} in 1933 and the second at \textbf{10.7} in 1980, with a further peak of 10.5 in 1991. The substances changed, and the two peaks landed one point apart.
 
 \begin{figure}[htbp]
 \centering
@@ -11092,27 +11093,39 @@ The algorithmic isomorphism between the two prohibition eras becomes undeniable 
     ytick={0,2,4,6,8,10,12},
     grid=major,
     grid style={dashed, gray!40},
-    mark size=3pt,
+    mark size=1.5pt,
     every axis title/.style={font=\bfseries\small, at={(0.5,1.05)}},
     legend style={at={(0.98,0.02)}, anchor=south east, font=\small},
 ]
 \addplot[thick, red!70!black, mark=*] coordinates {
-    (0, 4.6) (5, 5.9) (10, 6.8) (15, 8.1) (20, 9.0) (23, 9.8) (25, 8.5) (30, 6.2) (35, 5.5)
+    (0, 4.6) (1, 5.5) (2, 5.4) (3, 6.1) (4, 6.2) (5, 5.9)
+    (6, 6.3) (7, 6.9) (8, 6.5) (9, 7.2) (10, 6.8) (11, 8.1)
+    (12, 8) (13, 7.8) (14, 8.1) (15, 8.3) (16, 8.4) (17, 8.4)
+    (18, 8.6) (19, 8.4) (20, 8.8) (21, 9.2) (22, 9) (23, 9.7)
+    (24, 9.5) (25, 8.3) (26, 8) (27, 7.6) (28, 6.8) (29, 6.4)
+    (30, 6.3) (31, 6) (32, 5.9) (33, 5.1) (34, 5) (35, 5.7)
+    (36, 6.4) (37, 6.1) (38, 5.9) (39, 5.4) (40, 5.3)
 };
 \addlegendentry{Prohibition Era (1910 = Year 0)}
 \addplot[thick, blue!70!black, mark=square*, densely dashed] coordinates {
-    (0, 5.1) (5, 5.1) (10, 7.9) (15, 9.6) (20, 10.2) (25, 7.9) (31, 9.8) (35, 8.2) (39, 5.7)
+    (0, 4.7) (1, 4.7) (2, 4.8) (3, 4.9) (4, 5.1) (5, 5.5)
+    (6, 5.9) (7, 6.8) (8, 7.3) (9, 7.7) (10, 8.3) (11, 9.1)
+    (12, 9.4) (13, 9.7) (14, 10.1) (15, 9.9) (16, 9) (17, 9.1)
+    (18, 9.2) (19, 10) (20, 10.7) (21, 10.3) (22, 9.6) (23, 8.6)
+    (24, 8.4) (25, 8.4) (26, 9) (27, 8.7) (28, 9) (29, 9.3)
+    (30, 10) (31, 10.5) (32, 10) (33, 10.1) (34, 9.6) (35, 8.7)
+    (36, 7.9) (37, 7.4) (38, 6.8) (39, 6.2) (40, 6.1)
 };
 \addlegendentry{War on Drugs Era (1960 = Year 0)}
-\node[above, font=\scriptsize, red!60!black, fill=white, inner sep=1pt] at (axis cs:23,9.8) {\textbf{9.8} (1933)};
-\node[below right, font=\scriptsize, blue!60!black, fill=white, inner sep=1pt] at (axis cs:31,9.8) {\textbf{9.8} (1991)};
+\node[right, font=\scriptsize, red!60!black, fill=white, inner sep=1pt] at (axis cs:23.5,9.9) {\textbf{9.7} (1933)};
+\node[above, font=\scriptsize, blue!60!black, fill=white, inner sep=1pt] at (axis cs:20,10.7) {\textbf{10.7} (1980)};
 \draw[densely dotted, olive!80!black] (axis cs:10,0) -- (axis cs:10,12);
 \node[rotate=90, anchor=south, font=\tiny, olive!80!black, fill=white, inner sep=1pt] at (axis cs:10,3) {Volstead Act / CSA};
 \draw[densely dotted, purple!70!black] (axis cs:23,0) -- (axis cs:23,12);
 \node[rotate=90, anchor=south, font=\tiny, purple!70!black, fill=white, inner sep=1pt] at (axis cs:23,3) {Repeal / Peak Violence};
 \end{axis}
 \end{tikzpicture}
-\caption{\textbf{The Algorithm Is Pharmacologically Invariant.} Both prohibition eras are aligned at their pre-prohibition baselines. Both trajectories peak at 9.8 homicides per 100,000---the identical lethal zenith. The convergence is the mathematical output of the same algorithm ($P_{\text{uppet}}$ criminalizes inelastic demand $\rightarrow$ illicit market forms $\rightarrow$ competitive violence surges $\rightarrow$ $E$ harvests the terror). The substances change; the extraction kernel runs the same code. Sources: U.S.\ Vital Statistics; Bureau of the Census; FBI UCR.}
+\caption{\textbf{The Algorithm Is Pharmacologically Invariant.} Both prohibition eras are aligned at their pre-prohibition baselines. The first peaks at 9.7 homicides per 100,000 in 1933 and the second at 10.7 in 1980. The framework reads the two peaks as outputs of the same algorithm ($P_{\text{uppet}}$ criminalizes inelastic demand $\rightarrow$ illicit market forms $\rightarrow$ competitive violence surges $\rightarrow$ $E$ harvests the terror). The substances change; the extraction kernel runs the same code. Source: National Center for Health Statistics, Vital Statistics.}
 \label{fig:dual_era_homicide}
 \end{figure}
 
