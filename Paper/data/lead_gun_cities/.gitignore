@@ -1,0 +1,2 @@
+# Raw downloads (~320 MB). URLs and SHA-256 for each file are in DATA_LOG.md; build_dataset.py fetches them again.
+sources/

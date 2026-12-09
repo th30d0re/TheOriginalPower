@@ -1,0 +1,97 @@
+Lead, poverty, and gun violence
+
+Chicago
+  unit: community area
+  years: lead 1999-2003; shootings 2021-2025; poverty ACS 2020-2024
+  n = 77
+  lead measure: Share of screened children under 6 with an elevated blood-lead test, counts summed over 1999-2003
+  violence measure: Gunshot-injury victims per 10,000 residents per year, 2021-2025
+  lead     Pearson r = +0.881   Spearman rho = +0.871
+  poverty  Pearson r = +0.784   Spearman rho = +0.868
+  partial r, lead controlling for poverty = +0.774
+  sources: https://data.cityofchicago.org/resource/v2z5-jyrq.csv?$limit=100000 | https://data.cityofchicago.org/d/gumc-mgzr
+
+Philadelphia
+  unit: census tract
+  years: lead 2013-2015; shootings 2019-2025; poverty ACS 2020-2024
+  n = 236
+  lead measure: Share of screened children with blood lead at least 5 mcg/dL; redacted tracts dropped
+  violence measure: Shooting victims per 10,000 residents per year; officer-involved records excluded
+  lead     Pearson r = +0.547   Spearman rho = +0.621
+  poverty  Pearson r = +0.553   Spearman rho = +0.644
+  partial r, lead controlling for poverty = +0.441
+  sources: https://opendataphilly.org/datasets/philadelphia-child-blood-lead-levels/ | https://opendataphilly.org/datasets/shooting-victims/
+
+New York City
+  unit: 2010 neighborhood tabulation area
+  years: lead 2011-2015; shootings 2019-2025; poverty ACS 2020-2024
+  n = 188
+  lead measure: Children under 6 with blood lead at least 5 mcg/dL, as a share of those tested (published per 1,000)
+  violence measure: NYPD shooting victims per 10,000 residents per year
+  lead     Pearson r = +0.090   Spearman rho = +0.309
+  poverty  Pearson r = +0.720   Spearman rho = +0.663
+  partial r, lead controlling for poverty = -0.197
+  sources: https://raw.githubusercontent.com/nychealth/EHDP-data/production/indicators/data/2216.json | https://data.cityofnewyork.us/d/833y-fsy8
+
+Detroit
+  unit: 2010 census tract
+  years: lead 2017 (>=4.5 mcg/dL, under 6); nonfatal shootings 2014-2016; poverty ACS 2020-2024
+  n = 262
+  lead measure: Share of tested children under 6 with blood lead above 4.5 mcg/dL; cells under 6 tests dropped
+  violence measure: Confirmed nonfatal shooting victims per 10,000 residents per year (fatal shootings are not in this file)
+  lead     Pearson r = +0.119   Spearman rho = +0.309
+  poverty  Pearson r = +0.106   Spearman rho = +0.194
+  partial r, lead controlling for poverty = +0.123
+  sources: https://detroitdata.org/dataset/leadbloodlevels-2017-bytract-20181129 | https://data.detroitmi.gov/datasets/detroitmi::dpd-non-fatal-shooting-offenses-victims-confirmed
+
+Milwaukee
+  unit: census tract
+  years: lead 2018-2021; firearm homicide and aggravated assault 2018-2021; poverty ACS 2020-2024
+  n = 209
+  lead measure: Share of tested children under 6 counted as lead poisoned by Wisconsin DHS; tests under 6 dropped
+  violence measure: NIBRS 09A and 13A incidents with a firearm weapon, per 10,000 residents per year (one row per case)
+  lead     Pearson r = +0.734   Spearman rho = +0.747
+  poverty  Pearson r = +0.443   Spearman rho = +0.629
+  partial r, lead controlling for poverty = +0.671
+  sources: https://www.arcgis.com/home/item.html?id=0d81d3d471734d769aa09a091fc6dfd9 | https://data.milwaukee.gov/dataset/5a537f5c-10d7-40a2-9b93-3527a4c89fbd/resource/395db729-a30a-4e53-ab66-faeb5e1899c8/download/wibrarchive.csv
+
+Minneapolis
+  unit: census tract
+  years: lead 2020-2024 (>=5 mcg/dL); shots-fired calls 2020-2024; poverty ACS 2020-2024
+  n = 54
+  lead measure: Share of tested children with blood lead at least 5 mcg/dL; MDH suppressed counts (shown as 1-4) dropped
+  violence measure: Minneapolis shots-fired calls per 10,000 residents per year
+  lead     Pearson r = +0.435   Spearman rho = +0.660
+  poverty  Pearson r = +0.197   Spearman rho = +0.499
+  partial r, lead controlling for poverty = +0.425
+  sources: https://mndata.web.health.state.mn.us/lead/data_download.html | https://services.arcgis.com/afSMGVsC7QlRK1kZ/arcgis/rest/services/Shots_Fired_2020/FeatureServer
+
+United States, states
+  unit: state
+  years: lead 2019-2021 (>=5 mcg/dL); firearm homicide 2019-2021; poverty SAIPE 2019-2021 mean
+  n = 27
+  lead measure: Share of tested children under 72 months with a confirmed blood lead level of at least 5 mcg/dL; counts summed over 2019-2021
+  violence measure: CDC firearm homicide deaths per 100,000 per year, pooled 2019-2021 (crude)
+  lead     Pearson r = -0.231   Spearman rho = -0.147
+  poverty  Pearson r = +0.658   Spearman rho = +0.627
+  partial r, lead controlling for poverty = -0.113
+  sources: https://www.cdc.gov/lead-prevention/php/data/national-surveillance-data.html | https://data.cdc.gov/resource/fpsi-y8tj
+
+United States, counties
+  unit: county
+  years: lead 2019-2020 (>=5 mcg/dL); firearm homicide 2019-2020; poverty SAIPE 2019-2020 mean
+  n = 284
+  lead measure: Share of tested children under 72 months with confirmed blood lead at least 5 mcg/dL; a county is kept only when both 2019 and 2020 are unsuppressed
+  violence measure: CDC WONDER firearm homicide deaths per 100,000 per year, 2019-2020 pooled (injury intent homicide, firearm mechanism). Counties with fewer than 10 deaths are suppressed and omitted
+  lead     Pearson r = +0.231   Spearman rho = +0.125
+  poverty  Pearson r = +0.524   Spearman rho = +0.584
+  partial r, lead controlling for poverty = +0.128
+  sources: https://www.cdc.gov/lead-prevention/php/data/state-surveillance-data.html | https://wonder.cdc.gov/
+
+Chicago sanity check: Pearson r(lead, shootings) = 0.881 (published figure 0.88). Pearson r(poverty, shootings) = 0.784 (published figure 0.79).
+
+Not computed
+- Baltimore: Baltimore: the BNIA / Open Baltimore CSA layer (ebll10–ebll19, 55 areas) has 454 zeros out of 550 year-cells and only 17 areas with any positive value. That is not a usable citywide series of tested-child shares. Maryland's machine-readable lead tables found in this pass are county totals, not neighborhoods.
+- Cleveland: Cleveland: Cuyahoga County Board of Health publishes census-tract elevated-lead maps as PDFs, and Healthy Northeast Ohio publishes a dashboard. No bulk tract or neighborhood table of tested-child shares was found to download.
+- St. Louis: St. Louis: the city open-data catalog distributes childhood lead reports as PDFs. Missouri's EPHT query tool does not publish a bulk ZIP or tract file. A 2010-2015 tract table circulates inside a teaching package credited to a 2016 Reuters story; that repackaged file was not used.
+- Washington, Vermont, and Puerto Rico county files: The CDC state-surveillance page pattern returns HTTP 404 for the Washington, Vermont, and Puerto Rico county workbooks, so those jurisdictions are not in the county correlation. Washington is in the state correlation, which uses the national workbook.

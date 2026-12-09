@@ -1,0 +1,18 @@
+[
+  {
+    "place": "Baltimore",
+    "reason": "Baltimore: the BNIA / Open Baltimore CSA layer (ebll10\u2013ebll19, 55 areas) has 454 zeros out of 550 year-cells and only 17 areas with any positive value. That is not a usable citywide series of tested-child shares. Maryland's machine-readable lead tables found in this pass are county totals, not neighborhoods."
+  },
+  {
+    "place": "Cleveland",
+    "reason": "Cleveland: Cuyahoga County Board of Health publishes census-tract elevated-lead maps as PDFs, and Healthy Northeast Ohio publishes a dashboard. No bulk tract or neighborhood table of tested-child shares was found to download."
+  },
+  {
+    "place": "St. Louis",
+    "reason": "St. Louis: the city open-data catalog distributes childhood lead reports as PDFs. Missouri's EPHT query tool does not publish a bulk ZIP or tract file. A 2010-2015 tract table circulates inside a teaching package credited to a 2016 Reuters story; that repackaged file was not used."
+  },
+  {
+    "place": "Washington, Vermont, and Puerto Rico county files",
+    "reason": "The CDC state-surveillance page pattern returns HTTP 404 for the Washington, Vermont, and Puerto Rico county workbooks, so those jurisdictions are not in the county correlation. Washington is in the state correlation, which uses the national workbook."
+  }
+]
