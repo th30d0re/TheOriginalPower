@@ -1,0 +1,138 @@
+[
+ {
+  "place": "Chicago",
+  "n": 77,
+  "rLead": 0.88,
+  "rPoverty": 0.78,
+  "leadAlone": 0.78,
+  "povertyAlone": 0.61,
+  "both": 0.85,
+  "leadYears": [
+   1999,
+   2003
+  ],
+  "violenceYears": [
+   2021,
+   2025
+  ]
+ },
+ {
+  "place": "Milwaukee",
+  "n": 209,
+  "rLead": 0.73,
+  "rPoverty": 0.44,
+  "leadAlone": 0.54,
+  "povertyAlone": 0.2,
+  "both": 0.56,
+  "leadYears": [
+   2018,
+   2021
+  ],
+  "violenceYears": [
+   2018,
+   2021
+  ]
+ },
+ {
+  "place": "Philadelphia",
+  "n": 236,
+  "rLead": 0.55,
+  "rPoverty": 0.55,
+  "leadAlone": 0.3,
+  "povertyAlone": 0.31,
+  "both": 0.44,
+  "leadYears": [
+   2013,
+   2015
+  ],
+  "violenceYears": [
+   2019,
+   2025
+  ]
+ },
+ {
+  "place": "Minneapolis",
+  "n": 54,
+  "rLead": 0.43,
+  "rPoverty": 0.2,
+  "leadAlone": 0.19,
+  "povertyAlone": 0.04,
+  "both": 0.21,
+  "leadYears": [
+   2020,
+   2024
+  ],
+  "violenceYears": [
+   2020,
+   2024
+  ]
+ },
+ {
+  "place": "New York City",
+  "n": 188,
+  "rLead": 0.09,
+  "rPoverty": 0.72,
+  "leadAlone": 0.01,
+  "povertyAlone": 0.52,
+  "both": 0.54,
+  "leadYears": [
+   2011,
+   2015
+  ],
+  "violenceYears": [
+   2019,
+   2025
+  ]
+ },
+ {
+  "place": "Detroit",
+  "n": 262,
+  "rLead": 0.12,
+  "rPoverty": 0.11,
+  "leadAlone": 0.01,
+  "povertyAlone": 0.01,
+  "both": 0.03,
+  "leadYears": [
+   2017,
+   2017
+  ],
+  "violenceYears": [
+   2014,
+   2016
+  ]
+ },
+ {
+  "place": "US states",
+  "n": 27,
+  "rLead": -0.23,
+  "rPoverty": 0.66,
+  "leadAlone": 0.05,
+  "povertyAlone": 0.43,
+  "both": 0.44,
+  "leadYears": [
+   2019,
+   2021
+  ],
+  "violenceYears": [
+   2019,
+   2021
+  ]
+ },
+ {
+  "place": "US counties",
+  "n": 284,
+  "rLead": 0.23,
+  "rPoverty": 0.52,
+  "leadAlone": 0.05,
+  "povertyAlone": 0.27,
+  "both": 0.29,
+  "leadYears": [
+   2019,
+   2020
+  ],
+  "violenceYears": [
+   2019,
+   2020
+  ]
+ }
+]

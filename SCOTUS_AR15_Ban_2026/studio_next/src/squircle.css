@@ -1,0 +1,195 @@
+/* Shared squircle controls — Original Power palette */
+:root {
+  --sq-radius: 14px;
+  --sq-fallback-radius: 10px;
+  --sq-bg: linear-gradient(165deg, rgba(232, 201, 155, 0.14), rgba(8, 24, 39, 0.92));
+  --sq-border: rgba(232, 201, 155, 0.38);
+  --sq-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --sq-inner: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --sq-press: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+  --sq-lift: 0 4px 14px rgba(0, 0, 0, 0.32);
+  --sq-h: 32px;
+}
+
+.os-btn,
+.sq-btn,
+.transport button,
+.header-actions button:not(.squircle-toggle),
+.timeline-label button,
+.dictate-btn,
+.inline-note button,
+.fc-selection button,
+.slide-editor button,
+.composer button,
+.drawer button {
+  --squircle: var(--sq-fallback-radius);
+  border-radius: var(--squircle);
+  corner-shape: round;
+  min-height: var(--sq-h);
+  line-height: 1.25;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--sq-border);
+  background: var(--sq-bg);
+  color: var(--text);
+  box-shadow: var(--sq-shadow), var(--sq-inner);
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+@supports (corner-shape: squircle) {
+  .os-btn,
+  .sq-btn,
+  .transport button,
+  .header-actions button:not(.squircle-toggle),
+  .timeline-label button,
+  .dictate-btn,
+  .inline-note button,
+  .fc-selection button,
+  .slide-editor button,
+  .composer button,
+  .drawer button {
+    --squircle: var(--sq-radius);
+    corner-shape: squircle;
+  }
+}
+
+.os-btn:hover:not(:disabled),
+.sq-btn:hover:not(:disabled),
+.transport button:hover:not(:disabled) {
+  border-color: var(--parchment);
+  transform: translateY(-1px);
+  box-shadow: var(--sq-lift), var(--sq-inner);
+  color: var(--parchment);
+}
+
+.os-btn:active:not(:disabled),
+.sq-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: var(--sq-press);
+}
+
+.os-btn:focus-visible,
+.sq-btn:focus-visible,
+.sq-toggle input:focus-visible + .sq-toggle-ui {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.os-btn.primary,
+.sq-btn--primary,
+.transport .os-btn.primary,
+.glass-transport .os-btn.primary,
+.glass-transport > .os-btn.primary,
+.composer button.primary {
+  background: linear-gradient(165deg, #f1e6d2, var(--parchment));
+  color: #0d1b2a;
+  border-color: #c9a86c;
+}
+
+.glass-transport > .os-btn.primary:disabled,
+.os-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  background: #8a6a45;
+  color: #f1e6d2;
+}
+
+.os-btn.active,
+.mode-switch .os-btn.active,
+.sq-btn--selected {
+  background: linear-gradient(165deg, #f0c46a, var(--amber));
+  color: #0d1b2a;
+  border-color: var(--amber);
+  box-shadow: var(--sq-lift), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.os-btn.icon-only,
+.sq-btn--icon {
+  padding: 0.35rem;
+  min-width: var(--sq-h);
+  text-align: center;
+}
+
+.transport .os-btn.play {
+  min-width: 2.75rem;
+  font-size: 13px;
+}
+
+.sq-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 11px;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.sq-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.sq-toggle-ui {
+  pointer-events: none;
+  width: 42px;
+  height: 26px;
+  border-radius: 13px;
+  corner-shape: round;
+  border: 1px solid var(--sq-border);
+  background: rgba(8, 24, 39, 0.85);
+  box-shadow: var(--sq-inner);
+  position: relative;
+  flex-shrink: 0;
+}
+
+@supports (corner-shape: squircle) {
+  .sq-toggle-ui {
+    corner-shape: squircle;
+    border-radius: 16px;
+  }
+}
+
+.sq-toggle-ui::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  background: var(--muted);
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.sq-toggle input:checked + .sq-toggle-ui {
+  background: linear-gradient(165deg, #f0c46a, var(--amber));
+  border-color: var(--amber);
+}
+
+.sq-toggle input:checked + .sq-toggle-ui::after {
+  transform: translateX(16px);
+  background: #0d1b2a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .os-btn,
+  .sq-btn,
+  .sq-toggle-ui::after {
+    transition: none;
+  }
+  .os-btn:hover:not(:disabled),
+  .sq-btn:hover:not(:disabled) {
+    transform: none;
+  }
+}

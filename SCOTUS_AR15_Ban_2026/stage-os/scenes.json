@@ -1,0 +1,242 @@
+[
+  {
+    "match": "Ms. Prelogar says these rifles blast through walls",
+    "scene": "walls",
+    "workspace": "tests",
+    "source": "wall_test_gunsite"
+  },
+  {
+    "match": "the rifle guarding your building is an F N SCAR",
+    "scene": "piston",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "Here is how this review works",
+    "scene": "method",
+    "workspace": "tests",
+    "source": "second_amendment"
+  },
+  {
+    "match": "Let's hold onto Justice Kagan's word",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "Let's listen to Justice Kagan's phrase",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "The engineering reality goes deeper",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "cfr478"
+  },
+  {
+    "match": "So where is the Court headed",
+    "scene": "bench",
+    "workspace": "tests",
+    "source": "argument_audio"
+  },
+  {
+    "match": "Right now this looks like five to four",
+    "scene": "bench",
+    "workspace": "tests",
+    "source": "argument_audio"
+  },
+  {
+    "match": "On the other side, three justices",
+    "scene": "bench",
+    "workspace": "tests",
+    "source": "argument_audio"
+  },
+  {
+    "match": "That puts Justice Barrett and Chief Justice",
+    "scene": "bench",
+    "workspace": "tests",
+    "source": "argument_audio"
+  },
+  {
+    "match": "There is the military-use bug and the Staples",
+    "scene": "trigger",
+    "workspace": "tests",
+    "source": "staples603"
+  },
+  {
+    "match": "Let's check those counts",
+    "scene": "registry",
+    "workspace": "tests",
+    "source": "sar_registry"
+  },
+  {
+    "match": "She says you can still get",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "connecticut_law"
+  },
+  {
+    "match": "Let's put the ninety-one-row",
+    "scene": "scorecard",
+    "workspace": "tests",
+    "source": "docket"
+  },
+  {
+    "match": "Let's run the three filters",
+    "scene": "scorecard",
+    "workspace": "tests",
+    "source": "docket"
+  },
+  {
+    "match": "Intersect all three filters",
+    "scene": "scorecard",
+    "workspace": "tests",
+    "source": "docket"
+  },
+  {
+    "match": "look at Connecticut's own",
+    "scene": "states",
+    "workspace": "tests",
+    "source": "cdc_state_homicide"
+  },
+  {
+    "match": "Let's take that gun-law question",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "levitt2004"
+  },
+  {
+    "match": "Here is the strongest reply",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "Now let's step away from street markets",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "So what tracks gun violence best",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "Street markets hit that generation",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "Let's look at who paid the heaviest price",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "Why did homicide surge in both eras",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "Justice Kavanaugh just mentioned the murders",
+    "scene": "crime",
+    "workspace": "tests",
+    "source": "bjs"
+  },
+  {
+    "match": "She mentioned old laws about gunfire in cities",
+    "scene": "map",
+    "workspace": "tests",
+    "source": "mapping_inequality"
+  },
+  {
+    "match": "Stop the tape right there",
+    "scene": "stop-tape",
+    "workspace": "tape",
+    "source": "argument_audio"
+  },
+  {
+    "match": "Now let's read the two laws",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "Test the reason like code",
+    "scene": "test-reason",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "Why review precedent like production software",
+    "scene": "exploits",
+    "workspace": "bugs",
+    "source": "heller627"
+  },
+  {
+    "match": "Let's start with the specification itself",
+    "scene": "amendment-diagram",
+    "workspace": "proofs",
+    "source": "second_amendment"
+  },
+  {
+    "match": "Justices, the founding generation spoke about arms",
+    "scene": "framers-quotes",
+    "workspace": "proofs",
+    "source": "fed46"
+  },
+  {
+    "match": "Now let's look at the history Sauer named",
+    "scene": "cruikshank-logan",
+    "workspace": "rulings",
+    "source": "cruikshank553"
+  },
+  {
+    "match": "Now let's load the codebase",
+    "scene": "bug-patch",
+    "workspace": "bugs",
+    "source": "miller178"
+  },
+  {
+    "match": "Heller in two thousand eight",
+    "scene": "real-ruling",
+    "workspace": "rulings",
+    "source": "heller627"
+  },
+  {
+    "match": "Four more rulings completed the stack",
+    "scene": "default",
+    "workspace": "rulings",
+    "source": "mcdonald750"
+  },
+  {
+    "match": "Bruen in twenty twenty-two",
+    "scene": "proof-lines",
+    "workspace": "proofs",
+    "source": "bruen17"
+  },
+  {
+    "match": "Now let's check the two statutes",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "cook_county_law"
+  },
+  {
+    "match": "Connecticut enacted its ban",
+    "scene": "features",
+    "workspace": "tests",
+    "source": "connecticut_law"
+  },
+  {
+    "match": "Let's strip those parts off the rifle",
+    "scene": "strip",
+    "workspace": "tests",
+    "source": "connecticut_law"
+  }
+]

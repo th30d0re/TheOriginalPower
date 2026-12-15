@@ -1,0 +1,118 @@
+.window-desktop {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.window-desktop .app-window {
+  pointer-events: auto;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  background: linear-gradient(155deg, rgba(20, 38, 58, 0.97), rgba(9, 24, 39, 0.97));
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+}
+
+.window-titlebar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid rgba(232, 201, 155, 0.22);
+  cursor: grab;
+  touch-action: none;
+  min-height: 0;
+}
+
+.window-titlebar h2 {
+  margin: 0;
+  flex: 1;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--parchment);
+  font-family: var(--font-title);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.window-body {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.window-lights {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.window-lights i {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.window-lights i:last-child {
+  background: var(--cyan);
+}
+
+/* The red circle is the close button. The click area is larger than the circle. */
+.window-titlebar .window-close {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  min-width: 0;
+  min-height: 0;
+  margin: -4px -7px -4px -7px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.window-close svg {
+  width: 14px;
+  height: 14px;
+}
+
+.window-close circle {
+  fill: var(--red);
+}
+
+.window-close path {
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.window-titlebar .window-close:hover circle {
+  filter: brightness(1.2);
+}
+
+.window-titlebar .window-close:focus-visible {
+  outline: 2px solid var(--parchment);
+  outline-offset: -3px;
+}
+
+.wm-popover {
+  position: fixed;
+  pointer-events: auto;
+  z-index: 90;
+}

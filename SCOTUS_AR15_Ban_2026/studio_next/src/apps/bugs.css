@@ -1,0 +1,329 @@
+/* Bugs app — theme tokens come from src/style.css. No absolute/fixed
+   positioning, no z-index, no negative margins: every chart mark is placed
+   with SVG coordinates instead. All text is 12px or larger. */
+
+.analysis-app-shell.bugs-app .eyebrow {
+  font-size: 12px;
+}
+
+.analysis-app-shell.bugs-app .section-title span {
+  font-size: 12px;
+}
+
+.analysis-app-shell.bugs-app table {
+  font-size: 12px;
+}
+
+.bugs-status {
+  padding: 40px 20px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.analysis-app-shell .legend i.bugs-chip.p0 { background: var(--red); }
+.analysis-app-shell .legend i.bugs-chip.p1 { background: var(--amber); }
+.analysis-app-shell .legend i.bugs-chip.p2 { background: var(--cyan); }
+.analysis-app-shell .legend i.bugs-chip.speaker {
+  background: var(--raised);
+  outline: 1px solid var(--parchment);
+  outline-offset: 1px;
+}
+
+.bugs-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  color: var(--text);
+}
+
+.bugs-svg text {
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.bugs-axis {
+  fill: var(--muted);
+}
+
+.current-row {
+  fill: rgba(232, 201, 155, 0.08);
+}
+
+.row-box {
+  fill: transparent;
+  stroke: transparent;
+}
+
+.bugs-row.selected .row-box {
+  fill: rgba(232, 201, 155, 0.05);
+  stroke: rgba(232, 201, 155, 0.45);
+}
+
+.bugs-row-id {
+  fill: var(--parchment);
+  font-weight: 600;
+}
+
+.bugs-row-short {
+  fill: var(--muted);
+}
+
+.bugs-level { font-weight: 600; }
+.bugs-level.level-P0,
+.bugs-hit.level-P0 { fill: var(--red); }
+.bugs-level.level-P1,
+.bugs-hit.level-P1 { fill: var(--amber); }
+.bugs-level.level-P2,
+.bugs-hit.level-P2 { fill: var(--cyan); }
+
+.bugs-track {
+  stroke: rgba(232, 201, 155, 0.18);
+  stroke-width: 1;
+}
+
+.bugs-hit {
+  cursor: pointer;
+}
+
+.bugs-hit:hover,
+.bugs-hit:focus-visible {
+  filter: brightness(1.3);
+  stroke: var(--text);
+  stroke-width: 2;
+}
+
+.bugs-count {
+  fill: var(--text);
+  font-weight: 600;
+}
+
+.bugs-playhead {
+  stroke: var(--parchment);
+  stroke-width: 1.5;
+}
+
+.bug-what {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.bug-patch {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.bug-patch strong {
+  color: var(--parchment);
+}
+
+.bug-places {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.bug-places button {
+  display: grid;
+  grid-template-columns: 44px 76px 170px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid rgba(232, 201, 155, 0.14);
+  border-radius: 6px;
+  background: rgba(7, 19, 31, 0.4);
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.bug-places button:hover,
+.bug-places button:focus-visible {
+  border-color: var(--amber);
+}
+
+.bug-places .ord {
+  color: var(--parchment);
+  font-weight: 600;
+}
+
+.bug-places .at {
+  color: var(--muted);
+  font-family: var(--font-mono);
+}
+
+.bug-places .who {
+  color: var(--text);
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.bug-places .quote {
+  color: var(--muted);
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.map-intersections {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 12px;
+  font-family: var(--font-mono);
+  line-height: 1.5;
+}
+
+.map-edge.link {
+  stroke: var(--amber);
+  opacity: 0.55;
+}
+
+.map-edge.mention {
+  stroke: var(--parchment);
+  opacity: 0.28;
+}
+
+.map-edge.faded {
+  opacity: 0.06;
+}
+
+.map-node circle.level-P0 { fill: var(--red); }
+.map-node circle.level-P1 { fill: var(--amber); }
+.map-node circle.level-P2 { fill: var(--cyan); }
+
+.map-node circle.speaker-node {
+  fill: var(--raised);
+  stroke: var(--parchment);
+  stroke-width: 1.5;
+}
+
+.map-node circle {
+  stroke: var(--bg);
+  stroke-width: 1.5;
+  cursor: pointer;
+}
+
+.map-node:hover circle,
+.map-node:focus-visible circle {
+  filter: brightness(1.3);
+}
+
+.map-node.selected circle {
+  stroke: var(--cyan);
+  stroke-width: 2.5;
+}
+
+.map-label {
+  fill: var(--text);
+}
+
+.map-node.faded {
+  opacity: 0.12;
+}
+
+.connection-groups {
+  display: grid;
+  gap: 10px;
+}
+
+.connection-groups strong {
+  color: var(--parchment);
+  font-size: 12px;
+}
+
+.connection-groups ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+}
+
+.connection-groups li {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.empty-connections {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.analysis-app-shell.bugs-app td.wrap {
+  white-space: normal;
+  text-align: left;
+}
+
+.map-label {
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.map-count {
+  fill: #0d1b2a;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.map-node.speaker .map-count {
+  fill: var(--parchment);
+}
+
+.bug-icon { flex: 0 0 auto; vertical-align: middle; }
+.level-chip, .level-chip-svg { color: var(--bg); font: 600 12px var(--font-mono); }
+.level-P0 { --bug-level-color: var(--red); }
+.level-P1 { --bug-level-color: var(--amber); }
+.level-P2 { --bug-level-color: var(--cyan); }
+.level-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--bug-level-color);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.level-chip-svg rect { fill: var(--bug-level-color); }
+.level-chip-svg text { fill: var(--bg); font-size: 12px; }
+.analysis-app-shell.bugs-app .level-chip { color: var(--bg); font-size: 12px; }
+.analysis-app-shell.bugs-app .legend > span { flex-wrap: wrap; }
+.analysis-app-shell.bugs-app .app-heading { flex-wrap: wrap; }
+.bug-label { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.bug-assignments { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.justice-bugs { min-width: 0; }
+.justice-bugs header { display: flex; align-items: center; gap: 12px; }
+.justice-bugs img { border-radius: 50%; object-fit: cover; }
+.justice-bugs h3 { font-size: 14px; }
+.justice-bugs p, .bug-owner { font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.assigned-bug { display: grid; gap: 8px; padding-block: 14px; border-top: 1px solid var(--muted); }
+.assigned-bug label { display: grid; gap: 6px; font-size: 12px; }
+.assigned-bug select { width: 100%; min-width: 0; background: var(--bg); color: var(--text); border: 1px solid var(--muted); border-radius: 5px; padding: 8px; font: inherit; }
+.bug-name-button { padding: 0; border: 0; background: transparent; color: var(--text); text-align: left; font: inherit; font-size: 12px; cursor: pointer; }
+.bugs-app button:focus-visible, .bugs-app select:focus-visible, .transcript-bug-chips button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.analysis-app-shell.bugs-app .segmented { flex-wrap: wrap; gap: 4px; }
+.analysis-app-shell.bugs-app .segmented legend { position: static; width: auto; height: auto; clip-path: none; overflow: visible; font-size: 12px; }
+.analysis-app-shell.bugs-app .section-title { flex-wrap: wrap; gap: 8px; }
+.analysis-app-shell.bugs-app .section-title h3 { min-width: 0; overflow-wrap: anywhere; }
+.bugs-chart-scroll, .bugs-map-card { overflow-x: auto; }
+.map-bug-icon { color: var(--bg); }
+.bug-places button { grid-template-columns: auto auto minmax(0, 1fr); }
+.bug-places .quote { grid-column: 1 / -1; white-space: normal; overflow-wrap: anywhere; }
+.transcript-bug-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; }
+.transcript-bug-chips button { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; max-width: 100%; min-width: 0; padding: 5px 7px; border: 1px solid var(--muted); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: 12px; text-align: left; cursor: pointer; }
+.transcript-bug-chips button > span:first-of-type { overflow-wrap: anywhere; min-width: 0; }
+
+.analysis-app-shell.bugs-app .justice-bugs header { justify-content: flex-start; }

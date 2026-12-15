@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "ad5bf39a29ab8db7",
+   "file": "ad5bf39a29ab8db7.wav",
+   "at": 1.0,
+   "text": "Asking why a citizen would ever face multiple attackers is a privileged question.",
+   "duration": 4.89
+  },
+  {
+   "id": "46d9b0e58897cff1",
+   "file": "46d9b0e58897cff1.wav",
+   "at": 3.0,
+   "text": "That leaves an unanchored list of exceptions with an open extension clause.",
+   "duration": 4.66
+  }
+ ]
+}

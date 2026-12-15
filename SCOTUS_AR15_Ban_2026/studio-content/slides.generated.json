@@ -1,0 +1,856 @@
+{
+  "version": 1,
+  "slides": [
+    {
+      "id": "s01-precedent-test-suite",
+      "kind": "checks",
+      "title": "Precedent test suite: Heller, Caetano, Bruen, and Rahimi",
+      "body": "Patterson opens at p. 4:9 by invoking Heller's text-first framework. Treating Supreme Court holdings as a test suite separates presumptively covered bearable arms at step one from the government's historical burden at step two.",
+      "cite": "Heller, 554 U.S. at 582, 627; Caetano, 577 U.S. at 411; Bruen, 597 U.S. at 24; Rahimi, 602 U.S. at 691–92",
+      "refs": ["Heller-582", "Heller-627", "Caetano-411", "Bruen-24", "C002"],
+      "in": 99.58,
+      "out": 109.58,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §1–§3; video/script_outline.md §1, §3",
+      "payload": {
+        "kind": "checks",
+        "title": "CI / Second Amendment Precedent Gate",
+        "checks": [
+          {
+            "name": "step1/plain_text_bearable_arms",
+            "status": "pass",
+            "detail": "Heller, 554 U.S. at 582; Caetano, 577 U.S. at 411: prima facie coverage extends to modern bearable arms."
+          },
+          {
+            "name": "step2/government_historical_burden",
+            "status": "pass",
+            "detail": "Bruen, 597 U.S. at 24: government must supply historical analogues matching both How (burden) and Why (justification)."
+          },
+          {
+            "name": "exclusion/conjunctive_dangerous_and_unusual",
+            "status": "pass",
+            "detail": "Heller, 554 U.S. at 627: historical exclusion requires both dangerousness and unusualness in society at large."
+          },
+          {
+            "name": "ordinances/categorical_home_possession_ban",
+            "status": "pending",
+            "detail": "Cook County Code § 54-211 (enacted 1993) and Conn. Gen. Stat. § 53-202a (2013) under review."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02-carry-vs-possession-diff",
+      "kind": "diff",
+      "title": "Burden diff: public-carry affray rules vs. home-possession bans",
+      "body": "Thomas isolates home possession at p. 6:22, and Patterson reiterates at p. 9:5 that this case concerns possession in the home. Caveat on F4: Sotomayor asked about public carry at p. 7:18 and p. 8:9, so attributing a home-possession non sequitur to her question is weak; the How burden gap governs respondents' step-two defense (B10).",
+      "cite": "Transcript p. 6:22–9:9; Formal/Fallacies.lean :: lighter_burden_is_no_analogue",
+      "refs": ["F4", "B10", "carry_rule_does_not_license_possession_ban", "lighter_burden_is_no_analogue"],
+      "in": 308.74,
+      "out": 320.74,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F4; analysis/pro2a_audit.md §B10",
+      "payload": {
+        "kind": "diff",
+        "file": "bruen_step2/how_burden.rule",
+        "hunks": [
+          {
+            "header": "@@ -1,5 +1,5 @@",
+            "lines": [
+              { "op": " ", "text": "-- Historical affray / public-carry tradition (Bruen, 597 U.S. at 40–46)" },
+              { "op": "-", "text": "allowRegulation (r : Law) := restrictsPublicCarryWithTerror r" },
+              { "op": "-", "text": "require HowMatch : burden r <= burden affrayCarryRule" },
+              { "op": "+", "text": "allowRegulation (r : Law) := bansPeaceableHomePossession r" },
+              { "op": "+", "text": "-- FAILS HowMatch: burden homePossessionBan > burden publicCarryRule" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s03-b1-common-use-ordering",
+      "kind": "review",
+      "title": "Dropped ball B1: unordered common-use criteria create the day-one trap",
+      "body": "Ranked first among challenger dropped balls: shifting definitions across p. 10:2–14:11 make common use look like a race between shoppers and legislatures.",
+      "cite": "Transcript p. 10:9–14:11; Heller, 554 U.S. at 582, 627",
+      "refs": ["B1", "T3"],
+      "in": 529.06,
+      "out": 541.06,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B1",
+      "payload": {
+        "kind": "review",
+        "author": "pro2a-audit",
+        "path": "challengers/common_use_structure.arg",
+        "line": "p. 10:2–14:11",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "Well, then -- then common use doesn't seem to make much sense.",
+        "body": "Patterson alternates among presumptive textual coverage, ownership by ordinary citizens, broad semiautomatic categorization, and legislative environment without ordering them. Clean repair: step-one text covers all bearable arms; established national common lawful use provides a sufficient safe harbor resolving these decades-old rifles; for a newly introduced arm lacking market history, the government retains the step-two historical burden."
+      }
+    },
+    {
+      "id": "s04-t3-local-circularity",
+      "kind": "lean",
+      "title": "Theorem T3: measuring common use inside a banning jurisdiction is vacuous",
+      "body": "At p. 19:2, Patterson points to prevalence and legislative treatment across the states. Cook County banned these rifles in 1993 (C002). Under the empirical premise that a local ban suppresses local lawful ownership, measuring common use locally lets every ban manufacture its own validity.",
+      "cite": "Formal/SecondAmendment.lean :: SecondAmendment.local_common_use_is_vacuous",
+      "refs": ["T3", "C002", "local_common_use_is_vacuous", "national_common_use_constrains"],
+      "in": 778.47,
+      "out": 789.47,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §4 (T3)",
+      "payload": {
+        "kind": "lean",
+        "theorem": "local_common_use_is_vacuous",
+        "hyps": [
+          { "name": "banKillsLocalUse", "type": "∀ a, Ban a → ¬ CommonLocal a" },
+          { "name": "allDangerous", "type": "∀ a, D a" },
+          { "name": "test", "type": "∀ a, Valid a ↔ (D a ∧ ¬ CommonLocal a)" }
+        ],
+        "goal": "∀ a, Ban a → Valid a",
+        "highlight": 0
+      }
+    },
+    {
+      "id": "s05-t4-lethality-closure",
+      "kind": "lean",
+      "title": "Theorem T4: feature-based rifle bans fail upward closure in muzzle energy",
+      "body": "At p. 22:4–17, Sotomayor and Patterson clash over deer hunting and rifle power. Both challenged laws ban named models and cosmetic or ergonomic features while omitting any caliber or muzzle-energy threshold (C069). Premised on unbanned bolt-action hunting rifles carrying higher muzzle energy than 5.56 carbines (C049, load-specific empirical premise), muzzle energy fails to define the banned set; wound-ballistics comparisons remain contested.",
+      "cite": "Formal/SecondAmendment.lean :: SecondAmendment.ban_is_not_a_lethality_rule",
+      "refs": ["T4", "C049", "C050", "C069", "ban_is_not_a_lethality_rule"],
+      "in": 942.44,
+      "out": 954.44,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §5 (T4, T4 strengthened)",
+      "payload": {
+        "kind": "lean",
+        "theorem": "ban_is_not_a_lethality_rule",
+        "hyps": [
+          { "name": "hAR", "type": "Banned ar15" },
+          { "name": "hBolt", "type": "¬ Banned boltRifle" },
+          { "name": "hL", "type": "L ar15 ≤ L boltRifle" }
+        ],
+        "goal": "¬ (∀ a b, Banned a → L a ≤ L b → Banned b)",
+        "highlight": 2
+      }
+    },
+    {
+      "id": "s06-f3-defensive-frequency",
+      "kind": "review",
+      "title": "Fallacy F3: defensive firing frequency substituted for common lawful use",
+      "body": "Sotomayor shifts the metric from lawful possession by millions of owners to proven defensive-discharge and public-carry episodes (p. 9:2, p. 22:23, p. 27:7).",
+      "cite": "Transcript p. 27:7; Formal/Fallacies.lean :: common_use_does_not_imply_frequent_defense",
+      "refs": ["F3", "common_use_does_not_imply_frequent_defense", "frequency_test_contradicts_heller", "Heller-625"],
+      "in": 1176.98,
+      "out": 1188.98,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F3",
+      "payload": {
+        "kind": "review",
+        "author": "logic-review",
+        "path": "bench/sotomayor_common_use.arg",
+        "line": "p. 9:2, p. 27:7–12",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "The effectiveness of this rifle is not in the hunting. It's not in self-defense. It's used very infrequently for both of those things.",
+        "body": "Heller asks whether an arm is typically possessed by law-abiding citizens for lawful purposes (554 U.S. at 625). Lawful household readiness does not entail frequent gunfire. Requiring frequent defensive discharge is an invalid inference (common_use_does_not_imply_frequent_defense) and, if applied evenly under rare-discharge premises, conflicts with Heller's handgun holding. Counter-reading: Sotomayor may be testing whether 'use' requires active deployment."
+      }
+    },
+    {
+      "id": "s07-f12-strengthened",
+      "kind": "lean",
+      "title": "F12 strengthened: citing the right of self-protection to restrict self-protection",
+      "body": "At p. 30:24, Sotomayor says AR-15 ownership leaves 'the minority basically trumping the right of people to protect themselves.' On a democratic-choice reading, majority opposition cannot vote away an individual right (majority_opposition_does_not_negate_protection). On the literal constitutional reading, Heller places individual self-defense at the core of the Second Amendment, while DeShaney (1989) and Castle Rock (2005) reject a general constitutional right to state protection against private violence—a distinction Patterson left undeveloped (B5).",
+      "cite": "Formal/Fallacies.lean :: Fallacies.self_protection_cannot_justify_its_own_restriction",
+      "refs": ["F12", "B5", "T6", "self_protection_cannot_justify_its_own_restriction", "no_positive_right_no_trump", "majority_opposition_does_not_negate_protection"],
+      "in": 1373.40,
+      "out": 1387.40,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F12, §F12 strengthened; analysis/pro2a_audit.md §B5",
+      "payload": {
+        "kind": "lean",
+        "theorem": "self_protection_cannot_justify_its_own_restriction",
+        "hyps": [
+          { "name": "hHeld", "type": "SelfProtectRight owner" },
+          { "name": "hBurden", "type": "BurdenedByBan owner" },
+          { "name": "rightLimitsGov", "type": "∀ p, SelfProtectRight p → BurdenedByBan p → ¬ Justifies" }
+        ],
+        "goal": "¬ Justifies",
+        "highlight": 0
+      }
+    },
+    {
+      "id": "s08-challenger-day-one-lint",
+      "kind": "lint",
+      "title": "Challenger lint pass: Kagan and Gorsuch day-one exchanges (P1, P7, P6, P2)",
+      "body": "Applying the same logical audit to the challengers' side flags four overbroad inferences across p. 32:16–40:22.",
+      "cite": "Transcript p. 32:16–40:22; Formal/Pro2AAudit.lean",
+      "refs": ["P1", "P2", "P6", "P7", "p1_class_prevalence_does_not_transfer", "p2_militia_requirement_conflict", "p6_cannot_ban_does_not_mean_cannot_regulate"],
+      "in": 1835.32,
+      "out": 1848.32,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §P1, §P2, §P6, §P7",
+      "payload": {
+        "kind": "lint",
+        "file": "challengers/day_one_and_lineage.arg",
+        "items": [
+          {
+            "loc": "p. 32:16",
+            "rule": "P1/class-division",
+            "level": "error",
+            "speaker": "patterson",
+            "message": "Membership in the broad semiautomatic-rifle class requires an explicit material-similarity rule to transfer prevalence to a new design (p1_class_prevalence_does_not_transfer)."
+          },
+          {
+            "loc": "p. 34:2",
+            "rule": "P7/staples-scope",
+            "level": "warning",
+            "speaker": "patterson",
+            "message": "Staples (511 U.S. at 603, 611–12) supplies mens rea support on lawful semiautomatic ownership; elevating select-fire into the sole constitutional boundary requires additional Second Amendment proof."
+          },
+          {
+            "loc": "p. 37:20",
+            "rule": "P6/ban-vs-regulation",
+            "level": "warning",
+            "speaker": "patterson",
+            "message": "Answering 'Yes' to whether the state 'cannot act' overstates immunity; barring a categorical possession ban leaves carry, sensitive-place, and misuse laws open (p6_cannot_ban_does_not_mean_cannot_regulate)."
+          },
+          {
+            "loc": "p. 40:12",
+            "rule": "P2/militia-conjunction",
+            "level": "info",
+            "speaker": "gorsuch",
+            "message": "Testing dual self-defense and militia utility works as a sufficient safe harbor; making militia utility mandatory would conflict with Caetano, 577 U.S. at 411–412 (p2_militia_requirement_conflict)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s09-o1-heller-scope-checks",
+      "kind": "checks",
+      "title": "Heller handgun anchor, magazine scope, and O1 base-rate check",
+      "body": "At p. 44:7–45:11, Kavanaugh separates magazine capacity from the rifle ban and presses Heller's handgun comparison, while Patterson's raw murder count overreaches as an intrinsic-lethality metric (O1).",
+      "cite": "Transcript p. 44:7–45:11; Heller, 554 U.S. at 628–29",
+      "refs": ["O1", "Heller-629", "C004"],
+      "in": 2072.98,
+      "out": 2083.98,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §O1; analysis/justice_map.md §Kavanaugh",
+      "payload": {
+        "kind": "checks",
+        "title": "Doctrinal & Empirical Check (p. 44:7–45:11)",
+        "checks": [
+          {
+            "name": "heller/misuse_does_not_defeat_protected_class",
+            "status": "pass",
+            "detail": "Heller protected handguns despite their role in the overwhelming majority of firearm homicides (554 U.S. at 628–29)."
+          },
+          {
+            "name": "scope/magazine_limits_not_presented",
+            "status": "pass",
+            "detail": "Kavanaugh confirms at p. 45:7 that detachable-magazine restrictions present a distinct issue outside the question granted."
+          },
+          {
+            "name": "challenger_metric/o1_aggregate_homicide_comparison",
+            "status": "fail",
+            "detail": "O1 base-rate neglect: comparing ~7,000 handgun murders with ~420 rifle murders conflates stock size and concealability with per-incident lethality (subtype split unverified in C004)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s10-b3-lineage-staples",
+      "kind": "review",
+      "title": "Dropped ball B3: distinguishing R&D ancestry from operating mechanism",
+      "body": "Ranked third among challenger dropped balls: Jackson presses military development lineage at p. 54:11–55:10, and Patterson's brief reply leaves corporate origin and functional operation entangled.",
+      "cite": "Transcript p. 54:11–55:18; Staples, 511 U.S. at 602 n.1, 603, 611–12; 26 U.S.C. § 5845(b)",
+      "refs": ["B3", "T2", "C067", "Staples-603"],
+      "in": 2581.82,
+      "out": 2593.82,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B3",
+      "payload": {
+        "kind": "review",
+        "author": "pro2a-audit",
+        "path": "challengers/lineage_and_m16.arg",
+        "line": "p. 54:11–55:18",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "I understand it's in a different category, but the test that we're exploring is what is it descended from.",
+        "body": "Repeating ownership totals or saying 'this is just another semiautomatic rifle' leaves Jackson's ancestry test unanswered. Stronger synthesis: accept Eugene Stoner's military prototype history candidly, then anchor the legal line in mechanical operation—one shot per trigger pull versus automatic fire under 26 U.S.C. § 5845(b) and Staples, 511 U.S. at 602 n.1, 603, 611–12—while squarely interpreting Heller's M-16 passage (554 U.S. at 627)."
+      }
+    },
+    {
+      "id": "s11-o2-massacre-blame",
+      "kind": "blame",
+      "title": "Transcript blame: Roberts exposes the lone-shooter mismatch in Sauer's Boston analogy",
+      "body": "Roberts asks for a founding-era analogue to a lone mass shooter; Sauer cites group massacres and immediately concedes the actor-count difference.",
+      "cite": "Transcript p. 73:13–75:12",
+      "refs": ["O2", "B4", "shared_harm_does_not_entail_relevant_analogy"],
+      "in": 3627.51,
+      "out": 3635.51,
+      "mode": "over-tape",
+      "source": "analysis/fallacies.md §O2; analysis/pro2a_audit.md §B4",
+      "payload": {
+        "kind": "blame",
+        "rows": [
+          {
+            "ref": "p. 73:13",
+            "speaker": "roberts",
+            "time": "0:58:51",
+            "text": "the great tragedy here is we have a single shooter and he's able to inflict a large number of casualties. What -- what was the closest analog to that at the founding?"
+          },
+          {
+            "ref": "p. 73:22",
+            "speaker": "sauer",
+            "time": "0:59:13",
+            "text": "I would say, as to the founding, the Boston Massacre and, as to the Fourteenth Amendment generation, the Colfax Massacre, the New Orleans Massacre, the Hamburg Massacre. Mass shootings are not new at all."
+          },
+          {
+            "ref": "p. 75:8",
+            "speaker": "roberts",
+            "time": "1:00:27",
+            "text": "Well, how many shooters were involved in the Boston Massacre?"
+          },
+          {
+            "ref": "p. 75:10",
+            "speaker": "sauer",
+            "time": "1:00:30",
+            "text": "Well, I don't know the number, but, presumably, it's a group."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12-b4-colfax-hamburg-review",
+      "kind": "review",
+      "title": "Dropped ball B4 and O2: Colfax and Hamburg were armed white mobs killing surrendered Black citizens",
+      "body": "Ranked fifth among challenger dropped balls: Sauer treats multi-attacker political massacres as technical analogues to a lone gunman (O2) while underdeveloping their real Fourteenth Amendment lesson.",
+      "cite": "Transcript p. 73:22–75:16; United States v. Cruikshank, 92 U.S. 542 (1876); McDonald, 561 U.S. at 772–78",
+      "refs": ["B4", "O2", "T5", "T6", "shared_harm_does_not_entail_relevant_analogy"],
+      "in": 3636.70,
+      "out": 3650.70,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B4; research/history_2a.md §5.9–§5.11",
+      "payload": {
+        "kind": "review",
+        "author": "pro2a-audit",
+        "path": "united_states/reconstruction_massacres.arg",
+        "line": "p. 73:22–75:16",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "Keep in mind that the Colfax Massacre was far worse than anything that was experienced in modern times, 160, 153 people massacred there.",
+        "body": "Equating group atrocities with single-shooter weapon capability fails formally (shared_harm_does_not_entail_relevant_analogy). Precision repair: concede the single-shooter technological shift, then state what Colfax (1873) and Hamburg (1876) actually show. White paramilitary forces attacked Black Republicans and militia (who were initially armed), killed captives after surrender and coercive disarmament, and Cruikshank (1876) voided federal Second Amendment prosecutions—confirming why Reconstruction framers protected Black self-defense (McDonald). Caveat: Colfax fatality totals (~62 to >150) are contested in secondary scholarship."
+      }
+    },
+    {
+      "id": "s13-b12-alito-fallback",
+      "kind": "review",
+      "title": "Dropped ball B12 (with B6): declining Alito's invitation for a step-two historical fallback",
+      "body": "Ranked second among challenger dropped balls: Alito asks how challengers win at Bruen step two if common use is set aside (p. 75:20), and Sauer calls the question counterfactual.",
+      "cite": "Transcript p. 75:20–78:15; research/analogue_table.md Scorecard",
+      "refs": ["B12", "B6", "T5"],
+      "in": 3814.22,
+      "out": 3826.22,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B12, §B6",
+      "payload": {
+        "kind": "review",
+        "author": "pro2a-audit",
+        "path": "united_states/step2_fallback.arg",
+        "line": "p. 75:20–78:15",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "But assume for the sake of argument that we take that off the table.",
+        "body": "Returning immediately to the common-use safe harbor leaves the bench without an independent historical route to judgment. Concrete step-two fallback: preserve common use in one sentence, then test respondents' 91 cited laws and cases by regulated conduct (How = home possession vs. public carry or sale), constitutional window (1791 or 1868), and facial neutrality—leaving two 1849 slungshot statutes and zero firearm-possession bans."
+      }
+    },
+    {
+      "id": "s14-t7-b9-convertibility",
+      "kind": "lean",
+      "title": "Theorem T7 and dropped ball B9: convertibility to automatic fire proves too much",
+      "body": "At p. 79:19–80:5, Sotomayor asks about bump stocks, forced-reset triggers, and auto sears; Sauer gives a tentative accessory answer without refuting the platform-ban inference (B9). Unlawful conversion is already a federal felony under 18 U.S.C. § 922(o), and Staples addressed a modified AR-15 while calling unmodified semiautomatics traditionally lawful. Premised on semiautomatic handguns also accepting auto sears (C060, unverified ATF count), banning every convertible platform contradicts Heller.",
+      "cite": "Formal/SecondAmendment.lean :: SecondAmendment.convertibility_proves_too_much",
+      "refs": ["T7", "B9", "C060", "convertibility_proves_too_much", "Staples-603"],
+      "in": 3911.50,
+      "out": 3923.50,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §Additions (T7); analysis/pro2a_audit.md §B9",
+      "payload": {
+        "kind": "lean",
+        "theorem": "convertibility_proves_too_much",
+        "hyps": [
+          { "name": "rule", "type": "∀ a, Convertible a → Bannable a" },
+          { "name": "hConv", "type": "Convertible handgun" },
+          { "name": "hProt", "type": "Prot handgun" },
+          { "name": "protNotBannable", "type": "∀ a, Prot a → ¬ Bannable a" }
+        ],
+        "goal": "False",
+        "highlight": 1
+      }
+    },
+    {
+      "id": "s15-sauer-machinegun-lint",
+      "kind": "lint",
+      "title": "United States lint pass: Sauer's machine-gun uptake, motive, and balancing claims (P3, P4, P8)",
+      "body": "Across p. 84:23–87:16, Sauer overstates three causal and doctrinal propositions while distinguishing machine guns from semiautomatic rifles.",
+      "cite": "Transcript p. 84:23–87:16; Formal/Pro2AAudit.lean",
+      "refs": ["P3", "P4", "P8", "p3_low_uptake_does_not_entail_rejection", "p8_empirical_classification_does_not_entail_balancing"],
+      "in": 4306.38,
+      "out": 4318.38,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §P3, §P4, §P8",
+      "payload": {
+        "kind": "lint",
+        "file": "united_states/sauer_machinegun_distinction.arg",
+        "items": [
+          {
+            "loc": "p. 84:23",
+            "rule": "P3/confounded-market-uptake",
+            "level": "error",
+            "speaker": "sauer",
+            "message": "Inferring voluntary public rejection from low machine-gun ownership omits NFA taxation, registration, and the 1986 statutory freeze (p3_low_uptake_does_not_entail_rejection)."
+          },
+          {
+            "loc": "p. 86:24",
+            "rule": "P4/hasty-motive-generalization",
+            "level": "warning",
+            "speaker": "sauer",
+            "message": "Asserting 'It's only the criminals, so to speak, who want them' sweeps past lawful collectors, range users, and registered civilian owners."
+          },
+          {
+            "loc": "p. 86:3",
+            "rule": "P8/factual-test-vs-balancing",
+            "level": "warning",
+            "speaker": "sauer",
+            "message": "Examining empirical weapon properties to apply a historically bounded category differs logically from open-ended means-end balancing (p8_empirical_classification_does_not_entail_balancing)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s16-b2-armor-penetration",
+      "kind": "review",
+      "title": "Dropped ball B2: answering body-armor penetration capability with handgun fatality totals",
+      "body": "Ranked fourth among challenger dropped balls: Jackson presses law-enforcement armor penetration at p. 101:12–103:7, and Sauer replies with aggregate handgun fatalities.",
+      "cite": "Transcript p. 101:12–103:23; Cook County Code § 54-211; Conn. Gen. Stat. § 53-202a",
+      "refs": ["B2", "O1", "T4", "C062", "C063", "C069"],
+      "in": 5127.92,
+      "out": 5139.92,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B2; analysis/formal_logic.md §5",
+      "payload": {
+        "kind": "review",
+        "author": "pro2a-audit",
+        "path": "united_states/armor_penetration.arg",
+        "line": "p. 101:12–103:23",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "Empirically, it is handguns that are responsible for the overwhelming majority of fatalities with respect to law enforcement officers --",
+        "body": "Aggregate fatalities (O1) leave Jackson's ballistic-capability premise unanswered. Direct statutory-fit answer: soft-armor penetration turns on projectile velocity, barrel length, and NIJ armor rating, whereas both ordinances classify rifles by named models and external features without mentioning armor penetration or caliber (C069). Jurisdiction caveat: Connecticut names only the folding-stock Ruger Mini-14/5F (C063), while Cook County § 54-211(7)(A)(xvii) bans the Mini-14 outright (C062)."
+      }
+    },
+    {
+      "id": "s17-t1-opening-rewrite-diff",
+      "kind": "diff",
+      "title": "Prelogar's opening rewrite (T1) and seven-centuries chronology (B7)",
+      "body": "Prelogar opens at p. 105:18 by asserting a seven-century tradition of banning 'unusually dangerous' weapons. That formulation collapses Heller's two-prong conjunction into a single judicial danger threshold and relies on 1383 and 1541 English statutes that Bruen discounted as remote or obsolete (597 U.S. at 34–35, 43 n.10; B7).",
+      "cite": "Transcript p. 105:18–108:3; Heller, 554 U.S. at 627; Bruen, 597 U.S. at 34–35, 43 n.10",
+      "refs": ["T1", "B7", "Heller-627", "Bruen-34"],
+      "in": 5345.00,
+      "out": 5355.00,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §3 (R1, R2, T1), §Correction — English law; analysis/pro2a_audit.md §B7",
+      "payload": {
+        "kind": "diff",
+        "file": "precedent/heller_exclusion_test.spec",
+        "hunks": [
+          {
+            "header": "@@ -1,6 +1,6 @@",
+            "lines": [
+              { "op": " ", "text": "-- Scope of categorical weapon exclusion (Heller, 554 U.S. at 627)" },
+              { "op": "-", "text": "excluded (a : Arm) ↔ Dangerous a ∧ Unusual a" },
+              { "op": "-", "text": "where Unusual a ↔ ¬ CommonLawfulUse a" },
+              { "op": "+", "text": "excluded (a : Arm) ↔ Dangerous a ∨ Unusual a   -- R1 (p. 111:16)" },
+              { "op": "+", "text": "excluded (a : Arm) ↔ Lethality a > courtTheta  -- R2 'unusually dangerous' (p. 105:18)" },
+              { "op": " ", "text": "-- Deletes CommonLawfulUse; re-imports judicial threshold balancing" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18-t1-contradicts-heller-lean",
+      "kind": "lean",
+      "title": "Theorem T1 in Lean: rewriting AND to OR contradicts Heller's handgun holding",
+      "body": "At the close of Prelogar's opening (p. 108:3), replacing Heller's conjunctive 'dangerous and unusual' rule with a disjunctive rule immediately classifies dangerous handguns as unprotected, contradicting Heller's core holding (and emptying protection across all dangerous firearms via or_rewrite_empties_right).",
+      "cite": "Formal/SecondAmendment.lean :: SecondAmendment.or_rewrite_contradicts_heller",
+      "refs": ["T1", "or_rewrite_contradicts_heller", "or_rewrite_empties_right", "and_rule_consistent"],
+      "in": 5365.16,
+      "out": 5375.16,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md §3 (T1)",
+      "payload": {
+        "kind": "lean",
+        "theorem": "or_rewrite_contradicts_heller",
+        "hyps": [
+          { "name": "hD", "type": "D handgun" },
+          { "name": "hProt", "type": "Prot handgun" },
+          { "name": "orRule", "type": "∀ a, ¬ Prot a ↔ (D a ∨ U a)" }
+        ],
+        "goal": "False",
+        "highlight": 2
+      }
+    },
+    {
+      "id": "s19-analogue-scorecard-terminal",
+      "kind": "terminal",
+      "title": "Analogue scorecard: 91 historical entries filter down to 2 slungshot bans and 0 firearms",
+      "body": "At p. 108:4, Thomas asks for a single 18th- or 19th-century state ban on firearm ownership in the home; Prelogar offers slungshots, pistol/Bowie sale restrictions, and pre-founding English laws (p. 108:16–111:10). Caveat: the 91-item universe includes cases and racial controls, and the 1791 (to 1801) and 1868 (1813–1871) windows reflect explicit table coding choices.",
+      "cite": "Transcript p. 108:4–111:10; research/analogue_table.md Scorecard",
+      "refs": ["T5", "B6", "W5", "W6"],
+      "in": 5529.84,
+      "out": 5543.84,
+      "mode": "pause-tape",
+      "source": "research/analogue_table.md §Scorecard; analysis/formal_logic.md §T5 / §8 measured",
+      "payload": {
+        "kind": "terminal",
+        "title": "audit: research/analogue_table.md (91 laws & cases)",
+        "lines": [
+          { "kind": "cmd", "text": "$ grep -cE '^\\| (E|C|B|W|M)[0-9]+ \\|' research/analogue_table.md" },
+          { "kind": "out", "text": "91  # total master-table laws and cases" },
+          { "kind": "cmd", "text": "$ grep -cE '^\\| (E|C|B|W|M)[0-9]+ \\|.*POSSESSION' research/analogue_table.md" },
+          { "kind": "out", "text": "45  # inclusive possession coding (29 are 1925–1934 machine-gun rows)" },
+          { "kind": "cmd", "text": "$ grep -cE '^\\| (E|C|B|W|M)[0-9]+ \\|.*\\| (1791|1868) \\|' research/analogue_table.md" },
+          { "kind": "out", "text": "33  # inside coded 1791 or 1868 constitutional windows (85/91 race-neutral text)" },
+          { "kind": "cmd", "text": "$ grep -E '^\\| (E|C|B|W|M)[0-9]+ \\|.*POSSESSION.*\\| No \\|.*\\| (1791|1868) \\|' research/analogue_table.md" },
+          { "kind": "warn", "text": "4/91 pass all 3: B7 GA 1837 (narrowed in Nunn), W9 NE 1858 (intent-limited), W5 NY 1849, W6 VT 1849" },
+          { "kind": "err", "text": "Strict operative home-possession bans in window: 2/91 (NY & VT 1849 slungshot acts); 0 firearms" }
+        ]
+      }
+    },
+    {
+      "id": "s20-f2-handgun-special-pleading",
+      "kind": "lean",
+      "title": "Fallacy F2: special pleading restores commonplaceness to shield handguns",
+      "body": "Pressed by Barrett at p. 115:3 on why respondents' test spares semiautomatic handguns, Prelogar replies at p. 116:4–117:10 that semiautomatic firing represents 'a very commonplace capability of most weapons.' Commonplaceness is barred as a defense for AR-15s and revived to rescue handguns; any shared capability P treated as sufficient to ban collides with Heller unless a stable conjunctive rifle threshold holds.",
+      "cite": "Formal/Fallacies.lean :: Fallacies.handgun_exception_is_inconsistent",
+      "refs": ["F2", "handgun_exception_is_inconsistent", "shared_predicate_conflicts_with_heller", "Heller-635"],
+      "in": 5967.08,
+      "out": 5979.08,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F2",
+      "payload": {
+        "kind": "lean",
+        "theorem": "handgun_exception_is_inconsistent",
+        "hyps": [
+          { "name": "rule", "type": "∀ a, P a → Bannable a" },
+          { "name": "hP", "type": "P semiAutoHandgun" },
+          { "name": "heller", "type": "Prot semiAutoHandgun" },
+          { "name": "protNotBannable", "type": "∀ a, Prot a → ¬ Bannable a" }
+        ],
+        "goal": "False",
+        "highlight": 1
+      }
+    },
+    {
+      "id": "s21-f1-kevlar-to-capacity",
+      "kind": "review",
+      "title": "Fallacy F1: moving the predicate from Kevlar penetration to magazine capacity",
+      "body": "When Alito asks at p. 122:22 whether ordinary hunting rifles also penetrate Kevlar vests, Prelogar concedes the point and pivots immediately to magazine size.",
+      "cite": "Transcript p. 122:22–123:11; Formal/Fallacies.lean :: penetration_not_the_predicate",
+      "refs": ["F1", "reason_does_not_cover_ban", "penetration_not_the_predicate", "moved_predicate_does_not_cover_classification"],
+      "in": 6164.94,
+      "out": 6177.94,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F1",
+      "payload": {
+        "kind": "review",
+        "author": "logic-review",
+        "path": "respondents/kevlar_to_capacity.arg",
+        "line": "p. 122:22–123:11",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "I think that hunting rifles potentially are able to penetrate Kevlar vests, but they're, of course, usually inherently limited with respect to capacity and magazine size.",
+        "body": "Soft-armor penetration fails to separate banned AR-15s from unbanned hunting rifles (penetration_not_the_predicate). Pivoting to fixed three-to-five-round magazines fails to match the challenged ordinances, which ban named AR-15 rifles even with a five-round magazine. Strongest counter-reply: respondents frame their test around a cumulative multi-feature profile."
+      }
+    },
+    {
+      "id": "s22-f1-f9-p5-platform-lean",
+      "kind": "lean",
+      "title": "F1, F9, and P5 in Lean: a 5-round AR-15 remains banned by statutory text",
+      "body": "At p. 127:23–128:19, Alito narrows the dispute to muzzle energy and ammunition, and Prelogar invokes bullet velocity and kinetic energy. Attributing one cartridge's wound profile to every firearm on the platform commits division (F9: component_property_does_not_classify_platform), while a 5-round AR-15 disproves capacity coverage (reason_does_not_cover_ban). Caveat P5: Alito's feature-by-feature reduction requires checking combined configuration effects (p5_separate_comparators_do_not_supply_combination).",
+      "cite": "Formal/Fallacies.lean :: Fallacies.reason_does_not_cover_ban",
+      "refs": ["F1", "F9", "P5", "reason_does_not_cover_ban", "component_property_does_not_classify_platform", "p5_separate_comparators_do_not_supply_combination"],
+      "in": 6435.64,
+      "out": 6447.64,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F1, §F9; analysis/pro2a_audit.md §P5",
+      "payload": {
+        "kind": "lean",
+        "theorem": "reason_does_not_cover_ban",
+        "hyps": [
+          { "name": "ar15_5rd", "type": "Arm" },
+          { "name": "hBanned", "type": "Banned ar15_5rd" },
+          { "name": "hLow", "type": "¬ HighCap ar15_5rd" }
+        ],
+        "goal": "¬ (∀ a, Banned a → HighCap a)",
+        "highlight": 2
+      }
+    },
+    {
+      "id": "s23-f5-colt-blame",
+      "kind": "blame",
+      "title": "Fallacy F5 and the Colt revolver test: design novelty vs. statistical rarity",
+      "body": "Probable reading of Jackson's question at p. 132:12 (which may also test counsel): defining 'unusual' through design capability equivocates between technical novelty and rarity in common use (technical_outlier_does_not_entail_rarity). Gorsuch tests that definition against the Colt revolver.",
+      "cite": "Transcript p. 132:12–136:24; Formal/FallaciesSweep.lean :: technical_outlier_does_not_entail_rarity",
+      "refs": ["F5", "technical_outlier_does_not_entail_rarity"],
+      "in": 6846.44,
+      "out": 6856.44,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F5; analysis/justice_map.md §Gorsuch",
+      "payload": {
+        "kind": "blame",
+        "rows": [
+          {
+            "ref": "p. 132:12",
+            "speaker": "jackson",
+            "time": "1:50:16",
+            "text": "The unusual can be the design and the technical capabilities of the weapon?"
+          },
+          {
+            "ref": "p. 135:10",
+            "speaker": "gorsuch",
+            "time": "1:52:55",
+            "text": "Boy, people sure thought the Colt revolver was a revolution. And it -- it stood out. And it -- and -- and it won enormous popularity for just that purpose because it was so much more effective and deadly than its predecessors."
+          },
+          {
+            "ref": "p. 136:23",
+            "speaker": "gorsuch",
+            "time": "1:54:04",
+            "text": "They could have -- they could have banned the Colt revolver?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s24-f10-t8-f7-f13-lint",
+      "kind": "lint",
+      "title": "Respondents lint pass: historical abstraction (F10), registry freeze (T8), consequences (F7), and 1994 ban causation (F13)",
+      "body": "Kagan's narrow regulation-without-possession-ban question (p. 145:23) and Sotomayor's 175,000 civilian machine-gun figure (p. 144:19) surface four empirical and logical gaps.",
+      "cite": "Transcript p. 111:16, p. 144:19–148:10; 18 U.S.C. § 922(o); Koper et al. (NIJ 2004)",
+      "refs": ["F10", "T8", "F7", "F13", "adverse_consequences_do_not_disprove_correctness"],
+      "in": 7448.28,
+      "out": 7460.28,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F7, §F10, §F13; analysis/formal_logic.md §T8",
+      "payload": {
+        "kind": "lint",
+        "file": "respondents/history_and_remedy_colloquy.arg",
+        "items": [
+          {
+            "loc": "p. 111:16",
+            "rule": "F10/abstraction-selection",
+            "level": "warning",
+            "speaker": "prelogar",
+            "message": "Extracting 'extreme lethality' as the sole historical principle omits regulatory burden (carry/sale vs. possession) and judicial invalidations such as Bliss and Nunn (empirical historical dispute)."
+          },
+          {
+            "loc": "p. 144:19",
+            "rule": "T8/registry-wealth-filter",
+            "level": "info",
+            "speaker": "sotomayor",
+            "message": "18 U.S.C. § 922(o) froze transferable civilian machine guns in May 1986; fixed supply rations access by wealth, producing disparate impact only via external wealth-gap premises (ATF publishes no racial breakdown)."
+          },
+          {
+            "loc": "p. 146:13",
+            "rule": "F7/appeal-to-consequences",
+            "level": "error",
+            "speaker": "prelogar",
+            "message": "Warning of 'profound problems across all of Second Amendment law' cannot supply a missing possession-ban analogue (adverse_consequences_do_not_disprove_correctness)."
+          },
+          {
+            "loc": "p. 148:1",
+            "rule": "F13/post-hoc-correlation",
+            "level": "warning",
+            "speaker": "prelogar",
+            "message": "Treating lower 1994–2004 mass-shooting totals as proof of causal efficacy omits confounders and grandfathered stock; NIJ-funded Koper (2004) found overall gun-violence effects small and contested."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s25-f8-m16-button-blame",
+      "kind": "blame",
+      "title": "Transcript blame: 'identical to the M-16 except for the selective-fire button'",
+      "body": "Prelogar places the AR-15 on the machine-gun side of Heller's line, and Jackson asks whether the rifle began as an automatic military design.",
+      "cite": "Transcript p. 155:22–156:20",
+      "refs": ["F8", "B3", "C054", "C056", "C067", "shared_attributes_do_not_entail_shared_legal_class"],
+      "in": 7870.18,
+      "out": 7879.18,
+      "mode": "over-tape",
+      "source": "analysis/fallacies.md §F8; research/platform_and_nfa.md §1",
+      "payload": {
+        "kind": "blame",
+        "rows": [
+          {
+            "ref": "p. 155:22",
+            "speaker": "prelogar",
+            "time": "2:10:34",
+            "text": "It is identical to the M-16 except for the selective-fire button. So, yes, it cannot fire fully auto by itself, although with bump stocks you can achieve the same rate of fire or an equivalent rate of fire."
+          },
+          {
+            "ref": "p. 156:11",
+            "speaker": "jackson",
+            "time": "2:11:05",
+            "text": "I mean, in it -- in its creation, didn't it start automatic and then -- maybe I don't have that right."
+          },
+          {
+            "ref": "p. 156:14",
+            "speaker": "prelogar",
+            "time": "2:11:10",
+            "text": "So that -- the weapon was originally developed for the military. It became what was rebranded the M-16. And then they removed the selective-fire button and made it only semi-automatic for civilians."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s26-f8-f6-f11-m16-review",
+      "kind": "review",
+      "title": "Fallacy F8 (selective-fire boundary) and F6 / F11 (probable local-ban circularity)",
+      "body": "Yes on design history: ArmaLite's 1957–59 AR-15 prototype was select-fire (secondary history; Stoner gas-system patent US 2,951,424 verified), and Colt introduced the semiautomatic civilian SP1 in 1963–64. That conceded trigger difference is the exact legal boundary.",
+      "cite": "Transcript p. 155:22–158:17; Staples, 511 U.S. at 602 n.1, 603; 26 U.S.C. § 5845(b)",
+      "refs": ["F8", "F6", "F11", "C067", "shared_attributes_do_not_entail_shared_legal_class", "ban_does_not_establish_uncommonness", "enactment_does_not_entail_constitutionality"],
+      "in": 7989.76,
+      "out": 8002.76,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §F8, §F6, §F11; research/platform_and_nfa.md §1–§2",
+      "payload": {
+        "kind": "review",
+        "author": "logic-review",
+        "path": "respondents/m16_analogy_and_deference.arg",
+        "line": "p. 155:22–158:17",
+        "severity": "blocking",
+        "verdict": "fail",
+        "code": "It is identical to the M-16 except for the selective-fire button.",
+        "body": "F8 discounts the defining legal attribute of the machine-gun category—firing more than one shot by a single function of the trigger (26 U.S.C. § 5845(b); Staples, 511 U.S. at 602 n.1, 603; shared_attributes_do_not_entail_shared_legal_class). Next at p. 158:2 (probable endorsement while soliciting Prelogar's view), Jackson treats statutory enactment and local rejection via the ban itself as constitutional weight, implicating F11 (enactment_does_not_entail_constitutionality) and F6 circularity (ban_does_not_establish_uncommonness)."
+      }
+    },
+    {
+      "id": "s27-rebuttal-florida-blame",
+      "kind": "blame",
+      "title": "Rebuttal on the 1893 Florida Winchester law: racial disarmament and source limits (B8, T5, O3)",
+      "body": "Patterson answers Thomas's p. 144:2 comparator in rebuttal (p. 160:4). Audit notes (B8, T5, O3): Justice Rivers Buford's concurrence in Watson v. Stone, 148 Fla. at 524 (1941), states the 1893/1901 law targeted Black laborers and went unenforced against white citizens, offered as personal recollection without statistics; earlier in p. 160:4, Patterson's 'second-best-selling' inference also oversteps as a standalone rule (O3: sales_rank_does_not_entail_protection).",
+      "cite": "Transcript p. 144:2–16, p. 160:4–162:6; Watson v. Stone, 148 Fla. 516, 524 (1941) (Buford, J., concurring specially)",
+      "refs": ["B8", "T5", "O3", "sales_rank_does_not_entail_protection"],
+      "in": 8156.00,
+      "out": 8168.00,
+      "mode": "pause-tape",
+      "source": "analysis/pro2a_audit.md §B8; research/history_2a.md §6.1; analysis/fallacies.md §O3",
+      "payload": {
+        "kind": "blame",
+        "rows": [
+          {
+            "ref": "p. 144:2",
+            "speaker": "thomas",
+            "time": "2:00:09",
+            "text": "There was an 1893 Florida law that regulated and, to a great extent on discretionary basis, banned the use of Winchester repeater rifles. I was curious as to why you did not use that as a comparator?"
+          },
+          {
+            "ref": "p. 144:14",
+            "speaker": "prelogar",
+            "time": "2:00:39",
+            "text": "If it did, then I -- I -- I guess we had not realized that it was included in the historical record."
+          },
+          {
+            "ref": "p. 160:4",
+            "speaker": "patterson",
+            "time": "2:14:13",
+            "text": "When the African American community was being terrorized with firearms, the solution was to arm them, not to disarm them. And, Justice Thomas, I thought that's why the other side didn't cite that 1893 Florida law, which was intended to disarm African Americans with its discretionary authority."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s28-lean-verification-terminal",
+      "kind": "terminal",
+      "title": "Formal verification summary: 35 Second Amendment and fallacy theorems checked in Lean 4",
+      "body": "Every formal claim in this code review compiles without sorry across four Lean 4 modules; empirical premises (ballistics, survey counts, historical enforcement) and mootness silence remain explicitly separated from logical validity.",
+      "cite": "formal/Formal/{SecondAmendment,Fallacies,FallaciesSweep,Pro2AAudit}.lean",
+      "refs": ["T1", "T3", "T4", "T7", "F1", "F2", "F3", "F8", "F12", "P1", "P2", "P3", "P5", "P6", "P8"],
+      "in": 8171.00,
+      "out": 8181.00,
+      "mode": "pause-tape",
+      "source": "analysis/formal_logic.md; analysis/fallacies.md; analysis/pro2a_audit.md; analysis/justice_map.md",
+      "payload": {
+        "kind": "terminal",
+        "title": "formal/Formal — Lean 4 proof & transcript inventory",
+        "lines": [
+          { "kind": "cmd", "text": "$ grep -c '^theorem ' ../formal/Formal/{SecondAmendment,Fallacies,FallaciesSweep,Pro2AAudit}.lean" },
+          { "kind": "out", "text": "../formal/Formal/SecondAmendment.lean:7" },
+          { "kind": "out", "text": "../formal/Formal/Fallacies.lean:9" },
+          { "kind": "out", "text": "../formal/Formal/FallaciesSweep.lean:13" },
+          { "kind": "out", "text": "../formal/Formal/Pro2AAudit.lean:6" },
+          { "kind": "cmd", "text": "$ grep -c 'sorry' ../formal/Formal/*.lean" },
+          { "kind": "ok", "text": "0 sorry declarations across all 8 Formal/*.lean modules (35 case theorems verified)" },
+          { "kind": "cmd", "text": "$ grep -ciE 'moot|galil' transcript/official_aligned.json" },
+          { "kind": "dim", "text": "0  # deferred mootness / IMI Galil issue received zero oral-argument questions" }
+        ]
+      }
+    },
+    {
+      "id": "s29-both-sides-final-lint",
+      "kind": "lint",
+      "title": "Both-sides code review summary: invalid forms and dropped balls across the entire argument",
+      "body": "Applying identical formal standards to respondents, petitioners, the United States, and bench testing isolates the decisive failures on both sides. Bench-map prediction: 5–4 (possible 6–3) to strike categorical home-possession bans, with Barrett and Roberts as likely medians.",
+      "cite": "Khaya v. Cook County, No. 25-238; Grant v. Higgins, No. 25-566 (submitted p. 162:7)",
+      "refs": ["T1", "F1", "F2", "F3", "F8", "F12", "B1", "B2", "B3", "B4", "B6", "B12", "O1", "O2", "O3", "P1", "P3"],
+      "in": 8183.50,
+      "out": 8197.50,
+      "mode": "pause-tape",
+      "source": "analysis/fallacies.md §10-line summary; analysis/pro2a_audit.md §Five most costly dropped balls; analysis/justice_map.md §Bench count",
+      "payload": {
+        "kind": "lint",
+        "file": "scotus_25-238/full_argument_review.summary",
+        "items": [
+          {
+            "loc": "p. 105:18, 123:3",
+            "rule": "Respondents/T1-F1-F2",
+            "level": "error",
+            "speaker": "prelogar",
+            "message": "Disjunctive 'unusually dangerous' rewrite contradicts Heller (T1); Kevlar-to-capacity pivot misses 5-round banned AR-15s (F1); handgun carveout revives commonplaceness (F2)."
+          },
+          {
+            "loc": "p. 108:4, 155:22",
+            "rule": "Respondents/Scorecard-F8",
+            "level": "error",
+            "speaker": "prelogar",
+            "message": "91 cited authorities yield 2 strict 1849 slungshot possession bans and 0 firearm bans (B6/T5); M-16 twin claim concedes away the selective-fire statutory boundary (F8)."
+          },
+          {
+            "loc": "p. 27:7, 30:24",
+            "rule": "Bench-uphold/F3-F12",
+            "level": "error",
+            "speaker": "sotomayor",
+            "message": "Defensive-discharge frequency fails to negate common lawful possession (F3); invoking self-protection to restrict an individual self-defense right fails under Heller and DeShaney (F12)."
+          },
+          {
+            "loc": "p. 10:2, 54:11, 160:4",
+            "rule": "Petitioners/B1-B3-P1-O1-O3",
+            "level": "warning",
+            "speaker": "patterson",
+            "message": "Unordered day-one common-use answers (B1/P1), incomplete R&D vs. trigger-operation synthesis (B3), raw homicide base-rate neglect (O1), and sales-rank shortcut (O3)."
+          },
+          {
+            "loc": "p. 73:22, 75:20, 103:16",
+            "rule": "UnitedStates/B12-B2-B4-P3",
+            "level": "warning",
+            "speaker": "sauer",
+            "message": "Delayed step-two historical fallback for Alito (B12/B6), answered armor capability with fatality totals (B2), offered group massacres for a lone shooter (B4/O2), and omitted NFA supply limits (P3)."
+          }
+        ]
+      }
+    }
+  ]
+}

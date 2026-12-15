@@ -1,0 +1,313 @@
+[
+  {
+    "id": "standard-ar15",
+    "label": "Standard AR-15",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "collapsible",
+      "grip": "pistol",
+      "muzzle": "flashHider",
+      "magazine": "detachable30",
+      "barrelInches": 16,
+      "bayonetLug": true,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "adjustableStock",
+      "flashHider",
+      "threadedBarrel",
+      "bayonetLug",
+      "barrelShroud",
+      "detachableMagazine"
+    ],
+    "magazineRounds": 30,
+    "overallLengthInches": 32,
+    "pending": []
+  },
+  {
+    "id": "m16a2",
+    "label": "M16A2",
+    "model": "assets/models/ar15_cad.glb",
+    "platform": "ar-pattern",
+    "listedModel": true,
+    "carryHandle": true,
+    "slots": {
+      "stock": "fixedA2",
+      "grip": "pistol",
+      "muzzle": "flashHider",
+      "magazine": "detachable30",
+      "barrelInches": 20,
+      "bayonetLug": true,
+      "selectorMarking": "select-fire"
+    },
+    "features": [
+      "pistolGrip",
+      "flashHider",
+      "threadedBarrel",
+      "bayonetLug",
+      "barrelShroud",
+      "detachableMagazine"
+    ],
+    "magazineRounds": 30,
+    "overallLengthInches": 39,
+    "pending": []
+  },
+  {
+    "id": "m4",
+    "label": "M4",
+    "model": "assets/models/ar15_cad.glb",
+    "platform": "ar-pattern",
+    "listedModel": true,
+    "slots": {
+      "stock": "collapsible",
+      "grip": "pistol",
+      "muzzle": "flashHider",
+      "magazine": "detachable30",
+      "barrelInches": 14.5,
+      "bayonetLug": true,
+      "selectorMarking": "select-fire"
+    },
+    "features": [
+      "pistolGrip",
+      "adjustableStock",
+      "flashHider",
+      "threadedBarrel",
+      "bayonetLug",
+      "barrelShroud",
+      "detachableMagazine"
+    ],
+    "magazineRounds": 30,
+    "overallLengthInches": 31,
+    "pending": []
+  },
+  {
+    "id": "federal-postban",
+    "label": "1994 post-ban",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "pistol",
+      "muzzle": "brakePinned",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "muzzleBrake",
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": []
+  },
+  {
+    "id": "ca-featureless",
+    "label": "California featureless",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "fin",
+      "muzzle": "brake",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "muzzleBrake",
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": [],
+    "example": "Real example: Springfield SAINT 5.56 California Compliant (discontinued)"
+  },
+  {
+    "id": "ca-fixed-mag",
+    "label": "California fixed magazine",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "collapsible",
+      "grip": "pistol",
+      "muzzle": "flashHider",
+      "magazine": "fixed10-maglock",
+      "barrelInches": 16,
+      "bayonetLug": true,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "adjustableStock",
+      "flashHider",
+      "threadedBarrel",
+      "bayonetLug",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 32,
+    "pending": []
+  },
+  {
+    "id": "ny-safe",
+    "label": "New York SAFE",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "fin",
+      "muzzle": "none",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": []
+  },
+  {
+    "id": "nj-compliant",
+    "label": "New Jersey compliant",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "pistol",
+      "muzzle": "brakePinned",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "muzzleBrake",
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": []
+  },
+  {
+    "id": "md-imitation",
+    "label": "Maryland AR-15 imitation",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "pistol",
+      "muzzle": "brake",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "muzzleBrake",
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": []
+  },
+  {
+    "id": "il-cook-ar",
+    "label": "Illinois AR-type",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "fin",
+      "muzzle": "threadProtector",
+      "magazine": "detachable10",
+      "barrelInches": 16,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "threadedBarrel",
+      "detachableMagazine",
+      "barrelShroud"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 35,
+    "pending": []
+  },
+  {
+    "id": "ma-ar-pattern",
+    "label": "Massachusetts AR-pattern",
+    "model": "assets/models/ar15_dd.glb",
+    "platform": "ar-pattern",
+    "listedModel": false,
+    "slots": {
+      "stock": "collapsible",
+      "grip": "pistol",
+      "muzzle": "flashHider",
+      "magazine": "detachable30",
+      "barrelInches": 16,
+      "bayonetLug": true,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "pistolGrip",
+      "adjustableStock",
+      "flashHider",
+      "threadedBarrel",
+      "bayonetLug",
+      "barrelShroud",
+      "detachableMagazine"
+    ],
+    "magazineRounds": 30,
+    "overallLengthInches": 32,
+    "pending": []
+  },
+  {
+    "id": "mini14",
+    "label": "Ruger Mini-14 Ranch Rifle",
+    "model": "assets/models/mini14.glb",
+    "platform": "mini14",
+    "listedModel": false,
+    "slots": {
+      "stock": "fixedFeatureless",
+      "grip": "none",
+      "muzzle": "none",
+      "magazine": "detachable10",
+      "barrelInches": 18.5,
+      "bayonetLug": false,
+      "selectorMarking": "semi"
+    },
+    "features": [
+      "detachableMagazine"
+    ],
+    "magazineRounds": 10,
+    "overallLengthInches": 37,
+    "pending": [],
+    "names": [
+      "Ruger Mini-14 Ranch Rifle"
+    ]
+  }
+]

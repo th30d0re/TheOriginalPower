@@ -1,0 +1,6 @@
+node_modules/
+dist/
+public/audio/
+public/interjections/
+public/data/peaks.json
+session.json

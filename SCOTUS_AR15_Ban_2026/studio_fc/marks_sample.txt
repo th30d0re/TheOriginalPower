@@ -1,0 +1,13 @@
+Fact-mark scan
+
+Transcript: studio_fc/public/data/turns.json
+Interjections manifest: not present in this copy of the studio.
+
+Marks found: 0
+supported: 0
+partly_supported: 0
+contradicted: 0
+unverifiable: 0
+opinion: 0
+
+No ten-mark sample exists because no seeded claim, corrected wording, or saved occurrence matched four consecutive normalized words in the available transcript.

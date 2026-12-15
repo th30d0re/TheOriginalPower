@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "note-seed",
+      "time": 6146.7,
+      "text": "Prelogar concedes hunting rifles penetrate Kevlar; she moves the reason to magazine capacity."
+    }
+  ],
+  "slides": [
+    {
+      "id": "slide-1",
+      "kind": "data",
+      "title": "2 / 91",
+      "body": "historical laws that ban peaceful possession, inside Bruen's windows, race-neutral. Both are 1849 slungshot laws. Neither reached a firearm.",
+      "cite": "research/analogue_table.md",
+      "refs": [],
+      "in": 5365,
+      "out": 5375,
+      "mode": "pause-tape",
+      "source_note_id": ""
+    },
+    {
+      "id": "slide-2",
+      "kind": "theorem",
+      "title": "If “and” becomes “or,” Heller breaks.",
+      "body": "Heller:   ¬Prot(a) ↔ D(a) ∧ U(a)\nRewrite:  ¬Prot(a) ↔ D(a) ∨ U(a)\nFact:     D(handgun) ∧ Prot(handgun)\n∴ rewrite ⇒ ¬Prot(handgun)  ⊥",
+      "cite": "Lean: SecondAmendment.or_rewrite_contradicts_heller",
+      "refs": [
+        "T1"
+      ],
+      "in": 5217,
+      "out": 5229,
+      "mode": "pause-tape",
+      "source_note_id": ""
+    },
+    {
+      "id": "slide-3",
+      "kind": "theorem",
+      "title": "The reason moved. The ban didn't.",
+      "body": "P1  Penetrates(hunting_rifle)\nP2  ¬Banned(hunting_rifle)\nP3  Banned(AR15_5rd)\nP4  ¬HighCap(AR15_5rd)\n∴ ¬(∀a. Penetrates a → Banned a)\n∴ ¬(∀a. Banned a → HighCap a)",
+      "cite": "Lean: Fallacies.penetration_not_the_predicate, Fallacies.reason_does_not_cover_ban",
+      "refs": [
+        "F1",
+        "C058"
+      ],
+      "in": 6150,
+      "out": 6162,
+      "mode": "pause-tape",
+      "source_note_id": "note-seed"
+    },
+    {
+      "id": "slide-4",
+      "kind": "holding",
+      "title": "Dangerous AND unusual",
+      "body": "“…the historical tradition of prohibiting the carrying of ‘dangerous and unusual weapons.’”",
+      "cite": "District of Columbia v. Heller, 554 U.S. 570, 627 (2008)",
+      "refs": [],
+      "in": 5205,
+      "out": 5215,
+      "mode": "pause-tape",
+      "source_note_id": ""
+    }
+  ]
+}

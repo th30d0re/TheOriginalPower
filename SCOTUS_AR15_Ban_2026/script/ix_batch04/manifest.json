@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "8554168e1fe1e294",
+   "file": "8554168e1fe1e294.wav",
+   "at": 8.75,
+   "text": "We wrote the Second Amendment in Lean, a proof assistant that checks logic the way a compiler checks code. In the code, the people, Arms, and infringed each become a name, and no valid law may infringe the right. Lean then proves the first consequence: a law that infringes is void. Look at the militia clause. The sentence itself says the militia is necessary. Read it as a reason or a condition, and the command comes out the same. A militia-only reading is a weaker, different rule. Lean cannot prove a constitution is wise, and the text leaves infringed undefined. Your opinions, Justices, fill it in. Downstream, our proofs about the right import this sentence.",
+   "duration": 42.92
+  },
+  {
+   "id": "f7ca735cf6612406",
+   "file": "f7ca735cf6612406.wav",
+   "at": 5365.41,
+   "text": "Now import the amendment into that OR rule. Lean builds a world where the amendment still holds, word for word, and one valid law bans every arm, even arms in common use. The right stays on paper and protects nothing. Restore the AND. Count common use nationally. Accept two premises: the AR-fifteen is an arm in common use, and dangerous-and-unusual is the only historical ground for banning a class of arms. Then the ban is void. The States dispute that second premise.",
+   "duration": 29.96
+  }
+ ]
+}

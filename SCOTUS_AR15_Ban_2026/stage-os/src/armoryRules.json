@@ -1,0 +1,1066 @@
+{
+  "california": {
+    "label": "California",
+    "citation": "Pen. Code \u00a7 30515; \u00a7 30510; \u00a7 30515(b); 11 CCR \u00a7 5471; \u00a7 30900 / \u00a7 30680",
+    "sourceUrl": "https://oag.ca.gov/firearms/regs/genchar2",
+    "accessed": "2026-12-05",
+    "banType": "one-feature + named-models",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(A): pistol grip that protrudes conspicuously beneath the action"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(B): thumbhole stock"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(C): folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(C): folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(E): flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed as a rifle assault feature in \u00a7 30515(a)(1); flash suppressor is"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not a rifle feature under \u00a7 30515(a)(1); is a pistol feature under (a)(4)"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed in \u00a7 30515(a)(1)"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(D): grenade launcher or flare launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "\u00a7 30515(a)(1)(F): forward pistol grip"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Feature list applies only if rifle does not have a fixed magazine"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds is an assault weapon under \u00a7 30515(a)(2)"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": true,
+        "text": "Semiauto centerfire rifle OAL <30 in is an assault weapon under \u00a7 30515(a)(3)"
+      }
+    ],
+    "fixedMagDefinition": "Pen. Code \u00a7 30515(b): \"an ammunition feeding device contained in, or permanently attached to, a firearm in such a manner that the device cannot be removed without disassembly of the firearm action.\" 11 CCR \u00a7 5471(k): contained in. \u00a7 5471(n): disassembly of the firearm action. \u00a7 5471(p): fixed magazine. \u00a7 5471(f) and \u00a7 5471(pp): a bullet button does not meet fixed magazine.",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": true,
+    "notes": "Featureless or fixed-mag (\u226410) compliant builds. Bullet-button registration window closed (July 1, 2018 / court reopen to Apr 12, 2022).",
+    "status": "VERIFIED"
+  },
+  "newYork": {
+    "label": "New York",
+    "citation": "N.Y. Penal Law \u00a7 265.00(22)",
+    "sourceUrl": "https://www.nysenate.gov/legislation/laws/PEN/265.00",
+    "accessed": "2026-12-05",
+    "banType": "one-feature",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "\u00a7 265.00(22)(a)(ii): pistol grip that protrudes conspicuously beneath the action"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "(a)(iii): thumbhole stock"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "(a)(i): folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "(a)(i): folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "(a)(vi): flash suppressor, muzzle break, muzzle compensator, or threaded barrel designed to accommodate those"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": true,
+        "text": "(a)(vi): muzzle break / muzzle compensator counted"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": true,
+        "text": "(a)(vi): threaded barrel designed to accommodate flash suppressor / muzzle break / compensator"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": true,
+        "text": "(a)(v): bayonet mount"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "(a)(vii): grenade launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "(a)(iv): second handgrip or protruding grip for non-trigger hand"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Feature test applies only if rifle has ability to accept a detachable magazine"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Large capacity feeding device >10 rounds separately regulated; (g)(ii) excludes rifle that cannot accept detachable mag holding >5 rounds"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "No OAL minimum in \u00a7 265.00(22)(a) rifle prong"
+      }
+    ],
+    "fixedMagDefinition": "No statutory definition of fixed/detachable magazine. Operative gate is 'ability to accept a detachable magazine.' Exclusion (g)(ii): semiauto rifle that cannot accept a detachable magazine that holds more than five rounds.",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": true,
+    "notes": "SAFE Act one-feature test. Action-open mag-locks that leave detachable-mag ability are not verified compliant. Qualifying pre-SAFE Act assault weapons had to be registered by Apr 15, 2014 under \u00a7 400.00(16-a), with five-year recertification.",
+    "status": "VERIFIED"
+  },
+  "newJersey": {
+    "label": "New Jersey",
+    "citation": "N.J.S.A. 2C:39-1(w); NJ AG substantially identical guidance",
+    "sourceUrl": "https://www.nj.gov/oag/njsp/division/investigations/pdf/Guidelines_Regarding_the_Subtantial_%20Identical_Provision_State%27s_Assault_Firearms_Laws.pdf",
+    "accessed": "2026-12-05",
+    "banType": "named-models + copies/substantially-identical (AG uses two-feature test)",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": "counts",
+        "text": "AG guidance: counts as 1 of 2 for substantially identical rifles"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": false,
+        "text": "Not in AG five-feature rifle list"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": "counts",
+        "text": "AG: folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": "counts",
+        "text": "AG: folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": "counts",
+        "text": "AG: flash suppressor or threaded barrel designed to accommodate a flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed in AG rifle criteria"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": "counts",
+        "text": "AG: threaded barrel designed to accommodate a flash suppressor"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": "counts",
+        "text": "AG: bayonet mount"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": "counts",
+        "text": "AG: grenade launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": false,
+        "text": "Not in AG rifle substantially-identical list"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "AG two-feature test requires ability to accept a detachable magazine"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "2C:39-1(w)(4): semi-auto rifle fixed magazine >10 rounds is an assault firearm; LC magazines >10 separately defined"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not in 2C:39-1(w) rifle prongs opened"
+      }
+    ],
+    "fixedMagDefinition": "Statute bans fixed magazine capacity exceeding 10 rounds for semi-auto rifles. No disassembly-of-action definition in 2C:39-1(w).",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": true,
+    "notes": "Colt AR-15 and CAR-15 series are named. AG two-feature test governs 'substantially identical.' Qualifying target-shooting assault firearms purchased by May 1, 1990 could be registered through May 30, 1991. The July 2026 Third Circuit mandate was stayed Aug 4, 2026, leaving the restrictions enforceable during Supreme Court proceedings.",
+    "status": "VERIFIED"
+  },
+  "maryland": {
+    "label": "Maryland",
+    "citation": "Md. Code, Criminal Law \u00a7 4-301; Public Safety \u00a7 5-101(r)(2)",
+    "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcr&enactments=false&section=4-301",
+    "accessed": "2026-12-05",
+    "banType": "named-models/copies + two-feature copycat (narrow features)",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": false,
+        "text": "Not a copycat rifle feature under \u00a7 4-301(h)(1)(i)"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": false,
+        "text": "Not listed in copycat rifle features"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": false,
+        "text": "Copycat lists folding stock only, not telescoping"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": "counts",
+        "text": "Copycat: one of three features (need any two)"
+      },
+      {
+        "feature": "flashHider",
+        "banned": "counts",
+        "text": "Copycat: flash suppressor (need any two)"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not listed for copycat rifles"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": "counts",
+        "text": "Copycat: grenade or flare launcher (need any two)"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Copycat two-feature test requires ability to accept detachable magazine"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds is a copycat weapon"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": true,
+        "text": "Semiauto centerfire rifle OAL <29 inches is a copycat weapon"
+      }
+    ],
+    "fixedMagDefinition": "\u00a7 4-301(i): detachable magazine = feeding device removable readily without disassembly of the firearm action or use of a tool (including a bullet). Inverse implies action-disassembly removal is not 'detachable.'",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": true,
+    "notes": "AR-15 and imitations are assault long guns under PS \u00a7 5-101(r)(2) regardless of copycat features. Copycat feature set is unusually narrow (no pistol grip). Qualifying lawful possession, purchase order, or completed application before Oct 1, 2013 permits continued possession and transport under CR \u00a7 4-303(b)(3).",
+    "status": "VERIFIED"
+  },
+  "massachusetts": {
+    "label": "Massachusetts",
+    "citation": "G.L. c. 140 \u00a7\u00a7 121, 131M; 121B; 121C",
+    "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121",
+    "accessed": "2026-12-05",
+    "banType": "two-feature + named-models/copies-or-duplicates",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(ii): thumbhole stock or pistol grip (need 2 of 5 with detachable feed)"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(ii)"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(i): folding or telescopic stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(i)"
+      },
+      {
+        "feature": "flashHider",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(iv): threaded barrel designed to accommodate flash suppressor or muzzle break or similar"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(iv): muzzle break / similar on threaded barrel"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(iv)"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not in \u00a7 121(a) feature list"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": false,
+        "text": "Not in \u00a7 121(a) feature list"
+      },
+      {
+        "feature": "barrelShroud",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(v): shroud encircling all or part of barrel for heat"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": "counts",
+        "text": "\u00a7 121(a)(iii)"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Required gate for \u00a7 121(a) feature test; also required element of copy/duplicate under \u00a7 121(f)"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": false,
+        "text": "Large capacity feeding devices separately banned under \u00a7 131M; not part of assault-style rifle feature list"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not in \u00a7 121(a)"
+      }
+    ],
+    "fixedMagDefinition": "No CA-style fixed-magazine definition. \u00a7 121(f) copy/duplicate requires ability to accept a detachable magazine.",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": false,
+    "modelCitations": [
+      {
+        "name": "Ruger Mini-14 Ranch Rifle",
+        "citation": "G.L. c. 140 \u00a7 121; AG Enforcement Notice (2016)"
+      }
+    ],
+    "notes": "Colt AR-15 named in \u00a7 121(e). New AR-pattern with detachable mag / interchangeable receiver is an assault-style firearm. \u00a7 131M exempts only those lawfully possessed on Aug 1, 2024 (LTC), registered (\u00a7 121B) and serialized (\u00a7 121C). PMF serial/register within 7 days is \u00a7 121C/121B \u2014 does not authorize new assault-style ARs. \u00a7 121F is licensing process, not serialization. The 2016 AG Enforcement Notice lists any Ruger Mini 14 or substantially similar model weapon outside its copy-or-duplicate examples. The \u00a7 121(a) features test still applies.",
+    "status": "VERIFIED"
+  },
+  "connecticut": {
+    "label": "Connecticut",
+    "citation": "C.G.S. \u00a7 53-202a; \u00a7\u00a7 53-202b et seq.",
+    "sourceUrl": "https://cga.ct.gov/2025/pub/chap_943.htm",
+    "accessed": "2026-12-05",
+    "banType": "named-models/copies + one-feature",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "\u00a7 53-202a(1)(E)(i)(II): grip placing any trigger-hand finger other than trigger finger below any portion of the action"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "Included in grip language of (E)(i)(II)"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "(E)(i)(I): folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "(E)(i)(I)"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "(E)(i)(IV): flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed in (E)(i)"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not listed as such in rifle prong"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "(E)(i)(V): grenade or flare launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "(E)(i)(III): forward pistol grip"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Gate for one-feature rifle test; detachable magazine = removable without disassembling firearm action (\u00a7 53-202a(4))"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds is an assault weapon"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": true,
+        "text": "Semiauto centerfire rifle OAL <30 inches"
+      }
+    ],
+    "fixedMagDefinition": "Detachable magazine means removable without disassembling the firearm action (\u00a7 53-202a(4)). Fixed magazine >10 rounds separately listed.",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": true,
+    "notes": "Colt AR-15 and Sporter named. Earlier weapons: lawful possession on Apr 4, 2013 and certificate deadline Jan 1, 2014. Qualifying 2023 weapons: lawful possession on June 5, 2023 and certificate/transfer deadline May 1, 2024.",
+    "status": "VERIFIED"
+  },
+  "illinois": {
+    "label": "Illinois (PICA)",
+    "citation": "720 ILCS 5/24-1.9",
+    "sourceUrl": "http://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=072000050K24-1.9",
+    "accessed": "2026-12-05",
+    "banType": "one-feature + named-models",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "24-1.9(a)(1)(A)(i): pistol grip or thumbhole stock"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "(A)(i)"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "(A)(iii): folding, telescoping, thumbhole, detachable, or otherwise foldable/adjustable stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "(A)(iii)"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "(A)(iv): flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed in (A)"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Rifle prong does not list threaded barrel"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "(A)(v)"
+      },
+      {
+        "feature": "barrelShroud",
+        "banned": true,
+        "text": "(A)(vi)"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "(A)(ii): protruding grip for non-trigger hand"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Gate: capacity to accept detachable magazine or readily modified to accept one"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds ((B))"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not in opened rifle prongs"
+      }
+    ],
+    "fixedMagDefinition": "\u00a7 24-1.9(a)(7): detachable magazine means removable without disassembly of the firearm action, including removal with a bullet, cartridge, accessory, tool, or other object. \u00a7 24-1.9(a)(8): fixed magazine means permanently attached, contained and not removable, or otherwise not detachable. A semiauto rifle with a fixed magazine over 10 rounds is an assault weapon under (a)(1)(B).",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": false,
+    "notes": "AR-type rifles and Fabrique Nationale/FN Herstal SCAR are covered by the named/list paragraph (J). An action-open-only fixed magazine can satisfy the magazine definition, while named-model coverage remains independently controlling. Endorsement applies to qualifying possession before Jan 10, 2023.",
+    "status": "VERIFIED"
+  },
+  "cookCounty": {
+    "label": "Cook County, Illinois",
+    "citation": "Cook County Code \u00a7 54-211 (Blair Holt Assault Weapons Ban)",
+    "sourceUrl": "https://library.municode.com/il/cook_county/codes/code_of_ordinances?nodeId=PTIGEOR_CH54LIPEMIBURE_ARTIIIDEWEDE_DIV4BLHOASWEBA",
+    "accessed": "2026-12-05",
+    "banType": "one-feature + named-models",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": "counts",
+        "text": "Only a pistol grip without a stock attached \u2014 standard grip+stock not itself listed"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "Folding, telescoping or thumbhole stock"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "Folding, telescoping or thumbhole stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "Folding, telescoping or thumbhole stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": false,
+        "text": "Not listed; muzzle brake/compensator is"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": true,
+        "text": "Muzzle brake or muzzle compensator"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": false,
+        "text": "Listed for shotguns, not the rifle prong"
+      },
+      {
+        "feature": "barrelShroud",
+        "banned": true,
+        "text": "Shroud attached to or encircling barrel"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "Protruding grip for non-trigger hand"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Rifle prong requires capacity to accept a large capacity magazine"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds; LC magazines separately banned"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not listed"
+      }
+    ],
+    "fixedMagDefinition": "Semiautomatic pistol or rifle with fixed magazine accepting more than ten rounds is an assault weapon. No action-disassembly definition.",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": false,
+    "notes": "AR-15 and copies named. State PICA also applies. County possession ban with historical 60-day dispose/modify window.",
+    "status": "VERIFIED"
+  },
+  "washington": {
+    "label": "Washington",
+    "citation": "RCW 9.41.010(2); sale and manufacture RCW 9.41.390",
+    "sourceUrl": "https://apps.leg.wa.gov/rcw/default.aspx?cite=9.41.010",
+    "accessed": "2026-12-05",
+    "banType": "named-models + one-feature",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "Independent/detached grip protruding beneath action; fin attaching grip to stock does NOT exempt if it resembles a pistol grip"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "Thumbhole stock"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "Folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "Folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "Flash suppressor / flash hider / sound suppressor / items reducing visual or audio signature"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": true,
+        "text": "Muzzle brake, recoil compensator, or item affixed to reduce recoil or muzzle rise"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": true,
+        "text": "Threaded barrel designed to attach flash suppressor, sound suppressor, muzzle break, or similar"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "Grenade launcher or flare launcher"
+      },
+      {
+        "feature": "barrelShroud",
+        "banned": true,
+        "text": "Shroud encircling all or part of barrel for heat (except solid forearm covering only bottom)"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "Forward pistol, vertical, angled, or other grip for nonfiring hand"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Gate for one-feature rifle test"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >10 rounds; LC magazines separately defined (>10)"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": true,
+        "text": "Semiautomatic rifle OAL <30 inches is an assault weapon"
+      }
+    ],
+    "fixedMagDefinition": "RCW 9.41.010(2)(b): ammunition feeding device contained in, or permanently attached to, a firearm so it cannot be removed without disassembly of the firearm action.",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": false,
+    "notes": "Fin grips expressly non-exempt. AR15/M16/M4 named in all forms. Sale/manufacture/import banned; pre-ban possession generally retained.",
+    "status": "VERIFIED"
+  },
+  "colorado": {
+    "label": "Colorado (SB25-003)",
+    "citation": "C.R.S. \u00a7 18-12-116 (SB25-003, Ch. 68)",
+    "sourceUrl": "https://leg.colorado.gov/bills/SB25-003",
+    "accessed": "2026-12-05",
+    "banType": "detachable-magazine (not feature-based)",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "flashHider",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": false,
+        "text": "Not a feature test"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": true,
+        "text": "Semiauto rifle with a detachable magazine is a specified semiautomatic firearm"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Permanently fixed magazine cannot accept more than 15 rounds to qualify for exclusion"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not used"
+      }
+    ],
+    "fixedMagDefinition": "Detachable magazine: not permanently attached and removable without rendering firearm incapable of accepting any magazine. Exclusion: permanently fixed magazine that cannot accept more than 15 rounds.",
+    "fixedMagLoopholeAllowed": false,
+    "featurelessAllowed": true,
+    "namedExclusions": [
+      {
+        "name": "Ruger Mini-14 Ranch Rifle",
+        "reason": "excluded by name"
+      }
+    ],
+    "notes": "Effective Aug 1, 2026 for manufacture/distribute/transfer/sale/purchase. Possession is outside this prohibition. The safety-course pathway can authorize purchases. The Ruger Mini-14 Ranch Rifle is expressly excluded as it exists and is configured on the section's effective date; other Mini-14 variants or changed configurations require model-specific analysis.",
+    "status": "VERIFIED"
+  },
+  "delaware": {
+    "label": "Delaware",
+    "citation": "11 Del. C. \u00a7 1465; \u00a7 1466; \u00a7 1467",
+    "sourceUrl": "https://delcode.delaware.gov/title11/c005/sc07/",
+    "accessed": "2026-12-05",
+    "banType": "named-models/copies + one-feature copycat",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": true,
+        "text": "Copycat: grip placing trigger-hand finger other than trigger finger below action"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": true,
+        "text": "Included in grip language"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": true,
+        "text": "Folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": true,
+        "text": "Folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": true,
+        "text": "Flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Not listed for rifles"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "Not listed"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": true,
+        "text": "Grenade or flare launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": true,
+        "text": "Forward pistol grip"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Gate for copycat rifle features; defined as removable without action disassembly or tool"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Fixed magazine >17 rounds is a copycat weapon"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": true,
+        "text": "Semiauto centerfire rifle OAL <30 inches"
+      }
+    ],
+    "fixedMagDefinition": "\u00a7 1465(7): detachable magazine removable readily without disassembly of firearm action or use of a tool (including bullet). Fixed >17 rounds separately banned.",
+    "fixedMagLoopholeAllowed": true,
+    "featurelessAllowed": true,
+    "notes": "Colt AR-15, CAR-15, and all imitations except H-BAR are assault long guns. Lawful possession or completed purchase before June 30, 2022 is an affirmative defense. The voluntary certificate deadline was June 30, 2023.",
+    "status": "VERIFIED"
+  },
+  "hawaii": {
+    "label": "Hawaii",
+    "citation": "HRS \u00a7 134-1 (assault pistol); \u00a7 134-8 (prohibitions)",
+    "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0001.htm",
+    "accessed": "2026-12-05",
+    "banType": "none-for-rifles (assault-pistol two-feature only)",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "flashHider",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": false,
+        "text": "Assault-pistol feature only"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "barrelShroud",
+        "banned": false,
+        "text": "Assault-pistol feature only"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": false,
+        "text": "No assault-rifle feature ban in force"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": false,
+        "text": "No assault-rifle ban; pistol magazines >10 banned under \u00a7 134-8(c)"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": false,
+        "text": "Pistol magazines >10 prohibited; rifle magazine ban in SB401 not enacted"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Proposed in failed SB401 only"
+      }
+    ],
+    "fixedMagDefinition": "None for rifles in current HRS. SB401 (not enacted) would have defined detachable/fixed magazine.",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": true,
+    "notes": "SB401 assault-rifle ban failed in 2025 and carried to 2026. Current law bans assault pistols, not assault rifles. Separate permitting and ghost-gun rules apply.",
+    "status": "VERIFIED"
+  },
+  "federal1994": {
+    "label": "1994\u20132004 federal ban",
+    "citation": "Former 18 U.S.C. \u00a7 922(v); former \u00a7 921(a)(30); Pub. L. 103-322 (Sept. 13, 1994\u2013Sept. 13, 2004)",
+    "sourceUrl": "https://congress.gov/103/statute/STATUTE-108/STATUTE-108-Pg1796.pdf",
+    "accessed": "2026-12-05",
+    "banType": "named-models/copies + two-feature",
+    "features": [
+      {
+        "feature": "pistolGrip",
+        "banned": "counts",
+        "text": "1 of 2: pistol grip that protrudes conspicuously beneath the action"
+      },
+      {
+        "feature": "thumbholeStock",
+        "banned": false,
+        "text": "Not in federal rifle feature list"
+      },
+      {
+        "feature": "adjustableStock",
+        "banned": "counts",
+        "text": "1 of 2: folding or telescoping stock"
+      },
+      {
+        "feature": "foldingStock",
+        "banned": "counts",
+        "text": "1 of 2: folding or telescoping stock"
+      },
+      {
+        "feature": "flashHider",
+        "banned": "counts",
+        "text": "1 of 2: flash suppressor or threaded barrel designed to accommodate a flash suppressor"
+      },
+      {
+        "feature": "muzzleBrake",
+        "banned": false,
+        "text": "Not listed; flash suppressor is"
+      },
+      {
+        "feature": "threadedBarrel",
+        "banned": "counts",
+        "text": "Paired with flash suppressor accommodation"
+      },
+      {
+        "feature": "bayonetLug",
+        "banned": "counts",
+        "text": "1 of 2: bayonet mount"
+      },
+      {
+        "feature": "grenadeLauncher",
+        "banned": "counts",
+        "text": "1 of 2: grenade launcher"
+      },
+      {
+        "feature": "forwardGrip",
+        "banned": false,
+        "text": "Not in rifle list"
+      },
+      {
+        "feature": "detachableMagazine",
+        "banned": "counts",
+        "text": "Gate for two-feature test"
+      },
+      {
+        "feature": "magazineCapacityLimit",
+        "banned": true,
+        "text": "Separate LC magazine ban >10 rounds while law in force"
+      },
+      {
+        "feature": "overallLengthMin",
+        "banned": false,
+        "text": "Not in \u00a7 921(a)(30) rifle prong"
+      }
+    ],
+    "fixedMagDefinition": "No separate fixed-magazine assault definition; feature test required ability to accept a detachable magazine.",
+    "fixedMagLoopholeAllowed": "unclear",
+    "featurelessAllowed": true,
+    "notes": "Colt AR-15 named. Post-ban compliant builds kept \u22641 feature (often: no bayonet lug, no flash hider, pinned stock). Expired Sept. 13, 2004. Grandfather: lawfully possessed on Sept. 13, 1994.",
+    "status": "VERIFIED"
+  }
+}

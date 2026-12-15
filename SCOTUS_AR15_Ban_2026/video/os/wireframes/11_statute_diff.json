@@ -1,0 +1,641 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "11_statute_diff",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "BUG-05 · P1",
+      "text": "BUG-05 · P1",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 1856,
+      "height": 880,
+      "name": "NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1816,
+      "height": 42,
+      "name": "NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPIN",
+      "text": "NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 8,
+      "width": 1816,
+      "height": 700,
+      "name": "STATUTES",
+      "props": {
+        "fill": "none",
+        "layout": "horizontal",
+        "gap": 24
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 884,
+      "height": 700,
+      "name": "COOK COUNTY",
+      "props": {
+        "fill": "#142234",
+        "layout": "vertical",
+        "gap": 18,
+        "stroke": "#e08a3c",
+        "strokeWeight": 2,
+        "padding": 22,
+        "cornerRadius": 8
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 55,
+      "name": "COOK COUNTY",
+      "text": "COOK COUNTY",
+      "props": {
+        "fill": "#e08a3c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 60,
+      "name": "named rifles",
+      "text": "named rifles",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 115,
+      "name": "AR-15 · AK rifles · Galil · Ruger Mini-14",
+      "text": "AR-15 · AK rifles · Galil · Ruger Mini-14",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 46,
+      "name": "pistol grip",
+      "text": "pistol grip",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 46,
+      "name": "telescoping stock",
+      "text": "telescoping stock",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 46,
+      "name": "barrel shroud",
+      "text": "barrel shroud",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 46,
+      "name": "muzzle brake",
+      "text": "muzzle brake",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 48,
+      "name": "zero centerfire limit",
+      "text": "zero centerfire limit",
+      "props": {
+        "fill": "#e05252",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 11,
+      "width": 840,
+      "height": 48,
+      "name": "zero caliber limit",
+      "text": "zero caliber limit",
+      "props": {
+        "fill": "#e05252",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 884,
+      "height": 700,
+      "name": "CONNECTICUT",
+      "props": {
+        "fill": "#142234",
+        "layout": "vertical",
+        "gap": 18,
+        "stroke": "#4fc3e8",
+        "strokeWeight": 2,
+        "padding": 22,
+        "cornerRadius": 8
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 55,
+      "name": "CONNECTICUT",
+      "text": "CONNECTICUT",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 60,
+      "name": "named centerfire models",
+      "text": "named centerfire models",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 115,
+      "name": "semiautomatic centerfire rifle\ndetachable magazi",
+      "text": "semiautomatic centerfire rifle\ndetachable magazine",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 46,
+      "name": "telescoping stock",
+      "text": "telescoping stock",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 46,
+      "name": "forward grip",
+      "text": "forward grip",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 46,
+      "name": "flash suppressor",
+      "text": "flash suppressor",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 46,
+      "name": "grenade launcher",
+      "text": "grenade launcher",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 46,
+      "name": "pistol grip",
+      "text": "pistol grip",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 21,
+      "width": 840,
+      "height": 48,
+      "name": "centerfire rifles only",
+      "text": "centerfire rifles only",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1816,
+      "height": 90,
+      "name": "Neither law bans every semiautomatic rifle. Both",
+      "text": "Neither law bans every semiautomatic rifle. Both ban named models and listed hardware.",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 32,
+      "width": 1780,
+      "height": 44,
+      "name": "COOK COUNTY   ·   CONNECTICUT   ·   STATUTES",
+      "text": "COOK COUNTY   ·   CONNECTICUT   ·   STATUTES",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

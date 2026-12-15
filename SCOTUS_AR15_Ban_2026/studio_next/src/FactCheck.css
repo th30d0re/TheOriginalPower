@@ -1,0 +1,180 @@
+.factcheck-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+  min-height: 0;
+  font-size: 13px;
+}
+
+.fc-citation {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.fc-claim {
+  margin: 0;
+  font-family: var(--font-serif);
+  line-height: 1.5;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.fc-status {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.fc-result {
+  border-left: 4px solid var(--muted);
+  padding-left: 0.7rem;
+  margin: 0;
+  min-width: 0;
+}
+
+.fc-result.supported {
+  border-color: #75c98a;
+}
+
+.fc-result.partly_supported {
+  border-color: var(--amber);
+}
+
+.fc-result.contradicted {
+  border-color: var(--red);
+}
+
+.fc-result.unverifiable,
+.fc-result.opinion {
+  border-color: var(--muted);
+}
+
+.fc-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.fc-similar {
+  width: 100%;
+  text-align: left;
+}
+
+.fc-library-panel {
+  border-top: 1px solid #e8c99b33;
+  padding-top: 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.fc-library-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.fc-library-head h3 {
+  margin: 0;
+  font-size: 12px;
+}
+
+.fc-library-panel input {
+  width: 100%;
+  padding: 0.45rem;
+  font: inherit;
+  min-width: 0;
+}
+
+.fc-selection {
+  padding: 0.2rem;
+}
+
+.fc-hover-preview {
+  max-width: min(300px, 92vw);
+  padding: 0.5rem 0.6rem;
+  font-size: 11px;
+  line-height: 1.45;
+  color: #f1e6d2;
+  background: #091827;
+  border: 1px solid rgba(232, 201, 155, 0.45);
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  transform: translateY(-100%);
+  overflow: hidden;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.fc-verdict-pill {
+  align-self: flex-start;
+  padding: 0.1rem 0.45rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 10px;
+  color: #0d1b2a;
+}
+
+.fc-verdict-pill.fc-corrected,
+.fc-verdict-pill.fc-supported {
+  background: #75c98a;
+}
+
+.fc-verdict-pill.fc-partly_supported {
+  background: var(--amber);
+}
+
+.fc-verdict-pill.fc-contradicted {
+  background: var(--red);
+  color: #f1e6d2;
+}
+
+.fc-verdict-pill.fc-unverifiable,
+.fc-verdict-pill.fc-opinion {
+  background: var(--muted);
+}
+
+.fc-hover-summary,
+.fc-hover-source {
+  margin: 0;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.fc-hover-source {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.fc-mark {
+  cursor: pointer;
+}
+
+.fc-mark.fc-corrected,
+.fc-mark.fc-supported {
+  text-decoration: underline solid #75c98a 2px;
+}
+
+.fc-mark.fc-partly_supported {
+  text-decoration: underline dashed var(--amber) 2px;
+}
+
+.fc-mark.fc-contradicted {
+  text-decoration: underline wavy var(--red) 2px;
+}
+
+.fc-mark.fc-unverifiable {
+  text-decoration: underline dotted #aaa 2px;
+}
+
+.fc-mark.fc-opinion {
+  text-decoration: underline dotted var(--cyan) 2px;
+}

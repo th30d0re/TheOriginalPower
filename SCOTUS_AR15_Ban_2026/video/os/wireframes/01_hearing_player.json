@@ -1,0 +1,572 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "01_hearing_player",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "BUG-05",
+      "text": "BUG-05",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 1856,
+      "height": 880,
+      "name": "ORAL ARGUMENT",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1816,
+      "height": 42,
+      "name": "ORAL ARGUMENT",
+      "text": "ORAL ARGUMENT",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 8,
+      "width": 1816,
+      "height": 742,
+      "name": "HEARING",
+      "props": {
+        "fill": "none",
+        "layout": "horizontal",
+        "gap": 28
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 390,
+      "height": 742,
+      "name": "SPEAKERS",
+      "props": {
+        "fill": "none",
+        "layout": "vertical",
+        "gap": 20
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "parent": 11,
+      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/studio/public/speakers/alito.jpg",
+      "width": 390,
+      "height": 276,
+      "name": "ALITO",
+      "mode": "crop"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 11,
+      "width": 390,
+      "height": 50,
+      "name": "ALITO",
+      "props": {
+        "fill": "#e8c99b",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 13,
+      "width": 362,
+      "height": 36,
+      "name": "ALITO",
+      "text": "ALITO",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "parent": 11,
+      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/studio/public/speakers/prelogar.jpg",
+      "width": 390,
+      "height": 276,
+      "name": "PRELOGAR",
+      "mode": "crop"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 11,
+      "width": 390,
+      "height": 50,
+      "name": "PRELOGAR",
+      "props": {
+        "fill": "#4fc3e8",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 362,
+      "height": 36,
+      "name": "PRELOGAR",
+      "text": "PRELOGAR",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 1398,
+      "height": 742,
+      "name": "LIVE TRANSCRIPT",
+      "props": {
+        "fill": "none",
+        "layout": "vertical",
+        "gap": 24
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 18,
+      "width": 1360,
+      "height": 170,
+      "name": "As far as penetrating Kevlar vests, is that also",
+      "text": "As far as penetrating Kevlar vests, is that also true of ordinary hunting rifles?",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 46,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 18,
+      "width": 1360,
+      "height": 150,
+      "name": "I think that hunting rifles potentially are able",
+      "text": "I think that hunting rifles potentially are able to penetrate Kevlar vests,",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 44,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 18,
+      "width": 1360,
+      "height": 145,
+      "name": "but they’re, of course, usually inherently limit",
+      "text": "but they’re, of course, usually inherently limited with respect to capacity and magazine size.",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 18,
+      "width": 1360,
+      "height": 74,
+      "name": "fixed three- to five-round magazine",
+      "text": "fixed three- to five-round magazine",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "vector",
+      "parent": 18,
+      "name": "WAVEFORM",
+      "points": [
+        [
+          0,
+          58
+        ],
+        [
+          55,
+          58
+        ],
+        [
+          90,
+          24
+        ],
+        [
+          120,
+          90
+        ],
+        [
+          150,
+          42
+        ],
+        [
+          188,
+          72
+        ],
+        [
+          225,
+          12
+        ],
+        [
+          260,
+          100
+        ],
+        [
+          300,
+          44
+        ],
+        [
+          345,
+          58
+        ],
+        [
+          395,
+          58
+        ],
+        [
+          440,
+          28
+        ],
+        [
+          475,
+          88
+        ],
+        [
+          520,
+          58
+        ],
+        [
+          575,
+          58
+        ],
+        [
+          620,
+          18
+        ],
+        [
+          660,
+          96
+        ],
+        [
+          705,
+          46
+        ],
+        [
+          750,
+          58
+        ],
+        [
+          820,
+          58
+        ],
+        [
+          860,
+          36
+        ],
+        [
+          900,
+          76
+        ],
+        [
+          945,
+          58
+        ],
+        [
+          1000,
+          58
+        ],
+        [
+          1045,
+          20
+        ],
+        [
+          1090,
+          98
+        ],
+        [
+          1130,
+          48
+        ],
+        [
+          1180,
+          58
+        ],
+        [
+          1260,
+          58
+        ],
+        [
+          1360,
+          58
+        ]
+      ],
+      "props": {
+        "fill": "none",
+        "stroke": "#4fc3e8",
+        "strokeWeight": 5,
+        "strokeCap": "round",
+        "strokeJoin": "round"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 24,
+      "width": 1780,
+      "height": 44,
+      "name": "OFFICIAL AUDIO   ·   BUG-05   ·   FALLACIES.LEAN",
+      "text": "OFFICIAL AUDIO   ·   BUG-05   ·   FALLACIES.LEAN",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

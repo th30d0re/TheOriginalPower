@@ -1,0 +1,699 @@
+[
+  {
+    "turn": 1,
+    "start": 333,
+    "end": 436,
+    "quote": "Heller recognized a narrow exception based on historical tradition for arms that are not in common use.",
+    "bugs": [
+      "BUG-09"
+    ],
+    "hit": "4aca1e52b5e1b071"
+  },
+  {
+    "turn": 4,
+    "start": 0,
+    "end": 85,
+    "quote": "Finally, to your knowledge, what is the historical basis for banning mere possession?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "f937b33e3234ea19"
+  },
+  {
+    "turn": 6,
+    "start": 82,
+    "end": 110,
+    "quote": "Mere possession in the home.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "f937b33e3234ea19"
+  },
+  {
+    "turn": 14,
+    "start": 259,
+    "end": 354,
+    "quote": "Why can't the legislature make the judgment that that kind of weapon is too dangerous to carry?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "8bf3a54ab6336b45"
+  },
+  {
+    "turn": 8,
+    "start": 0,
+    "end": 47,
+    "quote": "Can you ban the carrying of an AR-15 in public?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "4414fefe636cd927"
+  },
+  {
+    "turn": 19,
+    "start": 138,
+    "end": 180,
+    "quote": "This case is about possession in the home.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "4414fefe636cd927"
+  },
+  {
+    "turn": 53,
+    "start": 0,
+    "end": 44,
+    "quote": "Is that kind of automatically in common use?",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "2cd313964ba36aa2"
+  },
+  {
+    "turn": 54,
+    "start": 0,
+    "end": 144,
+    "quote": "By default, and I think the Court may need to reason by a level of generality perhaps higher in how it categorizes the arm in that circumstance.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "c493d4b000936b6d"
+  },
+  {
+    "turn": 88,
+    "start": 80,
+    "end": 116,
+    "quote": "The gun pulverizes whatever it hits.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "c2e603000e253a16"
+  },
+  {
+    "turn": 89,
+    "start": 0,
+    "end": 123,
+    "quote": "No, actually, Your Honor, the reason they're not used to hunt large game is because they're relatively underpowered rifles.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "c2e603000e253a16"
+  },
+  {
+    "turn": 98,
+    "start": 316,
+    "end": 467,
+    "quote": "So tell me why the AR-15 isn't every bit as dangerous, if not more dangerous, than the Heller -- than the machine gun that Heller said could be banned.",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "fee98b04591cdb95"
+  },
+  {
+    "turn": 96,
+    "start": 27,
+    "end": 255,
+    "quote": "Justice Scalia, in his majority opinion for the Court in Heller, at page 627, said that dangerous and unusual weapons could be banned, and he described that category of weapon as \"most useful in military service,\" like the M-16.",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "3dde7dee0dda8d25"
+  },
+  {
+    "turn": 99,
+    "start": 0,
+    "end": 191,
+    "quote": "Well, the -- the relevant difference is the AR-15 is in common use owned by millions of Americans, legal in a large majority of the states, and the automatic fire is the critical distinction.",
+    "bugs": [
+      "BUG-01",
+      "BUG-10"
+    ],
+    "hit": "c7bd5fc1d60d78b8"
+  },
+  {
+    "turn": 96,
+    "start": 256,
+    "end": 320,
+    "quote": "You're not challenging that a machine gun ban is valid, correct?",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "a73e72fa705272eb"
+  },
+  {
+    "turn": 104,
+    "start": 6,
+    "end": 73,
+    "quote": "And then there are also the M-1 Garands that the military had used.",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "663bb7c42eb9033a"
+  },
+  {
+    "turn": 106,
+    "start": 17,
+    "end": 105,
+    "quote": "Yes, Your Honor, and that the Civilian Marksmanship Program sold to the American people.",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "663bb7c42eb9033a"
+  },
+  {
+    "turn": 128,
+    "start": 86,
+    "end": 111,
+    "quote": "It's not in self-defense.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "bad94222d78205bc"
+  },
+  {
+    "turn": 128,
+    "start": 112,
+    "end": 165,
+    "quote": "It's used very infrequently for both of those things.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "e75e2a3982ed4755"
+  },
+  {
+    "turn": 128,
+    "start": 112,
+    "end": 165,
+    "quote": "It's used very infrequently for both of those things.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "aaae2301bcffccc5"
+  },
+  {
+    "turn": 144,
+    "start": 0,
+    "end": 175,
+    "quote": "It's not -- I don't know where you get large or small from because I look at the number, which is 18 million compared to 277 million people, and say that's a small percentage.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "cc8b0348af79226a"
+  },
+  {
+    "turn": 146,
+    "start": 0,
+    "end": 96,
+    "quote": "Then -- but then it's the minority basically trumping the right of people to protect themselves.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "bd582e0e4c8b68ba"
+  },
+  {
+    "turn": 146,
+    "start": 0,
+    "end": 96,
+    "quote": "Then -- but then it's the minority basically trumping the right of people to protect themselves.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "e3c9ff176ed3bafe"
+  },
+  {
+    "turn": 175,
+    "start": 297,
+    "end": 342,
+    "quote": "Why is that the constitutional dividing line?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "a767e8657b2e6355"
+  },
+  {
+    "turn": 193,
+    "start": 0,
+    "end": 612,
+    "quote": "-- but I'll just sort of -- you know, I think it will -- what I'm next going to say is to going to allow you to say whatever you want to say, is, you know, suppose -- I mean, are you saying that no matter what empirical evidence exists about the way in which AR-15s are used -- and I'm not going to give you hypotheticals because we can all imagine hypotheticals -- no matter what empirical evidence exists about the way AR-15s are used, how many people are killed, in what kind of incidents they're killed, the frequency with which they're killed, no matter what empirical evidence exists, the state cannot act?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "d1d914c3b9a0e634"
+  },
+  {
+    "turn": 194,
+    "start": 0,
+    "end": 333,
+    "quote": "Yes, because, if the American people continue to own them in large numbers and they continue to be widely legal across the country, you cannot say the American people, both gun owners, non-gun owners, Second Amendment supporters, non-Second Amendment supporters, have determined that this is not an appropriate firearm for Americans.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "ced8bd6daaf1c4e2"
+  },
+  {
+    "turn": 197,
+    "start": 0,
+    "end": 75,
+    "quote": "-- that machine guns were regulable by your own admission on the first day.",
+    "bugs": [
+      "BUG-01",
+      "BUG-03"
+    ],
+    "hit": "d55f77c595eb0128"
+  },
+  {
+    "turn": 205,
+    "start": 6,
+    "end": 233,
+    "quote": "And -- and -- and that strikes me as more of an historical inquiry and you have to ask whether the weapon in hand is a linear descendent of something that was recognized in common use for both self-defense and militia purposes.",
+    "bugs": [
+      "BUG-03",
+      "BUG-09"
+    ],
+    "hit": "0043370e981af6ee"
+  },
+  {
+    "turn": 220,
+    "start": 355,
+    "end": 414,
+    "quote": "With a -- with a rifle, you can brace it against your body.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "5ec060684caabfe7"
+  },
+  {
+    "turn": 229,
+    "start": 0,
+    "end": 134,
+    "quote": "And then on -- back on the kind of dangerousness issue more generally, the magazine issue is distinct and it's not before us, correct?",
+    "bugs": [
+      "BUG-08"
+    ],
+    "hit": "a5d8cf82ac8d1be1"
+  },
+  {
+    "turn": 243,
+    "start": 0,
+    "end": 66,
+    "quote": "Do you agree that schools could be designated as sensitive spaces?",
+    "bugs": [
+      "BUG-07"
+    ],
+    "hit": "09f6a1fb78d1d7d9"
+  },
+  {
+    "turn": 270,
+    "start": 25,
+    "end": 211,
+    "quote": "But wasn't it developed first for the military with all of the features, including automatic, and then, when it was brought to the market for civilians, the automatic part was taken off?",
+    "bugs": [
+      "BUG-01",
+      "BUG-10"
+    ],
+    "hit": "f89adbb4b573192f"
+  },
+  {
+    "turn": 323,
+    "start": 315,
+    "end": 366,
+    "quote": "It's clearly not in common use for lawful purposes.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "810336d404dbc5ae"
+  },
+  {
+    "turn": 323,
+    "start": 367,
+    "end": 481,
+    "quote": "It's not within that safe harbor, but the state would still have to apply Bruen step 2 to justify the restriction.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "810336d404dbc5ae"
+  },
+  {
+    "turn": 330,
+    "start": 128,
+    "end": 683,
+    "quote": "But, I mean, it's just -- it's inconceivable to me that when you look at Heller and when you look at what we've said since about things not being trapped in amber and about -- and Bruen said we have to be sensitive to modern technologies and we have to be sensitive to new social problems, when you look at all of that, I have to say it seems inconceivable that we could not -- that we would say that no -- that no state can ban a technology because of its super-dangerous qualities and -- and its -- its, you know, lack of fitfulness for ordinary people.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "cba13090cc214e9b"
+  },
+  {
+    "turn": 332,
+    "start": 0,
+    "end": 57,
+    "quote": "The people want hand-grenade launchers, let them have it.",
+    "bugs": [
+      "BUG-02",
+      "BUG-09"
+    ],
+    "hit": "f883f7b3117b8c98"
+  },
+  {
+    "turn": 341,
+    "start": 0,
+    "end": 169,
+    "quote": "I would say, as to the founding, the Boston Massacre and, as to the Fourteenth Amendment generation, the Colfax Massacre, the New Orleans Massacre, the Hamburg Massacre.",
+    "bugs": [
+      "BUG-04"
+    ],
+    "hit": "54fe5218017076c6"
+  },
+  {
+    "turn": 341,
+    "start": 0,
+    "end": 169,
+    "quote": "I would say, as to the founding, the Boston Massacre and, as to the Fourteenth Amendment generation, the Colfax Massacre, the New Orleans Massacre, the Hamburg Massacre.",
+    "bugs": [
+      "BUG-04",
+      "BUG-05",
+      "BUG-06"
+    ],
+    "hit": "7a1bf6be19354a95"
+  },
+  {
+    "turn": 348,
+    "start": 1390,
+    "end": 1568,
+    "quote": "But I think the right way to analyze that is, in Caetano, I think you correctly said in your separate opinion that the per curiam opinion assumes that that is a conjunctive test.",
+    "bugs": [
+      "BUG-02",
+      "BUG-09"
+    ],
+    "hit": "6fdb00ce1adebee2"
+  },
+  {
+    "turn": 351,
+    "start": 85,
+    "end": 144,
+    "quote": "The historical sources that Justice Scalia cited used \"or.\"",
+    "bugs": [
+      "BUG-02",
+      "BUG-03"
+    ],
+    "hit": "061c4fead0da038a"
+  },
+  {
+    "turn": 357,
+    "start": 11,
+    "end": 232,
+    "quote": "My problem with that is then would you concede that certain items like bump stocks and forced reset triggers and auto sears that enable weapons like the AR-15 to achieve actual or effective automatic fire could be banned?",
+    "bugs": [
+      "BUG-01",
+      "BUG-07"
+    ],
+    "hit": "0a910d816b534788"
+  },
+  {
+    "turn": 388,
+    "start": 0,
+    "end": 165,
+    "quote": "I think that's empirically probably true but what I would say is that's why the people have not taken up machine guns for lawful purposes in any significant numbers.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "773ff1838c83cc38"
+  },
+  {
+    "turn": 388,
+    "start": 0,
+    "end": 165,
+    "quote": "I think that's empirically probably true but what I would say is that's why the people have not taken up machine guns for lawful purposes in any significant numbers.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "2aabeb559fff5916"
+  },
+  {
+    "turn": 388,
+    "start": 166,
+    "end": 252,
+    "quote": "And that's why they are not within the safe harbor for common use for lawful purposes.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "2aabeb559fff5916"
+  },
+  {
+    "turn": 424,
+    "start": 614,
+    "end": 775,
+    "quote": "It's not broadly public safety because, if you treat that as the why, then that really swallows the Second Amendment right because all guns are dangerous, right?",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "bc18b0b2d3b02e05"
+  },
+  {
+    "turn": 440,
+    "start": 582,
+    "end": 950,
+    "quote": "But these weapons in terms of their capability, my understanding is, can pierce body armor, the steel, the things that would ordinary -- ordinarily protect law enforcement, that it has the capabilities of penetrating those kinds of protective measures, and, therefore, it can deliver lethal force to officers in the field, inflicting damage that handguns really can't.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "df1884c946ba8e92"
+  },
+  {
+    "turn": 440,
+    "start": 582,
+    "end": 950,
+    "quote": "But these weapons in terms of their capability, my understanding is, can pierce body armor, the steel, the things that would ordinary -- ordinarily protect law enforcement, that it has the capabilities of penetrating those kinds of protective measures, and, therefore, it can deliver lethal force to officers in the field, inflicting damage that handguns really can't.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "85961dcc22360046"
+  },
+  {
+    "turn": 456,
+    "start": 0,
+    "end": 192,
+    "quote": "So, from the specific historical period that you are focused on, Justice Thomas, I can point you to some restrictions on possession of slungshots, including in the home, and, of course, the --",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "34c9631efa2a356d"
+  },
+  {
+    "turn": 456,
+    "start": 0,
+    "end": 192,
+    "quote": "So, from the specific historical period that you are focused on, Justice Thomas, I can point you to some restrictions on possession of slungshots, including in the home, and, of course, the --",
+    "bugs": [
+      "BUG-04",
+      "BUG-05"
+    ],
+    "hit": "9716a224d5562e1c"
+  },
+  {
+    "turn": 464,
+    "start": 0,
+    "end": 308,
+    "quote": "With respect to the Bowie knives and the small concealable handguns in particular, the closest we have are the bans on sale, which operated a lot like Connecticut's law insofar as they prevented further proliferation of the weapons in the jurisdiction, but they grandfathered in existing -- existing weapons.",
+    "bugs": [
+      "BUG-06"
+    ],
+    "hit": "4a46a06895ef5bda"
+  },
+  {
+    "turn": 475,
+    "start": 737,
+    "end": 773,
+    "quote": "They come in all kinds of varieties.",
+    "bugs": [
+      "BUG-05",
+      "BUG-10"
+    ],
+    "hit": "bc670e1a3b55a6a0"
+  },
+  {
+    "turn": 475,
+    "start": 774,
+    "end": 816,
+    "quote": "They have all kinds of different features.",
+    "bugs": [
+      "BUG-05",
+      "BUG-10"
+    ],
+    "hit": "bc670e1a3b55a6a0"
+  },
+  {
+    "turn": 497,
+    "start": 0,
+    "end": 170,
+    "quote": "I think that hunting rifles potentially are able to penetrate Kevlar vests, but they're, of course, usually inherently limited with respect to capacity and magazine size.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "1478fc925e239a88"
+  },
+  {
+    "turn": 497,
+    "start": 171,
+    "end": 375,
+    "quote": "So most of them are outfitted with a fixed three- to five-round magazine, and you would never have the potential risk that officers face of having a hundred bullets or more sprayed in a matter of seconds.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "1478fc925e239a88"
+  },
+  {
+    "turn": 497,
+    "start": 0,
+    "end": 170,
+    "quote": "I think that hunting rifles potentially are able to penetrate Kevlar vests, but they're, of course, usually inherently limited with respect to capacity and magazine size.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "d20fe2bd852bf1d2"
+  },
+  {
+    "turn": 527,
+    "start": 11,
+    "end": 194,
+    "quote": "Speed of -- speed of firing, for all semiautomatic weapons, isn't -- as long as there are cartridges in the canister, it's just how fast the shoot -- the shooter can pull the trigger.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "843cfd0b6d6bd584"
+  },
+  {
+    "turn": 531,
+    "start": 4,
+    "end": 268,
+    "quote": "I think the evidence clearly establishes, and if you look at the record in this case, that the speed allows for greater wounding capacity because, when the bullet hits the body, it imparts so much greater kinetic energy that it creates far more significant wounds.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "843cfd0b6d6bd584"
+  },
+  {
+    "turn": 550,
+    "start": 237,
+    "end": 312,
+    "quote": "The unusual can be the design and the technical capabilities of the weapon?",
+    "bugs": [
+      "BUG-02",
+      "BUG-09"
+    ],
+    "hit": "814ac5715102e081"
+  },
+  {
+    "turn": 583,
+    "start": 19,
+    "end": 122,
+    "quote": "But you're saying it is possible that -- that -- that -- that the Colt revolver could have been banned.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "d802208c5d851ff8"
+  },
+  {
+    "turn": 592,
+    "start": 6,
+    "end": 271,
+    "quote": "In terms of common use, in terms of the breadth of use, the -- the number is a somewhere around more than 20 million, would it matter if an even broader percentage of the population used these for permissible purposes, whether target practice or -- or self-defense?",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "96a1549f4b85018a"
+  },
+  {
+    "turn": 595,
+    "start": 71,
+    "end": 208,
+    "quote": "There was an 1893 Florida law that regulated and, to a great extent on discretionary basis, banned the use of Winchester repeater rifles.",
+    "bugs": [
+      "BUG-06"
+    ],
+    "hit": "44c3772a4c410697"
+  },
+  {
+    "turn": 600,
+    "start": 82,
+    "end": 329,
+    "quote": "I was surprised to learn in my research in this case that there are currently 175,000 machine guns owned by citizens who are not in the military and who are not law enforcement because they bought the guns before the bans were instituted, correct?",
+    "bugs": [
+      "BUG-03",
+      "BUG-09"
+    ],
+    "hit": "7dc419c085307317"
+  },
+  {
+    "turn": 613,
+    "start": 0,
+    "end": 123,
+    "quote": "So I think, first, that approach would completely revive the concept of needing to have a dead ringer or a historical twin.",
+    "bugs": [
+      "BUG-05"
+    ],
+    "hit": "3d95907d4dc39b0f"
+  },
+  {
+    "turn": 613,
+    "start": 273,
+    "end": 352,
+    "quote": "Instead, it should have to make them post a surety in order to carry their gun.",
+    "bugs": [
+      "BUG-07"
+    ],
+    "hit": "3d95907d4dc39b0f"
+  },
+  {
+    "turn": 636,
+    "start": 35,
+    "end": 145,
+    "quote": "On your public-safety general theme, which I understand, how relevant is it that about 40 states allow AR-15s?",
+    "bugs": [
+      "BUG-03",
+      "BUG-08"
+    ],
+    "hit": "6ce9534c23c97a1c"
+  },
+  {
+    "turn": 644,
+    "start": 370,
+    "end": 435,
+    "quote": "It is identical to the M-16 except for the selective-fire button.",
+    "bugs": [
+      "BUG-01",
+      "BUG-10"
+    ],
+    "hit": "f52c507976d6c23c"
+  },
+  {
+    "turn": 644,
+    "start": 436,
+    "end": 576,
+    "quote": "So, yes, it cannot fire fully auto by itself, although with bump stocks you can achieve the same rate of fire or an equivalent rate of fire.",
+    "bugs": [
+      "BUG-01"
+    ],
+    "hit": "d9846a7a2d52df0a"
+  },
+  {
+    "turn": 646,
+    "start": 767,
+    "end": 1003,
+    "quote": "And I think the answer clearly has to be no, because you can still achieve high, enormously high rates of fire using an AR-15 on its semi-automatic mode, and, in fact, the fire can be even more accurate and, therefore, even more lethal.",
+    "bugs": [
+      "BUG-10"
+    ],
+    "hit": "d9846a7a2d52df0a"
+  },
+  {
+    "turn": 651,
+    "start": 0,
+    "end": 235,
+    "quote": "I think that it is a huge problem, in whole, in both Petitioners' and the SG's common-use test, because it effectively allows the purchasing decisions of consumers in one state to dictate the police powers of even maybe faraway states.",
+    "bugs": [
+      "BUG-03"
+    ],
+    "hit": "2e89e11c7f9d2acb"
+  }
+]

@@ -1,0 +1,262 @@
+{
+  "clips": [
+    {
+      "id": "c00_cold_open_kevlar",
+      "first": "122:22",
+      "last": "123:3",
+      "why": "Cold open and F1/T4 anchor: Alito asks whether ordinary hunting rifles penetrate Kevlar vests; Prelogar concedes they potentially are able to and pivots to fixed three- to five-round magazines."
+    },
+    {
+      "id": "c01_patterson_opening_thomas_order",
+      "first": "4:3",
+      "last": "5:22",
+      "why": "Roberts calls Case 25-238; Patterson opens with a straightforward application of Heller; Thomas establishes the Bruen step-one and step-two order."
+    },
+    {
+      "id": "c02_thomas_possession_in_home",
+      "first": "6:12",
+      "last": "7:1",
+      "why": "Thomas asks for any historical basis for banning mere possession in the home rather than carrying in public."
+    },
+    {
+      "id": "c03_sotomayor_carry_mobs",
+      "first": "7:18",
+      "last": "9:5",
+      "why": "Sotomayor asks about banning public carry, raises mobs and pulverizing; Patterson clarifies this case concerns possession in the home."
+    },
+    {
+      "id": "c04_roberts_common_use_1990",
+      "first": "9:20",
+      "last": "12:16",
+      "why": "Roberts tests a hypothetical 1990 or 1985 ban and asks whether common refers to extent of use or ordinary people (B1 and T3 circularity)."
+    },
+    {
+      "id": "c05_kagan_day_one",
+      "first": "13:21",
+      "last": "15:18",
+      "why": "Kagan presses day-one common use for newly introduced arms, machine guns, and whether waiting for legislative experience locks in constitutional protection (B1)."
+    },
+    {
+      "id": "c06_sotomayor_hunting_underpowered",
+      "first": "21:23",
+      "last": "22:10",
+      "why": "Sotomayor says the rifle pulverizes organs and destroys the animal; Patterson answers that .223/5.56 is relatively underpowered for large game and restricted by some state game rules (N1, N4, T4)."
+    },
+    {
+      "id": "c07_sotomayor_m16_heller",
+      "first": "22:21",
+      "last": "24:8",
+      "why": "Sotomayor challenges self-defense incident counts and cites Heller page 627 on M-16s and Bianchi; Patterson distinguishes automatic fire (N3 and Staples)."
+    },
+    {
+      "id": "c08_alito_garand_m14",
+      "first": "24:19",
+      "last": "26:7",
+      "why": "Alito develops the civilian lineage of prior military semiautomatic rifles including the M-14 and M-1 Garand sold through the Civilian Marksmanship Program."
+    },
+    {
+      "id": "c09_sotomayor_not_hunting_not_sd",
+      "first": "26:10",
+      "last": "27:16",
+      "why": "Sotomayor says the rifle's effectiveness is not in hunting or self-defense because it is used infrequently, and contrasts 88 million gun owners against 275 million adults (F3)."
+    },
+    {
+      "id": "c10_sotomayor_minority_trumping",
+      "first": "30:14",
+      "last": "31:16",
+      "why": "Sotomayor contrasts 18 million owners with 277 million people and calls it the minority trumping the right of people to protect themselves (F12 strengthened)."
+    },
+    {
+      "id": "c11_kagan_ar15_vs_mg_day_one",
+      "first": "31:23",
+      "last": "34:14",
+      "why": "Kagan pits AR-15s against machine guns on day one and demands why automatic fire is the constitutional dividing line (B1, P1, P7)."
+    },
+    {
+      "id": "c12_kagan_empirical_evidence",
+      "first": "37:5",
+      "last": "38:14",
+      "why": "Kagan asks whether the state cannot act regardless of empirical evidence; Patterson answers yes and pivots to predictive judgment on day one (P6, B1)."
+    },
+    {
+      "id": "c13_gorsuch_linear_descendant",
+      "first": "39:3",
+      "last": "41:21",
+      "why": "Gorsuch critiques numerical counting today and proposes a linear-descendant test tied to self-defense and militia uses (P2 and possible majority rationale)."
+    },
+    {
+      "id": "c14_kavanaugh_handguns_magazines",
+      "first": "43:6",
+      "last": "45:11",
+      "why": "Kavanaugh tests legislative deference, elicits handgun versus rifle homicide counts (O1), household gun ownership, and confirms magazines are not before the Court."
+    },
+    {
+      "id": "c15_barrett_schools_sensitive",
+      "first": "48:10",
+      "last": "50:5",
+      "why": "Barrett asks what legislative responses remain for mass shootings and presses Patterson on designating schools as sensitive places (B11)."
+    },
+    {
+      "id": "c16_jackson_descended_from",
+      "first": "54:7",
+      "last": "55:19",
+      "why": "Jackson questions military development ancestry under a linear-descendant test and asks why popularity governs constitutionality (B3)."
+    },
+    {
+      "id": "c17_thomas_sauer_burden",
+      "first": "63:2",
+      "last": "64:8",
+      "why": "Thomas presses Sauer on exactly what the government must demonstrate at step two; Sauer separates the common-use safe harbor from step-two review (B10)."
+    },
+    {
+      "id": "c18_kagan_sauer_too_dangerous",
+      "first": "67:20",
+      "last": "69:11",
+      "why": "Kagan asks Sauer for any independent principle excluding weapons that are too dangerous, testing hand-grenade launchers."
+    },
+    {
+      "id": "c19_roberts_sauer_colfax_boston",
+      "first": "73:13",
+      "last": "75:15",
+      "why": "Roberts asks for a lone-shooter founding analogue; Sauer cites Boston, Colfax, New Orleans, and Hamburg; Roberts exposes the multi-shooter difference (B4, O2)."
+    },
+    {
+      "id": "c20_sotomayor_sauer_conversion",
+      "first": "78:20",
+      "last": "80:20",
+      "why": "Sotomayor asks Sauer whether bump stocks, forced-reset triggers, and auto sears can be banned (B9, T7)."
+    },
+    {
+      "id": "c21_gorsuch_sauer_mg_uptake",
+      "first": "83:13",
+      "last": "85:5",
+      "why": "Gorsuch probes self-defense versus militia utility for machine guns; Sauer treats low civilian machine-gun uptake as voluntary rejection (P3, T8)."
+    },
+    {
+      "id": "c22_barrett_sauer_how_why",
+      "first": "96:11",
+      "last": "98:19",
+      "why": "Barrett frames Bruen how-and-why analysis and notes that defining why as general public safety swallows the Second Amendment because all guns are dangerous."
+    },
+    {
+      "id": "c23_jackson_sauer_armor_why_here",
+      "first": "101:12",
+      "last": "103:8",
+      "why": "Jackson asks why the federal government entered as amicus given claims that AR-15s pierce body armor and steel protecting law enforcement (N8, B2)."
+    },
+    {
+      "id": "c24_jackson_sauer_which_bucket",
+      "first": "104:2",
+      "last": "105:12",
+      "why": "Jackson frames the precedent anchor points as semiautomatic handguns versus machine guns and asks why AR-15s belong in the handgun bucket (B3)."
+    },
+    {
+      "id": "c25_prelogar_opening",
+      "first": "105:18",
+      "last": "105:18",
+      "why": "Prelogar opens on banning unusually dangerous weapons across seven centuries, from launcegays to Bowie knives to machine guns, and describes AR-15 ballistics (T1, Bruen 34-35, N9)."
+    },
+    {
+      "id": "c26_thomas_prelogar_home_ban",
+      "first": "108:4",
+      "last": "109:22",
+      "why": "Thomas demands one 18th- or 19th-century American firearm home-possession ban; Prelogar offers affray, slungshots (rock in a sock), sale bans, Rahimi, and English statutes (Scorecard)."
+    },
+    {
+      "id": "c27_barrett_prelogar_handguns_q",
+      "first": "115:3",
+      "last": "115:3",
+      "why": "Barrett states respondents' line-drawing problem: why do respondents' reasons for banning AR-15s not translate straight to Heller-protected semiautomatic handguns?"
+    },
+    {
+      "id": "c28_prelogar_handguns_answer",
+      "first": "116:4",
+      "last": "116:4",
+      "why": "Prelogar argues semiautomatic handguns fall outside respondents' tradition because semiautomatic firing is commonplace, distinguishing range, recoil, and cavitation (F2)."
+    },
+    {
+      "id": "c29_alito_prelogar_studies",
+      "first": "119:18",
+      "last": "121:14",
+      "why": "Alito cites the Babak Sarani JACS study and asks Prelogar for a study rather than anecdotal declarations."
+    },
+    {
+      "id": "c30_alito_prelogar_glock_capacity",
+      "first": "125:5",
+      "last": "126:3",
+      "why": "Alito asks the standard magazine capacity of a Glock 19; Prelogar guesses fewer than ten or six before Alito corrects to fifteen."
+    },
+    {
+      "id": "c31_alito_prelogar_speed_energy",
+      "first": "127:7",
+      "last": "128:21",
+      "why": "Alito tests semiautomatic firing speed and reduces close-range differences to muzzle energy and ammunition; Prelogar cites kinetic energy and law enforcement deterrence at Uvalde (P5, F9)."
+    },
+    {
+      "id": "c32_alito_jackson_unusual_design",
+      "first": "130:22",
+      "last": "132:20",
+      "why": "Alito points out Prelogar pivoted back to technical capabilities; Jackson frames unusual around design and technical capabilities (F5)."
+    },
+    {
+      "id": "c33_gorsuch_prelogar_tech_changes",
+      "first": "133:12",
+      "last": "134:6",
+      "why": "Gorsuch asks whether respondents' unusually-dangerous test would have justified banning rifles, revolvers, and semiautomatic handguns when introduced."
+    },
+    {
+      "id": "c34_gorsuch_prelogar_colt",
+      "first": "135:10",
+      "last": "137:20",
+      "why": "Gorsuch presses the Colt revolver revolution and asks whether regulators could have banned it under Prelogar's outlier test."
+    },
+    {
+      "id": "c35_roberts_prelogar_20_million",
+      "first": "142:19",
+      "last": "143:1",
+      "why": "Roberts asks whether twenty million rifles or an even broader share of lawful use would matter; Prelogar says no."
+    },
+    {
+      "id": "c36_thomas_prelogar_florida_1893",
+      "first": "144:2",
+      "last": "144:14",
+      "why": "Thomas asks why respondents omitted Florida's 1893 discretionary restriction on Winchester repeating rifles (T5 and Watson v. Stone setup)."
+    },
+    {
+      "id": "c37_sotomayor_prelogar_mg_count",
+      "first": "144:19",
+      "last": "145:18",
+      "why": "Sotomayor raises roughly 200,000 civilian and 700,000 total registered machine guns to test the common-use threshold (T8)."
+    },
+    {
+      "id": "c38_kagan_prelogar_regulate_wazoo",
+      "first": "145:23",
+      "last": "148:1",
+      "why": "Kagan asks whether Connecticut can regulate heavily without banning possession; Prelogar cites doctrinal consequences (F7) and federal AWB mass-shooting correlation (F13)."
+    },
+    {
+      "id": "c39_kavanaugh_prelogar_40_states",
+      "first": "153:13",
+      "last": "154:24",
+      "why": "Kavanaugh asks whether it is relevant that about forty states allow AR-15s and compares states that allow versus prohibit them."
+    },
+    {
+      "id": "c40_jackson_prelogar_m16_button",
+      "first": "155:16",
+      "last": "157:14",
+      "why": "Prelogar calls the AR-15 identical to the M-16 except for the selective-fire button; Jackson asks whether it started automatic (F8, N3)."
+    },
+    {
+      "id": "c41_jackson_prelogar_duly_enacted",
+      "first": "158:2",
+      "last": "158:18",
+      "why": "Jackson emphasizes striking a duly enacted statute reflecting community will; Prelogar warns of consumer decisions in one state binding others (F6, F11)."
+    },
+    {
+      "id": "c42_patterson_rebuttal",
+      "first": "160:4",
+      "last": "160:4",
+      "why": "Patterson's rebuttal invokes second-best-selling rank (O3), Reconstruction arming versus disarming, Florida's 1893 law intended to disarm African Americans (B8), and the Arkansas Supreme Court."
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "06_operating_model",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "BUG-01",
+      "text": "BUG-01",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 570,
+      "height": 880,
+      "name": "THE CONSTITUTION",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 530,
+      "height": 42,
+      "name": "THE CONSTITUTION",
+      "text": "THE CONSTITUTION",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 530,
+      "height": 70,
+      "name": "THE SPECIFICATION",
+      "text": "THE SPECIFICATION",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 530,
+      "height": 420,
+      "name": "A well regulated Militia, being necessary to the",
+      "text": "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 600,
+      "height": 880,
+      "name": "YOUR SECOND AMENDMENT OPINIONS",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#8a6a45",
+        "strokeWeight": 1,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "width": 560,
+      "height": 42,
+      "name": "YOUR SECOND AMENDMENT OPINIONS",
+      "text": "YOUR SECOND AMENDMENT OPINIONS",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "width": 560,
+      "height": 70,
+      "name": "THE CODEBASE",
+      "text": "THE CODEBASE",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "width": 560,
+      "height": 510,
+      "name": "MILLER\nSTAPLES\nHELLER\nMCDONALD\nCAETANO\nBRUEN\nRAH",
+      "text": "MILLER\nSTAPLES\nHELLER\nMCDONALD\nCAETANO\nBRUEN\nRAHIMI",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "150%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 638,
+      "height": 880,
+      "name": "OPEN BUGS",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#8a6a45",
+        "strokeWeight": 1,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 598,
+      "height": 42,
+      "name": "OPEN BUGS",
+      "text": "OPEN BUGS",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 598,
+      "height": 90,
+      "name": "COOK COUNTY’S ORDINANCE",
+      "text": "COOK COUNTY’S ORDINANCE",
+      "props": {
+        "fill": "#e08a3c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 598,
+      "height": 90,
+      "name": "CONNECTICUT’S STATUTE",
+      "text": "CONNECTICUT’S STATUTE",
+      "props": {
+        "fill": "#e08a3c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 598,
+      "height": 180,
+      "name": "exploits running against open bugs in that codeb",
+      "text": "exploits running against open bugs in that codebase",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 16,
+      "width": 598,
+      "height": 300,
+      "name": "BUGS",
+      "props": {
+        "fill": "none",
+        "layout": "vertical",
+        "gap": 14
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 21,
+      "width": 598,
+      "height": 50,
+      "name": "BUG-01 · P0",
+      "props": {
+        "fill": "#e05252",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 570,
+      "height": 36,
+      "name": "BUG-01 · P0",
+      "text": "BUG-01 · P0",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 21,
+      "width": 598,
+      "height": 50,
+      "name": "BUG-03 · P0",
+      "props": {
+        "fill": "#e05252",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 24,
+      "width": 570,
+      "height": 36,
+      "name": "BUG-03 · P0",
+      "text": "BUG-03 · P0",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 21,
+      "width": 598,
+      "height": 50,
+      "name": "BUG-05 · P1",
+      "props": {
+        "fill": "#e0a33c",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 26,
+      "width": 570,
+      "height": 36,
+      "name": "BUG-05 · P1",
+      "text": "BUG-05 · P1",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 28,
+      "width": 1780,
+      "height": 44,
+      "name": "THE CONSTITUTION   ·   THE CODEBASE   ·   BUG-01",
+      "text": "THE CONSTITUTION   ·   THE CODEBASE   ·   BUG-01 … BUG-10",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

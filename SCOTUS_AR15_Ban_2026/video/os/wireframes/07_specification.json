@@ -1,0 +1,583 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "07_specification",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "POWER",
+      "text": "POWER",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 1260,
+      "height": 880,
+      "name": "THE CONSTITUTION",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 42,
+      "name": "THE CONSTITUTION",
+      "text": "THE CONSTITUTION",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 155,
+      "name": "A well regulated Militia, being necessary to the",
+      "text": "A well regulated Militia, being necessary to the security of a free State,",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 46,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 92,
+      "name": "the right of the people",
+      "text": "the right of the people",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 56,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 86,
+      "name": "to keep and bear Arms,",
+      "text": "to keep and bear Arms,",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 50,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 92,
+      "name": "shall not be infringed.",
+      "text": "shall not be infringed.",
+      "props": {
+        "fill": "#e05252",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 56,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 8,
+      "width": 1220,
+      "height": 3,
+      "name": "RULE",
+      "props": {
+        "fill": "#e0a33c",
+        "stroke": "none",
+        "strokeWeight": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 90,
+      "name": "The holder of the right is the people.",
+      "text": "The holder of the right is the people.",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1220,
+      "height": 90,
+      "name": "The command binds the government.",
+      "text": "The command binds the government.",
+      "props": {
+        "fill": "#e05252",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 572,
+      "height": 880,
+      "name": "POWER",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#8a6a45",
+        "strokeWeight": 1,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 42,
+      "name": "POWER",
+      "text": "POWER",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 70,
+      "name": "POWER",
+      "text": "POWER",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 46,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 35,
+      "name": "↓",
+      "text": "↓",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 55,
+      "name": "OLD FRENCH",
+      "text": "OLD FRENCH",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 35,
+      "name": "↓",
+      "text": "↓",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 55,
+      "name": "POSSE",
+      "text": "POSSE",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 35,
+      "name": "↓",
+      "text": "↓",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 55,
+      "name": "POTIS ESSE",
+      "text": "POTIS ESSE",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 35,
+      "name": "↓",
+      "text": "↓",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 55,
+      "name": "LORD OR MASTER",
+      "text": "LORD OR MASTER",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 36,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 17,
+      "width": 532,
+      "height": 115,
+      "name": "Capacity grew out of mastery.",
+      "text": "Capacity grew out of mastery.",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 38,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 29,
+      "width": 1780,
+      "height": 44,
+      "name": "THE CONSTITUTION   ·   POTIS ESSE   ·   THE RIGH",
+      "text": "THE CONSTITUTION   ·   POTIS ESSE   ·   THE RIGHT OF THE PEOPLE",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

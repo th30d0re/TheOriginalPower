@@ -1,0 +1,469 @@
+version: 1
+title: "The canvas is an operating system — pilot storyboard"
+format: "1920x1080"
+scope:
+  start: "SEG 00 · Cold Open"
+  end: "SEG 01 · The Codebase Under Review"
+  clean_break: "before SEG 02 · Who Argued, and What Was Asked"
+
+cue_ledger:
+  PILOT-001: "Official transcript turn 497 · Alito"
+  PILOT-002: "Official transcript turn 498 · Prelogar"
+  PILOT-003: "Emmanuel · Stop the tape right there."
+  PILOT-004: "Emmanuel · Now read the two laws before the Supreme Court."
+  PILOT-005: "Emmanuel · Ask yourself why a skilled advocate gave the Court a rationale"
+  PILOT-006: "Emmanuel · Here is how this review works."
+  PILOT-007: "Emmanuel · Why review precedent like production software?"
+  PILOT-008: "Emmanuel · Start with the specification itself."
+  PILOT-009: "Emmanuel · Now load the codebase."
+  PILOT-010: "Emmanuel · Heller in two thousand eight"
+  PILOT-011: "Emmanuel · Four more rulings completed the stack."
+  PILOT-012: "Emmanuel · Bruen in twenty twenty-two ended balancing"
+  PILOT-013: "Emmanuel · Now check the two statutes exploiting those opinions."
+  PILOT-014: "Emmanuel · Connecticut enacted its ban"
+
+string_library:
+  case_name: &case_name
+    text: "KHAYA VERSUS COOK COUNTY · GRANT VERSUS HIGGINS"
+    source: "script/script_source.md · PILOT-005"
+  review_title: &review_title
+    text: "THE CODEBASE UNDER REVIEW"
+    source: "script/script_source.md · SEG 01 header"
+  official_audio: &official_audio
+    text: "OFFICIAL AUDIO"
+    source: "script/script_source.md · PILOT-005"
+  bug05: &bug05
+    text: "BUG-05"
+    source: "analysis/precedent_bugs.md#BUG-05"
+  bug01: &bug01
+    text: "BUG-01 · P0"
+    source: "analysis/precedent_bugs.md#BUG-01"
+  fallacies_file: &fallacies_file
+    text: "FALLACIES.LEAN"
+    source: "../formal/Formal/Fallacies.lean"
+
+scenes:
+  - id: S01
+    key_frame: "wireframes/01_hearing_player.png"
+    purpose: "Teach the hearing player and source-color grammar."
+    beats:
+      - turn: PILOT-001
+        cue: "As far as penetrating Kevlar vests"
+        windows:
+          open: ["ORAL ARGUMENT"]
+          focus: "ORAL ARGUMENT"
+          state: {"ORAL ARGUMENT": "live"}
+        on_screen:
+          - *case_name
+          - *review_title
+          - *official_audio
+          - text: "ALITO"
+            source: "transcript/official_aligned.json · turn 497"
+          - text: "As far as penetrating Kevlar vests, is that also true of ordinary hunting rifles?"
+            source: "transcript/official_aligned.json · turn 497 · page_line 122:22"
+        motion: {part: "BootIn", variant: "argon", mode: "scan"}
+        sound: {cue: "silent", reason: "official audio in progress"}
+      - turn: PILOT-002
+        cue: "hunting rifles potentially are able"
+        windows:
+          open: ["ORAL ARGUMENT"]
+          focus: "ORAL ARGUMENT"
+          state: {"ORAL ARGUMENT": "live"}
+        on_screen:
+          - *case_name
+          - *review_title
+          - *official_audio
+          - text: "PRELOGAR"
+            source: "transcript/official_aligned.json · turn 498"
+          - text: "I think that hunting rifles potentially are able to penetrate Kevlar vests,"
+            source: "transcript/official_aligned.json · turn 498 · page_line 123:3"
+          - text: "fixed three- to five-round magazine"
+            source: "transcript/official_aligned.json · turn 498 · page_line 123:3"
+        motion: {part: "WaveformScrubber", compose: ["DrawLine", "Flicker"]}
+        sound: {cue: "silent", reason: "official audio in progress"}
+
+  - id: S02
+    key_frame: "wireframes/02_tape_frozen_plain.png"
+    purpose: "Freeze the tape and reveal the plain-language proposition."
+    beats:
+      - turn: PILOT-003
+        cue: "Stop the tape right there."
+        windows:
+          open: ["ORAL ARGUMENT", "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?"]
+          focus: "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?"
+          state: {"ORAL ARGUMENT": "frozen", "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?": "focused"}
+        on_screen:
+          - *case_name
+          - *review_title
+          - *bug05
+          - text: "STOP THE TAPE RIGHT THERE."
+            source: "script/script_source.md · PILOT-003"
+          - text: "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?"
+            source: "script/script_source.md · PILOT-003"
+        motion: {part: "WindowFocusTransfer", compose: ["PowerDown", "Flicker", "DrawRect"]}
+        sound: {cue: "Flicker:powerDown.argon.rail unlatch", placement: "inside the scripted pause"}
+      - turn: PILOT-003
+        cue: "Do ordinary hunting rifles also penetrate Kevlar vests?"
+        windows:
+          open: ["ORAL ARGUMENT", "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?"]
+          focus: "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?"
+          state: {"ORAL ARGUMENT": "frozen", "DID YOU HEAR WHAT ELIZABETH PRELOGAR JUST CONCEDED?": "focused"}
+        on_screen:
+          - *bug05
+          - text: "Do ordinary hunting rifles also penetrate Kevlar vests?"
+            source: "script/script_source.md · PILOT-003"
+          - text: "Penetrates"
+            source: "../formal/Formal/Fallacies.lean · theorem penetration_not_the_predicate"
+          - text: "HighCap"
+            source: "../formal/Formal/Fallacies.lean · theorem reason_does_not_cover_ban"
+          - text: "Banned"
+            source: "../formal/Formal/Fallacies.lean · both F1 theorems"
+        motion: {part: "FitBox", variant: "opus"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S03
+    key_frame: "wireframes/03_beginner_pseudocode.png"
+    purpose: "Translate the two propositions into beginner pseudocode."
+    beats:
+      - turn: PILOT-003
+        cue: "Then she immediately pivoted"
+        windows:
+          open: ["ORAL ARGUMENT", "F1"]
+          focus: "F1"
+          state: {"ORAL ARGUMENT": "background", "F1": "focused"}
+        on_screen:
+          - *case_name
+          - *review_title
+          - text: "for (arm of Arms) {\n  if (Banned(arm)) require(HighCap(arm))\n}\nBanned(ar15_5rd) = true\nHighCap(ar15_5rd) = false\ntest = fail"
+            source: "beginner rendering of ../formal/Formal/Fallacies.lean · reason_does_not_cover_ban"
+          - text: "Penetrates(huntingRifle) = true\nBanned(huntingRifle) = false\ntest = fail"
+            source: "beginner rendering of ../formal/Formal/Fallacies.lean · penetration_not_the_predicate"
+          - text: "reason does not justify the classification"
+            source: "../formal/Formal/Fallacies.lean · doc comment for reason_does_not_cover_ban"
+        motion: {part: "DrawLine", variant: "argon", mapping: "spoken terms to predicate calls"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-005
+        cue: "rationale that covers legal hunting rifles"
+        windows:
+          open: ["F1"]
+          focus: "F1"
+          state: {"F1": "contradiction"}
+        on_screen:
+          - text: "test = fail"
+            source: "beginner rendering of both F1 theorems in ../formal/Formal/Fallacies.lean"
+          - text: "reason does not justify the classification"
+            source: "../formal/Formal/Fallacies.lean · F1 doc comment"
+        motion: {part: "BootIn", variant: "argon", mode: "glitch"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S04
+    key_frame: "wireframes/04_exact_lean_verified.png"
+    purpose: "Reveal exact Lean and the checker result."
+    beats:
+      - turn: PILOT-005
+        cue: "misses the five-round rifle her statute bans"
+        windows:
+          open: ["FALLACIES.LEAN", "VERIFIED"]
+          focus: "FALLACIES.LEAN"
+          state: {"FALLACIES.LEAN": "focused", "VERIFIED": "background"}
+        on_screen:
+          - *fallacies_file
+          - text: |-
+              theorem reason_does_not_cover_ban {Arm : Type}
+                  (Banned HighCap : Arm → Prop) (ar15_5rd : Arm)
+                  (hBanned : Banned ar15_5rd)
+                  (hLow : ¬ HighCap ar15_5rd)
+                  : ¬ (∀ a, Banned a → HighCap a) :=
+                fun h => hLow (h ar15_5rd hBanned)
+            source: "verbatim ../formal/Formal/Fallacies.lean · lines 31–37"
+          - text: |-
+              theorem penetration_not_the_predicate {Arm : Type}
+                  (Banned Penetrates : Arm → Prop) (huntingRifle : Arm)
+                  (hPen : Penetrates huntingRifle)
+                  (hLegal : ¬ Banned huntingRifle)
+                  : ¬ (∀ a, Penetrates a → Banned a) :=
+                fun h => hLegal (h huntingRifle hPen)
+            source: "verbatim ../formal/Formal/Fallacies.lean · lines 39–45"
+          - text: "hBanned · hLow · hPen · hLegal"
+            source: "../formal/Formal/Fallacies.lean · F1 premises"
+          - text: "PREMISES"
+            source: "../formal/Formal/Fallacies.lean · validity definition in file header"
+        motion: {part: "BootIn", variant: "argon", mode: "scan"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-005
+        cue: "Because your own precedent left that door wide open."
+        windows:
+          open: ["FALLACIES.LEAN", "VERIFIED"]
+          focus: "VERIFIED"
+          state: {"FALLACIES.LEAN": "background", "VERIFIED": "verified"}
+        on_screen:
+          - text: "$ lake env lean Formal/Fallacies.lean\n$"
+            source: "actual command run from ../formal; Lean emitted no text and returned status 0"
+          - text: "VERIFIED"
+            source: "analysis/precedent_bugs.md · verified location language; semantic use required by brief"
+          - text: "premises → conclusion"
+            source: "../formal/Formal/Fallacies.lean · validity definition in file header"
+        motion: {part: "FitBox", variant: "opus"}
+        sound: {cue: "FitBox.opus.cursor out", placement: "after the returned prompt"}
+
+  - id: S05
+    key_frame: "wireframes/05_code_review_title.png"
+    purpose: "Name the review and establish the host’s address to the Court."
+    beats:
+      - turn: PILOT-005
+        cue: "Justices, welcome to a code review"
+        windows:
+          open: ["THE CODEBASE UNDER REVIEW"]
+          focus: "THE CODEBASE UNDER REVIEW"
+          state: {"THE CODEBASE UNDER REVIEW": "focused"}
+        on_screen:
+          - *case_name
+          - *review_title
+          - text: "JUSTICES, WELCOME TO A CODE REVIEW"
+            source: "script/script_source.md · PILOT-005"
+          - text: "You maintain the code that compiles the Constitution into rules."
+            source: "script/script_source.md · PILOT-005"
+          - text: "THE CONSTITUTION → YOUR SECOND AMENDMENT OPINIONS → RULES"
+            source: "script/script_source.md · PILOT-005 and PILOT-006"
+          - text: "REVIEW YOUR OWN CODE."
+            source: "script/script_source.md · PILOT-005"
+        motion: {part: "BootIn", variant: "argon", mode: "snap"}
+        sound: {cue: "BootIn:snap.argon.reticle snap lock", placement: "after the scripted pause"}
+
+  - id: S06
+    key_frame: "wireframes/06_operating_model.png"
+    purpose: "Teach the specification, codebase, exploit, and bug mapping."
+    beats:
+      - turn: PILOT-006
+        cue: "The Constitution is the specification."
+        windows:
+          open: ["THE CONSTITUTION", "YOUR SECOND AMENDMENT OPINIONS", "OPEN BUGS"]
+          focus: "THE CONSTITUTION"
+          state: {"THE CONSTITUTION": "focused", "YOUR SECOND AMENDMENT OPINIONS": "background", "OPEN BUGS": "background"}
+        on_screen:
+          - text: "THE CONSTITUTION"
+            source: "script/script_source.md · PILOT-006"
+          - text: "THE SPECIFICATION"
+            source: "script/script_source.md · PILOT-006"
+          - text: "YOUR SECOND AMENDMENT OPINIONS"
+            source: "script/script_source.md · PILOT-006"
+          - text: "THE CODEBASE"
+            source: "script/script_source.md · PILOT-006"
+          - text: "OPEN BUGS"
+            source: "analysis/precedent_bugs.md · title and issue states"
+        motion: {part: "DrawLine", variant: "argon", mapping: "specification to codebase to open bugs"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-007
+        cue: "Leave undefined terms and contradictory branches"
+        windows:
+          open: ["THE CONSTITUTION", "YOUR SECOND AMENDMENT OPINIONS", "OPEN BUGS"]
+          focus: "OPEN BUGS"
+          state: {"THE CONSTITUTION": "background", "YOUR SECOND AMENDMENT OPINIONS": "background", "OPEN BUGS": "focused"}
+        on_screen:
+          - text: "COOK COUNTY’S ORDINANCE"
+            source: "script/script_source.md · PILOT-006"
+          - text: "CONNECTICUT’S STATUTE"
+            source: "script/script_source.md · PILOT-006"
+          - text: "exploits running against open bugs in that codebase"
+            source: "script/script_source.md · PILOT-006"
+          - text: "BUG-01 · P0\nBUG-03 · P0\nBUG-05 · P1"
+            source: "analysis/precedent_bugs.md#BUG-01, #BUG-03, #BUG-05"
+        motion: {part: "WindowFocusTransfer", compose: ["Flicker", "DrawRect"]}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S07
+    key_frame: "wireframes/07_specification.png"
+    purpose: "Present the enrolled text and its structural reading."
+    beats:
+      - turn: PILOT-008
+        cue: "Here is the enrolled original verbatim."
+        windows:
+          open: ["THE CONSTITUTION"]
+          focus: "THE CONSTITUTION"
+          state: {"THE CONSTITUTION": "focused"}
+        on_screen:
+          - text: "A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed."
+            source: "script/script_source.md · PILOT-008; research/primary_sources.md#1"
+          - text: "The holder of the right is the people."
+            source: "script/script_source.md · PILOT-008"
+          - text: "The command binds the government."
+            source: "script/script_source.md · PILOT-008"
+        motion: {part: "FitBox", variant: "opus", mapping: "clause-by-clause reveal"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-008
+        cue: "Capacity grew out of mastery."
+        windows:
+          open: ["THE CONSTITUTION", "POWER"]
+          focus: "POWER"
+          state: {"THE CONSTITUTION": "background", "POWER": "focused"}
+        on_screen:
+          - text: "POWER ↓ OLD FRENCH ↓ POSSE ↓ POTIS ESSE ↓ LORD OR MASTER"
+            source: "script/script_source.md · PILOT-008"
+          - text: "Capacity grew out of mastery."
+            source: "script/script_source.md · PILOT-008"
+        motion: {part: "DrawLine", variant: "argon", mapping: "etymological chain"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S08
+    key_frame: "wireframes/08_bug01_codebase.png"
+    purpose: "Load Miller and Staples, then open BUG-01."
+    beats:
+      - turn: PILOT-009
+        cue: "Miller in nineteen thirty-nine"
+        windows:
+          open: ["MILLER · 307 U.S. 174 · 178", "STAPLES · 511 U.S. 600 · 603"]
+          focus: "MILLER · 307 U.S. 174 · 178"
+          state: {"MILLER · 307 U.S. 174 · 178": "focused", "STAPLES · 511 U.S. 600 · 603": "background"}
+        on_screen:
+          - image: "wireframes/assets/miller_178.png"
+            source: "research/opinions/miller_307us174.pdf · PDF page 5 · printed page 178"
+            treatment: "verbatim page raster"
+          - image: "wireframes/assets/staples_603.png"
+            source: "research/opinions/staples_511us600.pdf · PDF page 4 · printed page 603"
+            treatment: "verbatim page raster"
+        motion: {part: "BootIn", variant: "argon", mode: "scan"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-009
+        cue: "ordinary military equipment and militia efficiency"
+        windows:
+          open: ["MILLER · 307 U.S. 174 · 178", "STAPLES · 511 U.S. 600 · 603", "BUG-01 · P0"]
+          focus: "BUG-01 · P0"
+          state: {"MILLER · 307 U.S. 174 · 178": "background", "STAPLES · 511 U.S. 600 · 603": "background", "BUG-01 · P0": "focused"}
+        on_screen:
+          - *bug01
+          - text: "military_use returns true and false for the same input"
+            source: "analysis/precedent_bugs.md#BUG-01"
+          - text: "Military usefulness is the reason a weapon is protected (Miller) and the reason a weapon may be banned (Heller dicta)."
+            source: "analysis/precedent_bugs.md#BUG-01"
+          - text: "The code never states which branch wins."
+            source: "analysis/precedent_bugs.md#BUG-01"
+        motion: {part: "BootIn", variant: "argon", mode: "glitch"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S09
+    key_frame: "wireframes/09_heller_627_pushin.png"
+    purpose: "Demonstrate full-page source handling and cited-line push-in."
+    beats:
+      - turn: PILOT-010
+        cue: "on page six twenty-seven"
+        windows:
+          open: ["DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"]
+          focus: "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"
+          state: {"DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627": "focused"}
+        on_screen:
+          - image: "wireframes/assets/heller_627.png"
+            source: "research/opinions/heller_554us570.pdf · PDF page 58 · printed page 627"
+            treatment: "full-page verbatim raster"
+          - text: "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"
+            source: "research/opinions/heller_554us570.pdf · printed page 627"
+        motion: {part: "BootIn", variant: "argon", mode: "scan"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-010
+        cue: "dangerous and unusual weapons"
+        windows:
+          open: ["DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"]
+          focus: "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"
+          state: {"DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627": "focused"}
+        on_screen:
+          - image: "wireframes/assets/heller_627_crop.png"
+            source: "crop from research/opinions/heller_554us570.pdf · printed page 627"
+            treatment: "verbatim raster with amber normalized highlight"
+          - text: "dangerous and unusual weapons"
+            source: "research/opinions/heller_554us570.pdf · printed page 627"
+        motion: {part: "OpinionPushIn", compose: ["FitBox", "DrawRect"]}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-010
+        cue: "M-sixteen rifles and the like may be banned"
+        windows:
+          open: ["DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"]
+          focus: "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627"
+          state: {"DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627": "contradiction"}
+        on_screen:
+          - image: "wireframes/assets/heller_627_crop.png"
+            source: "crop from research/opinions/heller_554us570.pdf · printed page 627"
+            treatment: "verbatim raster with red normalized highlight"
+          - *bug01
+          - text: "which branch wins?"
+            source: "analysis/precedent_bugs.md#BUG-01"
+        motion: {part: "NormalizedHighlight", compose: ["DrawRect", "Flicker"]}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S10
+    key_frame: "wireframes/10_precedent_stack.png"
+    purpose: "Complete the visible precedent stack in one learned application."
+    beats:
+      - turn: PILOT-011
+        cue: "Four more rulings completed the stack."
+        windows:
+          open: ["FOUR MORE RULINGS COMPLETED THE STACK"]
+          focus: "FOUR MORE RULINGS COMPLETED THE STACK"
+          state: {"FOUR MORE RULINGS COMPLETED THE STACK": "focused"}
+        on_screen:
+          - text: "MCDONALD · applied the right to the States"
+            source: "script/script_source.md · PILOT-011"
+          - text: "CAETANO · modern coverage"
+            source: "script/script_source.md · PILOT-011"
+          - image: "wireframes/assets/mcdonald_742.png"
+            source: "research/opinions/mcdonald_561us742.pdf · official page raster"
+          - image: "wireframes/assets/caetano_411.png"
+            source: "research/opinions/caetano_577us411.pdf · official page raster"
+        motion: {part: "BootIn", variant: "argon", mode: "scan"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-012
+        cue: "how and why historical laws burdened self-defense"
+        windows:
+          open: ["FOUR MORE RULINGS COMPLETED THE STACK"]
+          focus: "FOUR MORE RULINGS COMPLETED THE STACK"
+          state: {"FOUR MORE RULINGS COMPLETED THE STACK": "focused"}
+        on_screen:
+          - text: "BRUEN · how and why"
+            source: "script/script_source.md · PILOT-012; research/opinions/bruen_597us1.pdf · printed page 29"
+          - text: "RAHIMI · founding practice"
+            source: "script/script_source.md · PILOT-012"
+          - image: "wireframes/assets/bruen_29.png"
+            source: "research/opinions/bruen_597us1.pdf · PDF page 30 · printed page 29"
+          - image: "wireframes/assets/rahimi_680.png"
+            source: "research/opinions/rahimi_602us680.pdf · official page raster"
+        motion: {part: "DrawLine", variant: "argon", mapping: "stack order"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+
+  - id: S11
+    key_frame: "wireframes/11_statute_diff.png"
+    purpose: "Close the pilot on the statutes and hold the desktop grammar for SEG 02."
+    beats:
+      - turn: PILOT-013
+        cue: "Cook County enacted its ban"
+        windows:
+          open: ["NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS"]
+          focus: "NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS"
+          state: {"NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS": "focused"}
+        on_screen:
+          - text: "COOK COUNTY"
+            source: "script/script_source.md · PILOT-013"
+          - text: "named rifles · AR-15 · AK rifles · Galil · Ruger Mini-14"
+            source: "script/script_source.md · PILOT-013"
+          - text: "pistol grip · telescoping stock · barrel shroud · muzzle brake"
+            source: "script/script_source.md · PILOT-013"
+          - text: "zero centerfire limit · zero caliber limit"
+            source: "script/script_source.md · PILOT-013"
+        motion: {part: "BootIn", variant: "argon", mode: "snap"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}
+      - turn: PILOT-014
+        cue: "Connecticut bans named centerfire models"
+        windows:
+          open: ["NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS"]
+          focus: "NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS"
+          state: {"NOW CHECK THE TWO STATUTES EXPLOITING THOSE OPINIONS": "focused"}
+        on_screen:
+          - text: "CONNECTICUT"
+            source: "script/script_source.md · PILOT-014"
+          - text: "named centerfire models · semiautomatic centerfire rifle · detachable magazine"
+            source: "script/script_source.md · PILOT-014"
+          - text: "telescoping stock · forward grip · flash suppressor · grenade launcher · pistol grip"
+            source: "script/script_source.md · PILOT-014"
+          - text: "centerfire rifles only"
+            source: "script/script_source.md · PILOT-014"
+          - text: "Neither law bans every semiautomatic rifle. Both ban named models and listed hardware."
+            source: "script/script_source.md · PILOT-014"
+        motion: {part: "DrawLine", variant: "argon", mapping: "shared and divergent predicates"}
+        sound: {cue: "silent", reason: "Emmanuel speaking"}

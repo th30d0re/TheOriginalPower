@@ -1,0 +1,586 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "04_exact_lean_verified",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "F1",
+      "text": "F1",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 1310,
+      "height": 880,
+      "name": "FALLACIES.LEAN",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1270,
+      "height": 42,
+      "name": "FALLACIES.LEAN",
+      "text": "FALLACIES.LEAN",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 8,
+      "width": 1270,
+      "height": 650,
+      "name": "LEAN SOURCE",
+      "props": {
+        "fill": "none",
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 10,
+      "width": 1270,
+      "height": 650,
+      "name": "theorem reason_does_not_cover_ban {Arm : Type}\n ",
+      "text": "theorem reason_does_not_cover_ban {Arm : Type}\n    (Banned HighCap : Arm → Prop) (ar15_5rd : Arm)\n    (hBanned : Banned ar15_5rd)\n    (hLow : ¬ HighCap ar15_5rd)\n    : ¬ (∀ a, Banned a → HighCap a) :=\n  fun h => hLow (h ar15_5rd hBanned)\n\ntheorem penetration_not_the_predicate {Arm : Type}\n    (Banned Penetrates : Arm → Prop) (huntingRifle : Arm)\n    (hPen : Penetrates huntingRifle)\n    (hLegal : ¬ Banned huntingRifle)\n    : ¬ (∀ a, Penetrates a → Banned a) :=\n  fun h => hLegal (h huntingRifle hPen)",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 28,
+        "lineHeight": "142%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 8,
+      "width": 1270,
+      "height": 64,
+      "name": "PREMISES",
+      "props": {
+        "fill": "none",
+        "layout": "horizontal",
+        "gap": 10
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 12,
+      "width": 250,
+      "height": 50,
+      "name": "PREMISES",
+      "text": "PREMISES",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 12,
+      "width": 230,
+      "height": 50,
+      "name": "hBanned",
+      "props": {
+        "fill": "#e05252",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 14,
+      "width": 202,
+      "height": 36,
+      "name": "hBanned",
+      "text": "hBanned",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 12,
+      "width": 210,
+      "height": 50,
+      "name": "hLow",
+      "props": {
+        "fill": "#e0a33c",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 16,
+      "width": 182,
+      "height": 36,
+      "name": "hLow",
+      "text": "hLow",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 12,
+      "width": 210,
+      "height": 50,
+      "name": "hPen",
+      "props": {
+        "fill": "#4fc3e8",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 18,
+      "width": 182,
+      "height": 36,
+      "name": "hPen",
+      "text": "hPen",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 12,
+      "width": 230,
+      "height": 50,
+      "name": "hLegal",
+      "props": {
+        "fill": "#e8c99b",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 20,
+      "width": 202,
+      "height": 36,
+      "name": "hLegal",
+      "text": "hLegal",
+      "props": {
+        "fill": "#1b2635",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 522,
+      "height": 880,
+      "name": "VERIFIED",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#8a6a45",
+        "strokeWeight": 1,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 482,
+      "height": 42,
+      "name": "VERIFIED",
+      "text": "VERIFIED",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 22,
+      "width": 482,
+      "height": 210,
+      "name": "LEAN COMMAND",
+      "props": {
+        "fill": "none",
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 24,
+      "width": 482,
+      "height": 210,
+      "name": "$ lake env lean\n  Formal/Fallacies.lean\n$",
+      "text": "$ lake env lean\n  Formal/Fallacies.lean\n$",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Regular",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 22,
+      "width": 482,
+      "height": 2,
+      "name": "EXIT STATUS",
+      "props": {
+        "fill": "#8a6a45",
+        "stroke": "none",
+        "strokeWeight": 0
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 482,
+      "height": 80,
+      "name": "VERIFIED",
+      "text": "VERIFIED",
+      "props": {
+        "fill": "#4fc3e8",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 42,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 482,
+      "height": 120,
+      "name": "premises → conclusion",
+      "text": "premises → conclusion",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 482,
+      "height": 180,
+      "name": "reason does not justify the classification",
+      "text": "reason does not justify the classification",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontSize": 34,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 30,
+      "width": 1780,
+      "height": 44,
+      "name": "FALLACIES.LEAN   ·   VERIFIED   ·   PREMISES → C",
+      "text": "FALLACIES.LEAN   ·   VERIFIED   ·   PREMISES → CONCLUSION",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

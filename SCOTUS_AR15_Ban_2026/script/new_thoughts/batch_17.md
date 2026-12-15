@@ -1,0 +1,5 @@
+# Batch 17: framers quotes after the Second Amendment text
+
+<!-- NEW at=8.75 thread=P notes=framers quotes, verified in research/framers_quotes.md action=after:Start with the specification itself -->
+Emmanuel Theodore (00:00)
+Justices, the founding generation spoke about arms from both sides of ratification. James Madison, defending the Constitution in Federalist Forty-Six, praised "the advantage of being armed, which the Americans possess over the people of almost every other nation." George Mason opposed ratification. On June fourteenth, seventeen eighty-eight, he reported advice once given to Parliament: "the British Parliament was advised by an artful man, who was governor of Pennsylvania, to disarm the people; that it was the best and most effectual way to enslave them." Patrick Henry, also an opponent, spoke the same day: "The great object is, that every man be armed. Every one who is able may have a gun." In seventeen eighty-nine, the Federalist writer Tench Coxe read Madison's proposed amendment the same way: "the people are confirmed by the next article in their right to keep and bear their private arms."

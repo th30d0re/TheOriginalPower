@@ -1,0 +1,2026 @@
+[
+{
+"turn": 0,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "4:3",
+"text": "We will hear argument this morning in Case 25-238, Khaya versus Cook County, and the consolidated case. Mr. Patterson.",
+"before": ""
+},
+{
+"turn": 2,
+"justice": "thomas",
+"to": "patterson",
+"page_line": "5:18",
+"text": "You mentioned methodology. What would be the order of -- of a case involving weapons? So, in this case, what's our first inquiry?",
+"before": "patterson: of gun in violent crimes. Respondents' arguments contradict Heller's methodology, historical conclusions, and central holding. This Court should adhere to Heller and rule for Petitioners. I welcome the Court's questions."
+},
+{
+"turn": 4,
+"justice": "thomas",
+"to": "patterson",
+"page_line": "6:12",
+"text": "Finally, to your knowledge, what is the historical basis for banning mere possession?",
+"before": "patterson: look to primary historical sources. But, here, Heller has already identified the relevant historical principle, and that is that if the government can demonstrate that the arm is not in common use, then it can be banned."
+},
+{
+"turn": 6,
+"justice": "thomas",
+"to": "patterson",
+"page_line": "6:22",
+"text": "I'm not -- I'm talking not so much about carrying. I can -- I will give you that. Mere possession in the home.",
+"before": "patterson: orical basis, Your Honor. At the founding, there were no arms bans. So what Heller said is the common use test is fairly supported by the historical tradition of prohibiting the carrying of dangerous and unusual weapons."
+},
+{
+"turn": 8,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "7:12",
+"text": "Can you ban the carrying of an AR-15 in public?",
+"before": "patterson: rt in Bruen painstakingly set forth, it did not restrict the peaceable carry of common arms. So that -- the principle that is represented by that tradition cannot be extended in the home to ban possession of common arms."
+},
+{
+"turn": 10,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "7:18",
+"text": "Someone -- I -- a direct question. You seem to be arguing, as -- as you did a few moments ago, that we can't ban the possession of something in the home. Could we ban an AR-15 from being carried anywhere in public?",
+"before": "patterson: Well, you certainly can regulate the mode of carry. You can regulate the intent for which someone could carry."
+},
+{
+"turn": 12,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "8:1",
+"text": "Could a -- I said \"we.\" I should say \"the state.\" Could states choose to do that?",
+"before": "patterson: Well, certainly, the --"
+},
+{
+"turn": 14,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "8:9",
+"text": "Well, how about mobs? Mobs were prohibited from carrying weapons because they could kill and did kill a lot of people. An AR-15 is capable of killing a lot of people. We already have proof of that. In seconds, double-digit number of people can be pulverized. Why can't the legislature make the judgment that that kind of weapon is too dangerous to carry?",
+"before": "patterson: If a state could demonstrate that that was consistent with historical tradition. Now Bruen said that it was not -- they were not aware of laws that categorically --"
+},
+{
+"turn": 16,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "8:22",
+"text": "How many AR-15s do you see even in the states being carried in public?",
+"before": "patterson: Well, it would have to show that that is not an arm that typically is carried. That is what the historical tradition was. It -- carry --"
+},
+{
+"turn": 18,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "9:2",
+"text": "How many people carry those in public for self-defense or any other purpose?",
+"before": "patterson: Yeah. So, if the state --"
+},
+{
+"turn": 20,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "9:10",
+"text": "An AR-15 wouldn't scare you if you carried it around, if you saw somebody walking outside the courtroom?",
+"before": "patterson: If the state could show that that is not a common weapon to carry, perhaps carry could be restricted. We're not here arguing about carry. This case is about possession in the home."
+},
+{
+"turn": 22,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "9:20",
+"text": "What -- counsel, what if this were enacted in 1990?",
+"before": "patterson: he government could say you cannot open-carry. You would have to conceal it, put it in a back -- we're not disputing that. If the state could show people don't typically carry those, perhaps that could be restricted too."
+},
+{
+"turn": 24,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "9:23",
+"text": "In other words, these rifles were not in common use at that time, and they were banned. Would that be constitutional today?",
+"before": "patterson: Yes."
+},
+{
+"turn": 26,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "10:9",
+"text": "Well, then -- then common use doesn't seem to make much sense. If you say it doesn't have to be in common use because the Second Amendment says this, then I don't understand how your test is based on common use at all.",
+"before": "patterson: s that these were in common use, that an arm does not have to earn the status of common use. The Second Amendment by default says presumptively citizens have a right to possess firearms of all kinds. So the government --"
+},
+{
+"turn": 28,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "11:2",
+"text": "Well, so you're saying that the type of firearm at issue in this case was in common use at the turn of the century?",
+"before": "patterson: e's also a categorization question. At bottom, these are semiautomatic rifles. They're not fundamentally different from semiautomatic rifles that have been around since the turn of the 20th Century. And so for a court --"
+},
+{
+"turn": 32,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "11:22",
+"text": "Well, when you say \"around,\" I guess I'm still trying to get a handle on what --",
+"before": "patterson: Yeah. Okay. And they were invented in the 1960s. So they had been around for 20 years. They're generally legal. There were not restrictions against them. In 1994 --"
+},
+{
+"turn": 36,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "12:4",
+"text": "Is it that there were a thousand of them in the country? Is that -- that's not common use, because \"common\" must refer to the amount of use, right?",
+"before": "patterson: Yes."
+},
+{
+"turn": 38,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "12:14",
+"text": "So \"common\" goes to the people, not the extent of use?",
+"before": "patterson: Well, we're -- we're referring to \"common\" as viewed as appropriate for ordinary people to use. They're in use by the common people of the country. And that's the way that --"
+},
+{
+"turn": 41,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "12:23",
+"text": "No, but I'm trying to go the other way.",
+"before": "kagan: I guess I --"
+},
+{
+"turn": 43,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "13:1",
+"text": "You say there are millions and millions of people.",
+"before": "patterson: Right."
+},
+{
+"turn": 45,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "13:4",
+"text": "I'm saying, well, what if there are 3,000 people?",
+"before": "patterson: Yes."
+},
+{
+"turn": 47,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "13:8",
+"text": "You're not going to say 3,000 people is common use.",
+"before": "patterson: Well, and I think that --"
+},
+{
+"turn": 49,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "13:21",
+"text": "But I think what the -- what the Chief Justice is asking you is a kind of weapon comes on the market.",
+"before": "patterson: have -- or have the people rejected these as unfit for common use? And so that is, as in Justice Alito's Caetano concurrence, where the numbers were relatively low for stun guns compared to handguns and other firearms --"
+},
+{
+"turn": 51,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "13:25",
+"text": "And it's just on the market, so it hasn't been widely adopted yet, nor has it been widely prohibited yet.",
+"before": "patterson: Right."
+},
+{
+"turn": 53,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "14:4",
+"text": "Is that kind of automatically in common use?",
+"before": "patterson: Right."
+},
+{
+"turn": 55,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "14:12",
+"text": "Well, it sounds like that -- that answer is designed to avoid the -- to -- you know, to distinguish the next question, which is: At some point, machine guns came on the market, and at some point, they hadn't been prohibited yet. Were they in common use such that they were constitutionally protected?",
+"before": "patterson: By default, and I think the Court may need to reason by a level of generality perhaps higher in how it categorizes the arm in that circumstance. If it's a semiautomatic firearm, a new iteration of it, that's --"
+},
+{
+"turn": 57,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "15:3",
+"text": "But -- but suppose an arm came on the market and people didn't know, and people wanted to see what the -- you know, people just had no idea what that gun was going to do and how it was going to be used, and they wanted to get the benefit of experience. Are you saying that, you know, a legislative decision to get the benefit of experience, to not move right away would automatically constitutionally protect an arm --",
+"before": "patterson: hey came in the market, people did not buy them and they were not using them for lawful purposes. And then the legislation came quickly and rapidly from, I believe, over 30 states by the time the NFA was adopted in 1934."
+},
+{
+"turn": 59,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "15:15",
+"text": "-- no matter how dangerous that arm proved to be when experience kicked in?",
+"before": "patterson: It will --"
+},
+{
+"turn": 61,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "16:2",
+"text": "I have to tell you I --",
+"before": "patterson: machine guns? They were not immediately regulated. The people did not adopt them. And then the legislation followed. So the legislation is a reflection of the people's determination about the nature of firearms at issue."
+},
+{
+"turn": 62,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "16:4",
+"text": "But then are you saying that the -- like, suppose that the assault weapons ban had been passed when it was. But suppose, rather than having been repealed, suppose it had been -- it -- it had stayed on. Would -- would that be -- so you wouldn't have a case then?",
+"before": "jackson: I have to tell you I --"
+},
+{
+"turn": 66,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "16:17",
+"text": "Well, why was it unconstitutional the day it was adopted? Why wouldn't -- why -- why wouldn't it have fallen under the explanation that you just gave, which is a gun comes on the market, people watch what happens to it, who adopts it, how it's used, how much danger it causes, and then the legislature can act?",
+"before": "patterson: Yes."
+},
+{
+"turn": 68,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "17:7",
+"text": "How do we -- how do we assess that? How do we evaluate that? How do we know, unless we're looking at legislation, what the people have determined about this arm?",
+"before": "patterson: ect indication of the people's determination of: Is this a useful arm? And for it to be taken out of presumptive protection, it's got to be a -- basically, a consensus of the people, you know, gun owners, non-gun owners."
+},
+{
+"turn": 70,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "17:16",
+"text": "So the purchasing -- the -- but that gets back to the Chief Justice's original question. I guess I don't understand your argument about common use. Is it that so many people have purchased this that we can then glean that the people have made a decision that this arm is appropriate, as you say, for use in self-defense, so it's the number of people who have purchased it -- that's what makes it common use? I thought your answer to the Chief Justice was: No, it's not necessarily the number of people. But, if it isn't, how do we know that this is in common use?",
+"before": "patterson: Well, the -- the direct evidence is the people's own use of the arm if lots of people are using it for lawful purposes."
+},
+{
+"turn": 72,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "18:11",
+"text": "Right. So, in the -- in the situation in which it is not necessary, are you surveying these people? How do we know that the people, as you indicate -- right, ordinarily, one would say the people's will is actually being reflected by the legislation, that that's how we know what the people want because they have legislated that we're going to ban these objects or we're not. You're saying, no. You're saying there's a world in which the people, prior to the legislation, can make some sort of determination about whether or not this is an appropriate arm. And I'm trying to figure out how we know the people have made that determination.",
+"before": "patterson: A large number can certainly be sufficient, but it's not necessary. That's why I'm arguing this Court has more --"
+},
+{
+"turn": 74,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "19:8",
+"text": "So it is the prevalence. In the absence of legislative treatment, before we get to legislative treatment, it's the prevalence?",
+"before": "patterson: What this Court and Justices of this Court have looked at is both the prevalence and the legislative treatment across the states, not just the federal government, across the states of a particular item."
+},
+{
+"turn": 76,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "19:16",
+"text": "What is the other evidence? If we don't have common use in terms of -- what -- what -- what -- what else could there be?",
+"before": "patterson: You look -- the prevalence is the best direct evidence of the people's understanding of this. This isn't anything new, and most states --"
+},
+{
+"turn": 78,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "20:3",
+"text": "Can I ask you another question about \"unusual\"? Couldn't \"unusual\" be about the features of the weapon? I mean, it seems to me that a premise of your argument and of the way you're reading Heller and all of the -- the -- the sort of history is you're putting a lot of stock in \"unusual,\" and you're making \"unusual\" mean not common, not in common use, not appropriate for common use. But I guess I'm wondering whether \"unusual\" could also just be this weapon is different from the other kinds of weapons that are available for this purpose, for self-defense. We look at a handgun and we see it works in a certain way, and, here, we have a bunch of features on this gun that work in a different way, so it's unusual. Why couldn't that be the meaning of \"unusual\" in these historical sources?",
+"before": "patterson: h & Wesson, in which this Court was confronting a similar question of is -- and they were the AR-15 at issue in both -- is this something that is suspect, unusual, or is this something that is more typical? And that's --"
+},
+{
+"turn": 80,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "21:4",
+"text": "No, I'm not -- that's what I'm saying. You're changing the definition of \"unusual\" in that response. I'm not saying it's unusual because it isn't typically used, people don't have it. I'm saying it's unusual because handguns work in a certain way, and this works in a different way.",
+"before": "patterson: Well, if it truly was something that made it unusual, a type of arm that is not commonly used by -- not typically possessed by law-abiding citizens for lawful purposes, as this Court has suggested --"
+},
+{
+"turn": 82,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "21:13",
+"text": "So why isn't it unusual in that sense?",
+"before": "patterson: Why --"
+},
+{
+"turn": 86,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "21:23",
+"text": "-- could you tell me how many people use these kinds of weapons to hunt?",
+"before": "patterson: -- popular rifles in the country."
+},
+{
+"turn": 88,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "22:4",
+"text": "So they're willing to hunt for what purpose? Sport. Because it's not for meals. The gun pulverizes whatever it hits. The force of the bullet destroys organs, destroys the animal. So it's just sport hunting, presumably.",
+"before": "patterson: I believe it's around 50 percent of the people that own them according to the survey data that we have."
+},
+{
+"turn": 90,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "22:18",
+"text": "So how many people use them for self-defense? I think it's an infinitesimally small number.",
+"before": "patterson: ively underpowered rifles. They're not as powerful as traditional hunting rifles. And so, therefore, there are states that restrict the use of them for hunting those types of animals because you can't make a humane kill."
+},
+{
+"turn": 92,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "22:23",
+"text": "They say that. But in how many proven incidents of self-defense have they been used?",
+"before": "patterson: Eighty to 90 percent of the people that own these say they --"
+},
+{
+"turn": 94,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "23:2",
+"text": "I saw the number, and it was --",
+"before": "patterson: Well, keeping --"
+},
+{
+"turn": 96,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "23:9",
+"text": "But it's still very small. Justice Scalia, in his majority opinion for the Court in Heller, at page 627, said that dangerous and unusual weapons could be banned, and he described that category of weapon as \"most useful in military service,\" like the M-16. You're not challenging that a machine gun ban is valid, correct? Because it's --",
+"before": "patterson: -- keeping a firearm in the home, just as the marshals in this Court are holding firearms to protect, they're using those firearms in self-defense even if they're not --"
+},
+{
+"turn": 98,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "23:21",
+"text": "All right. Bianchi there said that the AR -- the case described the AR-15 and the M-16 as designed and tested in the military, that the military prefers semiautomatic fire of the type the AR-15 enables because it is more accurate, more efficient, and pairs rapid firing with the ability to pulverize the human body. So tell me why the AR-15 isn't every bit as dangerous, if not more dangerous, than the Heller -- than the machine gun that Heller said could be banned.",
+"before": "patterson: We're not. That was a defensive point being made in Heller."
+},
+{
+"turn": 100,
+"justice": "roberts",
+"to": "patterson",
+"page_line": "24:15",
+"text": "Thank you, counsel. Justice Thomas? Justice Alito?",
+"before": "patterson: common use owned by millions of Americans, legal in a large majority of the states, and the automatic fire is the critical distinction. What Heller said is that those types of arms are highly unusual in society at large."
+},
+{
+"turn": 101,
+"justice": "alito",
+"to": "patterson",
+"page_line": "24:19",
+"text": "Before AR-15s and A -- AK-47s could be purchased in this country, was it possible for a civilian to purchase a similar semiautomatic rifle? And if so, do you happen to know the type of semiautomatic rifle that was available at that time that was most similar to these -- these --",
+"before": "roberts: Thank you, counsel. Justice Thomas? Justice Alito?"
+},
+{
+"turn": 105,
+"justice": "alito",
+"to": "patterson",
+"page_line": "25:7",
+"text": "The -- the prior military ones that were used?",
+"before": "patterson: Yeah. And then there are also the M-1 Garands that the military had used. And I think there was --"
+},
+{
+"turn": 107,
+"justice": "alito",
+"to": "patterson",
+"page_line": "25:12",
+"text": "And in what way did they differ from AR-15s and AK-47s? They had a -- a --",
+"before": "patterson: Prior, yes, yes. Yes, Your Honor, and that the Civilian Marksmanship Program sold to the American people."
+},
+{
+"turn": 109,
+"justice": "alito",
+"to": "patterson",
+"page_line": "25:16",
+"text": "-- a smaller standard -- standard magazine, isn't that correct?",
+"before": "patterson: They --"
+},
+{
+"turn": 111,
+"justice": "alito",
+"to": "patterson",
+"page_line": "25:24",
+"text": "Were they widely purchased by civilians?",
+"before": "patterson: The Garands did. They had a larger round. They were actually more powerful rifles. They were heavier. They had an angled stock instead of a straight stock. So there were some cosmetic differences."
+},
+{
+"turn": 118,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "26:10",
+"text": "So the difference is the automatic fire?",
+"before": "roberts: Justice Sotomayor?"
+},
+{
+"turn": 120,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "26:16",
+"text": "But they prefer the AR-15 --",
+"before": "patterson: That -- yes. If -- if a weapons producer tried to deliver a semiautomatic-only firearm to the military, it would be rejected. They demand automatic fire."
+},
+{
+"turn": 122,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "26:19",
+"text": "-- and that kind of semiautomatic rifle?",
+"before": "patterson: They --"
+},
+{
+"turn": 124,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "26:23",
+"text": "That's what the Army field manual says.",
+"before": "patterson: Well, for the same reasons that citizens --"
+},
+{
+"turn": 126,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "27:3",
+"text": "Because it can kill more people faster?",
+"before": "patterson: Yes. For the same reasons that citizens prefer semiautomatic arms because they're accurate --"
+},
+{
+"turn": 128,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "27:7",
+"text": "No, that's exactly the reason. The effectiveness of this rifle is not in the hunting. It's not in self-defense. It's used very infrequently for both of those things. It is most effective for the number of people it can kill.",
+"before": "patterson: No, because they are --"
+},
+{
+"turn": 130,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "27:16",
+"text": "Which American people? Counsel, I'm having such a hard time. There are 350 million Americans. About 275 of them are adults, okay? So let's take the smaller number. Only a fraction of those people, 88 million people, less than a third, own a firearm of any type. So the vast majority of Americans don't own firearms. And it's only a smaller fraction of that that own rifles. I don't know -- of these kind. I don't understand how you can say the people have made a choice. The vast majority of Americans have not chosen these arms. And the 13 states who prohibit their possession have a third of the population.",
+"before": "patterson: Well, respectfully, Your Honor, the American people disagree with you. They overwhelmingly --"
+},
+{
+"turn": 132,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "28:10",
+"text": "Eleven -- eleven states. It's a third of the population.",
+"before": "patterson: Well, it's -- it's 11 states, and one of those is enjoined under state law."
+},
+{
+"turn": 134,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "28:17",
+"text": "They're good sport, but they're also --",
+"before": "patterson: These are the second-most popular firearms of any type in the nation. They've been the second best-selling types of firearms for over a decade. They're owned by 20 to 30 percent --"
+},
+{
+"turn": 136,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "28:20",
+"text": "They're good sport to do target practice with, but they also are 60 percent, in -- in modern times, of the weapon used to kill -- to do mass shootings. I -- I'm having a hard time understanding why a legislature could not say that this particular type of arm that is closer to an M-16 than it is to a rifle can't be prohibited.",
+"before": "patterson: -- of firearms owners."
+},
+{
+"turn": 138,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "29:8",
+"text": "Yeah, but very few of them get to the number that have happened with AR-15s --",
+"before": "patterson: Well, Your Honor, actually, according to RAND, handguns are the weapon of choice for mass shooters. And what the Arkansas --"
+},
+{
+"turn": 144,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "30:14",
+"text": "It's not -- I don't know where you get large or small from because I look at the number, which is 18 million compared to 277 million people, and say that's a small percentage.",
+"before": "patterson: A very large number of Americans."
+},
+{
+"turn": 146,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "30:24",
+"text": "Then -- but then it's the minority basically trumping the right of people to protect themselves.",
+"before": "patterson: Well, it's 20 to 30 million. As Your Honor said, there are only 32 percent of Americans own firearms at all. So, if that is the way that it would be looked at --"
+},
+{
+"turn": 150,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "31:8",
+"text": "-- but taking out an unusual -- we've already said that taking out an unusual and dangerous -- or dangerous weapon is what a legislature can do. It's not taking away all weapons.",
+"before": "patterson: -- the right to possess arms of all kinds."
+},
+{
+"turn": 152,
+"justice": "sotomayor",
+"to": "patterson",
+"page_line": "31:14",
+"text": "It's just saying a particular type of weapon.",
+"before": "patterson: Well --"
+},
+{
+"turn": 155,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "31:23",
+"text": "I just want to make sure I understand, Mr. Patterson, how your common test -- common use test works. So did I understand you to say that the AR-15 was in common use really from the moment that it was put on the market?",
+"before": "roberts: Justice Kagan?"
+},
+{
+"turn": 157,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "32:7",
+"text": "No, but -- no, it's very important to understand --",
+"before": "patterson: That would be our position, Your Honor. You don't have to decide that today. Certainly, the numerosity --"
+},
+{
+"turn": 159,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "32:10",
+"text": "-- how the common use test works. You're hinging everything on the common use test. So how does it work?",
+"before": "patterson: Yes."
+},
+{
+"turn": 161,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "32:14",
+"text": "The AR-15 is put on the market. Is it in common use?",
+"before": "patterson: I would --"
+},
+{
+"turn": 165,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "32:22",
+"text": "So then machine guns are put on the market. I'm really just trying to understand.",
+"before": "patterson: And so that would be how you would categorize it."
+},
+{
+"turn": 169,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "33:5",
+"text": "I'm merely just trying to understand, like, how this works. Machine guns are put on the market the same day, you know, essentially, but they're not in common use because?",
+"before": "patterson: Oh, sorry. I'm sorry, Your Honor."
+},
+{
+"turn": 173,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "33:18",
+"text": "-- because AR-15s have something in common with something that came before them, they're in common use from day one, but machine guns do not have that same thing in common, so they're not in common use at day one so that the constitutional difference is between semiautomatic fire and automatic fire. That's the constitutional difference?",
+"before": "patterson: So the automatic was something new --"
+},
+{
+"turn": 175,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "34:5",
+"text": "And why is that the constitutional difference? To me, what that seems like is one feature of a gun. Guns have many features. Some make them more dangerous. Some make them less dangerous. Some make them more dangerous in certain circumstances. Some -- I mean, but that's just one feature of a gun. Why is that the constitutional dividing line?",
+"before": "patterson: That is -- that is the constitutional difference, and that's the line --"
+},
+{
+"turn": 177,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "34:25",
+"text": "Yeah. Right. I mean, you say that people --",
+"before": "patterson: rt said in Staples, that's the line between traditionally lawful and not traditionally lawful firearms. But, as a matter of why the American people have made that choice, automatic fire is inherently harder to control --"
+},
+{
+"turn": 179,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "35:4",
+"text": "Okay. So people made that choice. I mean, I stipulated that this was day one --",
+"before": "patterson: -- than semiautomatic fire."
+},
+{
+"turn": 181,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "35:8",
+"text": "-- in both cases. So the people had not made their choice on day one.",
+"before": "patterson: Mm-hmm. Mm-hmm."
+},
+{
+"turn": 183,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "35:12",
+"text": "So that brings us to your second answer, which is an answer --",
+"before": "patterson: Right."
+},
+{
+"turn": 185,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "35:15",
+"text": "-- which is it's -- it's -- it's inherently dangerous to control. And that suggests to me that what the firearm -- excuse me -- what the machine gun ban really is about, it's about a particular kind of dangerousness and that we're not going to tolerate that dangerousness. And then this becomes a question of, are we in the same position or in a different position with respect to the AR-15s? Is this sufficiently dangerous -- dangerous such that a legislative determination built solely on dangerousness can kick in and be consistent with the Second Amendment?",
+"before": "patterson: Yeah."
+},
+{
+"turn": 189,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "36:15",
+"text": "But now we're -- now we're back about popularity, whereas I thought that, basically, we had gotten rid of popularity because you admitted that popularity can't answer the question of why machine guns but not AR-15s --",
+"before": "patterson: -- the American people have chosen."
+},
+{
+"turn": 191,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "36:22",
+"text": "-- on the first day. So I thought we had gotten away from that. And then the question is dangerousness, and the question is, how far can the dangerousness principle allow a legislature to go? And I'll just ask you -- I know you have something more to say about that --",
+"before": "patterson: Well --"
+},
+{
+"turn": 193,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "37:5",
+"text": "-- but I'll just sort of -- you know, I think it will -- what I'm next going to say is to going to allow you to say whatever you want to say, is, you know, suppose -- I mean, are you saying that no matter what empirical evidence exists about the way in which AR-15s are used -- and I'm not going to give you hypotheticals because we can all imagine hypotheticals -- no matter what empirical evidence exists about the way AR-15s are used, how many people are killed, in what kind of incidents they're killed, the frequency with which they're killed, no matter what empirical evidence exists, the state cannot act?",
+"before": "patterson: Yeah."
+},
+{
+"turn": 195,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "38:3",
+"text": "Right. But then you're going back to this kind of popularity test and, like, I can count up the guns and it -- and, you know, again, I think that that just doesn't answer what we know to be true, which is that -- that machine guns can -- are regulable and --",
+"before": "patterson: cross the country, you cannot say the American people, both gun owners, non-gun owners, Second Amendment supporters, non-Second Amendment supporters, have determined that this is not an appropriate firearm for Americans."
+},
+{
+"turn": 197,
+"justice": "kagan",
+"to": "patterson",
+"page_line": "38:11",
+"text": "-- that machine guns were regulable by your own admission on the first day.",
+"before": "patterson: Well --"
+},
+{
+"turn": 201,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "39:3",
+"text": "Let me try and come at the same question a little differently. Common use in terms of counting up numbers today does strike me as a difficult test, and it -- it runs the risk on the one hand of the legislature either using its regulatory powers immediately or losing them forever. And -- and your friend on the other side makes a good point there, I think. On the other hand, it can't be that just because it has some new feature and it comes on the market, it's automatically regulable no matter what. A semiautomatic shotgun is a nuance and a change from a double-barreled shotgun, but the day it was invented, it was obviously part of common use, I think most people would -- would agree today. So it can't be that either this numerical, that you either have a lot of numbers or low numbers. What do you think about that, first of all?",
+"before": "roberts: Justice Gorsuch?"
+},
+{
+"turn": 203,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "40:6",
+"text": "I'm -- I'm talking about the test, though.",
+"before": "patterson: Right. And so that's why I said the numbers sometimes would be sufficient but not necessary. If you've got tens of millions of Americans owning something for lawful purposes, I think that's definitely in common use."
+},
+{
+"turn": 205,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "40:12",
+"text": "Okay. And -- and -- and that strikes me as more of an historical inquiry and you have to ask whether the weapon in hand is a linear descendent of something that was recognized in common use for both self-defense and militia purposes. That -- that was -- that was what the Second Amendment and Heller says it's all about. It's something that can both be used for self-defense and would be appropriate in militia uses.",
+"before": "patterson: Yes. So the -- the test is can we say that this is the type of firearm that the American people have rejected as appropriate for common use."
+},
+{
+"turn": 207,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "40:25",
+"text": "And so you'd say that the -- the -- that the semiautomatic shotgun meets that standard --",
+"before": "patterson: Correct. Correct. And so I think, yeah, def --"
+},
+{
+"turn": 209,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "41:4",
+"text": "-- even though nobody owns it the day that it's put on the market for the first time?",
+"before": "patterson: Yes."
+},
+{
+"turn": 211,
+"justice": "gorsuch",
+"to": "patterson",
+"page_line": "41:10",
+"text": "Okay. And then, conversely, with the machine gun, a court might say the day it's put on the market, it doesn't meet that test of common use because it isn't both useful for militia and self-defense purposes. It might be very useful for militia purposes, but it's not useful for self-defense purposes.",
+"before": "patterson: Correct. And so, for the day one, definitely that would be the type of inquiry we would have."
+},
+{
+"turn": 217,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "41:25",
+"text": "In doing the analysis, do you look at the AR-15, or do you look at the broader category of semiautomatic rifles?",
+"before": "roberts: Justice Kavanaugh?"
+},
+{
+"turn": 219,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "42:14",
+"text": "And what is the usefulness of the AR-15 for self-defense? Justice Sotomayor was asking a lot of questions.",
+"before": "patterson: rifles. But we are -- you know, for the sake of argument, we're willing to look at this category AR-15 and similar that the government has identified here and separately regulated, and those themselves are in common use."
+},
+{
+"turn": 221,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "43:6",
+"text": "I think the other side's theme is that semiautomatic rifles, AR-15s in particular, are especially dangerous and are not necessary for self-defense because you can use handguns for self-defense and given the especially dangerous nature of them, as the other side sees things, why -- why not defer to the legislature? You want to respond to that?",
+"before": "patterson: y nervous, it's going to be hard to aim accurately a handgun if your hand is shaking. With a -- with a rifle, you can brace it against your body. So there are many reasons why citizens prefer these in many circumstances."
+},
+{
+"turn": 223,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "44:2",
+"text": "Here, you're saying that handguns are more dangerous than rifles or semiautomatic handguns are more dangerous than semiautomatic rifles. Is that what you're saying?",
+"before": "patterson: for self-defense, so we can ban handguns. So it's just the same argument being made in reverse that this Court rejected in Heller saying that the availability of one type of arm can't excuse a ban on another type of arm."
+},
+{
+"turn": 225,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "44:11",
+"text": "What does that tell us in terms of the legal analysis that -- that handguns are used in the vast majority of violent crimes committed with guns?",
+"before": "patterson: Well, handguns are used in over 7,000 murders a year and rifles of any type, around 420. So just based on societal use, handguns are much more dangerous."
+},
+{
+"turn": 227,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "45:1",
+"text": "On the statistics, how many households in America have a gun in them to your understanding?",
+"before": "patterson: ms. There are over 24 million, best estimate, Americans to 26 million own these arms, and so a very minute fraction of them will ever be used in a -- in a homicide, and so they're used overwhelmingly for lawful purposes."
+},
+{
+"turn": 229,
+"justice": "kavanaugh",
+"to": "patterson",
+"page_line": "45:7",
+"text": "And then on -- back on the kind of dangerousness issue more generally, the magazine issue is distinct and it's not before us, correct?",
+"before": "patterson: I believe it's around 40 percent of households, Your Honor, and 32 percent of the individuals."
+},
+{
+"turn": 233,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "45:15",
+"text": "I'm going to push you just a little bit on one of the lines of questioning Justice Kavanaugh was pursuing, and that's about deference. Normally, when we think about deference to the people, we think about deference to the legislature. And, here, let's -- let's just talk Connecticut. You know, we have a judgment by Connecticut, by the people of Illinois also, about what they think should be banned. But you're talking about deference in a way that can be hard to quantify by other people in the market. Why should we think about deference that way rather than deference to the people's representatives?",
+"before": "roberts: Justice Barrett?"
+},
+{
+"turn": 235,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "46:25",
+"text": "I think you have a line-drawing problem. I think Ms. Prelogar can -- I can talk to her about her line-drawing problem. But I think it's hard for you to say what can be banned under your test for a lot of the reasons that people were pushing you on common use. Let's just assume for a minute that I don't buy into the common use test. Articulate for me as precisely as you can if there is some other alternative under which you win, or are you, like, kind of like live or die on common use?",
+"before": "patterson: ps you could make that determination, but -- but, here, if the people are directly using arms commonly for lawful purposes, the Second Amendment gives the choice to the -- the people to use those arms for those purposes."
+},
+{
+"turn": 237,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "48:10",
+"text": "So I assume you agree that mass shootings are a problem --",
+"before": "patterson: es of those, we've described the distinct regulatory tradition of those. So that would fit more in the principle that underlies -- Heller said underlies the common use test, which was about dangerous and unusual weapons."
+},
+{
+"turn": 239,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "48:13",
+"text": "-- and that the legislature should be able to respond to them in some way. You say that it can't respond with a categorical ban. And Heller says that there can't be a categorical ban of semiautomatic handguns.",
+"before": "patterson: Absolutely."
+},
+{
+"turn": 241,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "48:20",
+"text": "And now we're talking about AR-15s and like guns. Why don't you articulate for me some of the responses that you would consider compliant with the Second Amendment to mass shootings? Like, do you agree that red flag laws would be okay?",
+"before": "patterson: Right."
+},
+{
+"turn": 243,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "49:12",
+"text": "Do you agree that schools could be designated as sensitive spaces?",
+"before": "patterson: rior violent felony sorts of things. The restrictions on the intent for which people could possess arms is something also that Bruen has suggested. So, as Heller said, there are a variety of things that can be done to --"
+},
+{
+"turn": 245,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "49:17",
+"text": "I know. I know. But, I mean, your position --",
+"before": "patterson: That is not before the Court here. I think --"
+},
+{
+"turn": 247,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "49:21",
+"text": "One problem with your position is, if you take a really strong position on what the legislature can do, and you say they can't ban AR-15s and you're not willing to concede anything else that they can do, \"they\" being the legislature, you know, you -- you leave the legislature without a lot of options to respond to what you conceive as a social problem.",
+"before": "patterson: -- this Court has said it --"
+},
+{
+"turn": 249,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "50:11",
+"text": "Okay. I'd like you to address the Bowie knives evidence. And I don't want you to say, listen, we can only look at 1791.",
+"before": "patterson: ourt has suggested that schools could be sensitive places. We're not challenging that here. I don't -- the government would have to show a historical basis for that, but that is perhaps something that could be done, yes."
+},
+{
+"turn": 251,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "50:16",
+"text": "Let's -- let's say I think the Bowie knife evidence is relevant.",
+"before": "patterson: Yeah."
+},
+{
+"turn": 253,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "51:6",
+"text": "But, even though they -- so I agree with you, some states categorically ban them and some state supreme courts held those bans to be unconstitutional but did allow things, right -- I mean, and I'm sure you know all the ins and outs of all the various laws better than I do -- but did allow things like prohibiting the sale, imposing heavy taxes on the purchase of Bowie knives, those sorts of things.",
+"before": "patterson: t would be appropriate. And the Texas Supreme Court's decision in Cockrum is instructive. It said these are the most deadly of weapons in common use, and yet the right to possess them for lawful defense must be accepted."
+},
+{
+"turn": 255,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "51:17",
+"text": "Can those kinds of things be used as a historical analog to justify similar kinds of restrictions on the purchase or carry of AR-15s?",
+"before": "patterson: No --"
+},
+{
+"turn": 257,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "52:12",
+"text": "And those were the kinds of things that could --",
+"before": "patterson: ations that are more in the mainstream were manner of carry, enhanced punishment for misuse, barring sales to minors, things of that nature. And so those were the more mainstream restrictions of arms in the 19th Century."
+},
+{
+"turn": 259,
+"justice": "barrett",
+"to": "patterson",
+"page_line": "52:16",
+"text": "-- be imposed then on AR-15s, banning the sale to minors?",
+"before": "patterson: Yes, those are the kind of --"
+},
+{
+"turn": 264,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "52:25",
+"text": "So I guess I'm still trying to puzzle through your tests, like, how it is we're supposed to be determining the constitutionality in this situation. You explored with Justice Gorsuch the idea that if a weapon is a linear descendant of one that historically existed, then perhaps you -- you -- you would say it would be unconstitutional to ban it. But I guess I don't understand why then, in this situation, we wouldn't look at what actually happened with the development of this weapon. It sort of -- your argument says, well, this is a semiautomatic weapon, and so there were semiautomatic weapons historically, and, therefore, I guess, this is a linear descendant. But my understanding is that this weapon was developed from the military-grade kind of M-16 automatic scenario. It was not developed from the handgun option. Is that right?",
+"before": "roberts: Justice Jackson?"
+},
+{
+"turn": 266,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "54:2",
+"text": "Would you have made -- would you --",
+"before": "patterson: Well, just to be clear, Your Honor, when speaking of lineal descendants and when that's relevant, that's on kind of day one when we don't have the experiment run --"
+},
+{
+"turn": 270,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "54:11",
+"text": "No, I know it isn't now. But wasn't it developed first for the military with all of the features, including automatic, and then, when it was brought to the market for civilians, the automatic part was taken off? So, if we're talking about the facts related to the development of this weapon, I don't know how you can say it's the same or similar to just semiautomatic handguns.",
+"before": "patterson: But -- but just -- and so, to clarify, the AR-15 that isn't sold on the civilian market is distinctly not a military firearm. The thing that --"
+},
+{
+"turn": 272,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "54:23",
+"text": "No, I understand it's in a different class. MR. PATTERSON: And so, once that's removed --",
+"before": "patterson: Well, it's because it is that automatic capacity that put it in a different category."
+},
+{
+"turn": 273,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "55:2",
+"text": "I understand it's in a different category, but the test that we're exploring is what is it descended from.",
+"before": "jackson: No, I understand it's in a different class. MR. PATTERSON: And so, once that's removed --"
+},
+{
+"turn": 275,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "55:6",
+"text": "And so I don't understand how this weapon, even if we accept the linear descendant test, doesn't account for the actual development of the weapon in this context.",
+"before": "patterson: Right. So, once --"
+},
+{
+"turn": 279,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "55:19",
+"text": "-- let me ask the other question that I'm really puzzling through, which is I don't understand why popularity is relevant to the constitutionality of banning these weapons. And as others have suggested, that seems to be your primary argument. You've even said that common use is the flip side of dangerous and unusual to suggest that your test is, you know, no regulation of popular weapons, no matter how dangerous. If they're common -- in common use, you can't ban them. And I -- I guess I thought we were doing history and tradition. So how is this new idea of just common use being the be all and end all consistent with Bruen and the history and tradition test?",
+"before": "patterson: And once that automatic is removed, this is just another semiautomatic rifle."
+},
+{
+"turn": 283,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "57:1",
+"text": "So two things. How -- how -- first of all, we don't just look at popularity of the thing being banned in other contexts. I can think of a number of contexts in which the popularity of the thing is not a critical factor. But assuming it is here, I would think, historically, we would see that principle running. And yet we've identified others on the other side, et cetera, many situations historically in which very popular items were still banned.",
+"before": "patterson: Yes."
+},
+{
+"turn": 287,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "58:4",
+"text": "-- I understand. I understand, like, the many, many steps you get to this argument.",
+"before": "patterson: And so -- right."
+},
+{
+"turn": 289,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "58:8",
+"text": "I guess what I'm -- I'm testing it by wondering whether, historically, the principle was, if a -- a -- a very dangerous weapon is very popular, it cannot be banned. I see many, many situations in which Bowie knives and trap guns and slungshots and a bunch of things that were in popular use, presumably, were being banned or the Court wasn't even asking, the Court wasn't even saying in those historical cases how many people are using this. It wasn't a factor that I see operating in the historical cases, so why does it get to be a factor now?",
+"before": "patterson: Right."
+},
+{
+"turn": 295,
+"justice": "jackson",
+"to": "patterson",
+"page_line": "59:17",
+"text": "I'm not sure how this is answering common use, but I think I understand your answer.",
+"before": "patterson: n arms protected, all common arms, regardless of whether they're useful for militia purposes, or were only militia or common defense weapons protected? Now Heller said the first side of that dispute got the answer right."
+},
+{
+"turn": 302,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "61:7",
+"text": "General, just so I'm clear, does common use have to be proven at or demonstrated at step 1, or is it unusual and dangerous is to be proven at step 2 by the regulating body?",
+"before": "sauer: es and only habitually carried by the robber or the assassin and other criminals. Today, AR-15s are in common use for lawful purposes by any metric, and, therefore, they cannot be banned. I welcome the Court's questions."
+},
+{
+"turn": 304,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "61:15",
+"text": "So we're not -- so we're not proving common use. We're proving unusual and dangerous at step 2?",
+"before": "sauer: We think Wolford gets this right and places it at step 2. And I don't think that --"
+},
+{
+"turn": 306,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "61:22",
+"text": "So why do you approve it -- you're confused -- my point is: Are we -- is it presumptively covered at step 1? Is this weapon an arm presumptively at step 1?",
+"before": "sauer: At step 2, we think those are mutually exclusive in a certain way. So, if it is in common use for lawful purposes, ipso facto, it is not unusual and dangerous."
+},
+{
+"turn": 308,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "62:2",
+"text": "And in order to be regulated, what must the government demonstrate?",
+"before": "sauer: Yes, it is."
+},
+{
+"turn": 310,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "62:9",
+"text": "And what is -- what is consistent? In order to be regulated, what must the government show?",
+"before": "sauer: Under Bruen step 2, the government then has to come forward with evidence that it's consistent with our nation's historical tradition of firearms regulation."
+},
+{
+"turn": 312,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "62:15",
+"text": "To what -- to what end? That it is dangerous and unusual?",
+"before": "sauer: The government has to point to analogies from history, our nation's history and tradition that --"
+},
+{
+"turn": 314,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "62:23",
+"text": "But we haven't gotten to that yet. It is presumptively covered at step 1 as an arm?",
+"before": "sauer: To be clear, we say they cannot do that because Heller adopted a historical principle that says: If it is in common use for lawful purposes, it cannot be prohibited. And we think that's fairly supported by history."
+},
+{
+"turn": 316,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "63:2",
+"text": "The government wants to regulate it. What does the government have to show -- what does the government have to show? What does it have to show in order to be able to regulate it?",
+"before": "sauer: Correct."
+},
+{
+"turn": 318,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "63:10",
+"text": "What about the weapon? What is the nature of the weapon?",
+"before": "sauer: That that regulation is consistent with our nation's history and tradition of firearm regulation."
+},
+{
+"turn": 320,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "63:17",
+"text": "In order to do that, what do they have to show?",
+"before": "sauer: Well, in this particular case, presumably, they'd have to show some tradition of banning these kinds of firearms or relevantly similar firearms, and they failed to do that."
+},
+{
+"turn": 322,
+"justice": "thomas",
+"to": "sauer",
+"page_line": "63:22",
+"text": "And what does the historic -- my point is you've got to -- there's got to be an end to the road. Someone has to show -- the argument here is that at step 1, the confusion is step 1, it seems that we are saying you have to demonstrate that it is usual and common. But, if you don't have to do that at step 1, you must have to prove the opposite at step 2 if you're going to regulate it. That is what I'm getting at.",
+"before": "sauer: They have to point to historical analogs, and, of course, those historical analogs go in the other direction."
+},
+{
+"turn": 324,
+"justice": "kagan",
+"to": "sauer",
+"page_line": "65:21",
+"text": "But, if it's a safe harbor, General Sauer, then you're giving every incentive to the government to just ban everything on day one rather than what governments usually like to do or sometimes at least like to do, sometimes think is appropriate, is: Let's see how this plays out. We think we'll get some benefit from experience here. So, if that's the way you're analyzing these, it's like, from now on, any weapon comes on the market, boom, you put on a ban.",
+"before": "sauer: is isn't really a new thing at all. It's so relevantly similar to what's already in common use for lawful purposes that it falls within that safe harbor. But, even if not, I don't really know the answer to that question."
+},
+{
+"turn": 326,
+"justice": "kagan",
+"to": "sauer",
+"page_line": "67:4",
+"text": "I think, honestly, you're losing me in terms of the question that I asked you, so I'll just ask it -- ask it this way. I mean, do you conceive of putting -- of any independent -- like, we're not talking now about popularity, we're not talking about counting up the numbers -- any independent principle indicating that a weapon can just be too dangerous, too unusually dangerous, to be protected by the Second Amendment?",
+"before": "sauer: telling that Hawkins, in the decades after the Glorious Revolution, is saying the things that are -- you know, persons of quality, that's law-abiding citizens in a republic, who are having common language and a common --"
+},
+{
+"turn": 328,
+"justice": "kagan",
+"to": "sauer",
+"page_line": "67:20",
+"text": "I mean, I thought even Heller, like, at the -- at the start of this thing, said: You know, we recognize that if there's, like, military technology that you wouldn't just normally think of as, like, people needing in their everyday lives, that that's not protected by the Second Amendment. And then I think, you know, that's the -- that's the statement in Heller, and nothing that we've said since suggests otherwise. That there are some things that it's -- it's too dangerous. It looks like grade-A military technology. Done. It doesn't matter whether people want it or like it or have had the opportunity to buy it for some number of years.",
+"before": "sauer: Not if it's in common use for lawful purposes. If it is not in common use for lawful purposes, arguments could be made, and I don't know what the history would say about those arguments --"
+},
+{
+"turn": 330,
+"justice": "kagan",
+"to": "sauer",
+"page_line": "68:13",
+"text": "Now, you know, the -- the -- the -- the AR-15 may or may not fit that, and -- and that's a question for Ms. Prelogar to answer. But, I mean, it's just -- it's inconceivable to me that when you look at Heller and when you look at what we've said since about things not being trapped in amber and about -- and Bruen said we have to be sensitive to modern technologies and we have to be sensitive to new social problems, when you look at all of that, I have to say it seems inconceivable that we could not -- that we would say that no -- that no state can ban a technology because of its super-dangerous qualities and -- and its -- its, you know, lack of fitfulness for ordinary people.",
+"before": "sauer: And I think what I'm saying about Bruen step 2 --"
+},
+{
+"turn": 332,
+"justice": "kagan",
+"to": "sauer",
+"page_line": "69:11",
+"text": "The people want hand-grenade launchers, let them have it. And if the people in Connecticut don't want hand-grenade launchers, well, too bad for them.",
+"before": "sauer: relevant here, the people, not the state governments, under the Second Amendment, decide what is too dangerous and what is not too dangerous. And I think that's certainly consistent with Heller because all these other --"
+},
+{
+"turn": 334,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "71:20",
+"text": "Can I -- can I ask --",
+"before": "sauer: now they are plainly in common use for lawful purposes. So this is not a close case when it comes to that test. There are serious point-of-origination problems that may be baked into it when you have brand-new weapons --"
+},
+{
+"turn": 336,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "71:24",
+"text": "Can I ask you a question just about our precedent, so just focus on our precedent and the logic from our precedent. We've said that -- the Court has said that machine guns, fully automatic, can be banned and that handguns, including, presumably, semiautomatic hand -- handguns, are constitutionally protected and cannot be banned. The other side says these are more like machine guns. You're saying they're more like the semiautomatic handguns. Why, in terms of the relevant metrics or characteristics, do you say they're more like semiautomatic handguns so that as a matter of precedent, it should be categorized that way?",
+"before": "sauer: -- but, here, you've had decades of tradition."
+},
+{
+"turn": 340,
+"justice": "roberts",
+"to": "sauer",
+"page_line": "73:13",
+"text": "Thank you, General. I wonder if your common use test takes into account common problems. I mean, of course, the great tragedy here is we have a single shooter and he's able to inflict a large number of casualties. What -- what was the closest analog to that at the founding?",
+"before": "sauer: ple are going to start using hand grenades and grenade launchers to defend themselves, you don't see that happening empirically. You see a dynamic back-and-forth between the states and the people getting to a good place."
+},
+{
+"turn": 342,
+"justice": "roberts",
+"to": "sauer",
+"page_line": "75:8",
+"text": "Well, how many shooters were involved in the Boston Massacre?",
+"before": "sauer: nd themselves from that. And that is the -- that is the solution that the Second Amendment adopts for the people. That is the interest balancing that it takes off the table, so to speak, as Justice Scalia said in Heller."
+},
+{
+"turn": 344,
+"justice": "roberts",
+"to": "sauer",
+"page_line": "75:13",
+"text": "Well, it's more than -- more than one?",
+"before": "sauer: Well, I don't know the number, but, presumably, it's a group. Again, there is a difference there because it's --"
+},
+{
+"turn": 347,
+"justice": "alito",
+"to": "sauer",
+"page_line": "75:20",
+"text": "I'll -- let me follow up a little bit on the questioning by Justice Thomas earlier. Now you have the common use argument, and it's been very thoroughly explored in the argument up to this point, so I don't want to suggest that I necessarily agree or disagree with it. But assume for the sake of argument that we take that off the table. Normally, in -- in other instances where we have analyzed firearm restrictions under Heller and Bruen, we've proceeded in the two steps that Justice Thomas was outlining, and at the second step, what the federal government or the state has come forward with are historical analogs. The argument on the other side about historical analogs here would be it's pretty hard to think of a weapon that was in common use, certainly in 1791, that is anything like the weapons that are regulated here. In 1868, and we haven't -- we haven't determined which is the relevant date or maybe they both are -- the situation was a little bit different. So is it necessary where new technology is concerned to look for historical analogs at a higher level of generality? And how would you deal with that issue at both the time of the adoption of the Second Amendment and the adoption of the Fourteenth Amendment?",
+"before": "roberts: Okay. Justice Thomas? Justice Alito?"
+},
+{
+"turn": 351,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "78:20",
+"text": "I'm not going to get into the fight whether it's conjunctive or disjunctive, and/or. The historical sources that Justice Scalia cited used \"or.\" So it's going to be hard to defend your argument on that basis. But I'm having a question about -- following up on what Justice Thomas asked, which is, if it's at Bruen's second step, then there is a category of unusual or dangerous or dangerous and unusual weapon that the government has to show. Here, you accept that an M-16 qualifies under that test, correct?",
+"before": "roberts: Justice Sotomayor?"
+},
+{
+"turn": 353,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "79:11",
+"text": "Only because of its continuous fire?",
+"before": "sauer: Yes. It's not in common use for lawful purposes."
+},
+{
+"turn": 357,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "79:19",
+"text": "All right. My problem with that is then would you concede that certain items like bump stocks and forced reset triggers and auto sears that enable weapons like the AR-15 to achieve actual or effective automatic fire could be banned?",
+"before": "sauer: -- it's because it is not in common use for lawful purposes, but the continuous fire is what distinguishes it, yes, we agree with that."
+},
+{
+"turn": 359,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "80:6",
+"text": "Well, I understand, so that's why it -- it seems to me, I mean, it's hard to regulate any of those things because most of them can be 3D-printed at home, and so there's going to be a very hard time for a legislature to regulate them at all. But isn't the M-16 a rifle?",
+"before": "sauer: sue there. I believe that bump stocks probably could be banned, but there would have to be a Bruen step 2 historical analysis. Keep in mind there's a circuit split right now on the so-called accessory question without --"
+},
+{
+"turn": 361,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "80:14",
+"text": "It is. And so it's a linear descendant of a rifle. Little bit more powerful. And what makes it powerful -- isn't what makes it more powerful is the fact that it can effectuate mass killings?",
+"before": "sauer: It is."
+},
+{
+"turn": 363,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "81:3",
+"text": "But it -- you're missing my point. Isn't the dangerousness -- going back to something the Chief said earlier, isn't the dangerousness the fact that it can effect mass killings?",
+"before": "sauer:  if you're not well trained, makes it less accurate, not more accurate. And perhaps that's one of the reasons why we haven't seen the people take it up as something to be used for lawful purposes. I think the relevant --"
+},
+{
+"turn": 365,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "81:12",
+"text": "Well, but not on the scale that these have.",
+"before": "sauer: Certainly, handguns are perfectly capable of effecting mass killings, and we -- we have seen that, I think, as counsel said."
+},
+{
+"turn": 367,
+"justice": "sotomayor",
+"to": "sauer",
+"page_line": "81:15",
+"text": "We don't have anything close to the scale --",
+"before": "sauer: Again, I --"
+},
+{
+"turn": 375,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "82:2",
+"text": "Yeah. What lesser regulations besides an outright ban do you think would be permissible?",
+"before": "roberts: Justice Kagan? Justice Gorsuch?"
+},
+{
+"turn": 383,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "83:13",
+"text": "Okay. On -- on the common use test, it -- it -- it does seem to me as I shared with your friend that it's -- it's -- it's hard to ask just a numbers question because you could cut that numbers question many different ways. How many people have them? Which states allow them? What's -- you know, population of the states, all those kinds of things. But another way to look at it would be to consider whether the thing is a linear descendent, one, and, two, whether it meets both of the criteria that Heller outlined, which is is it useful both as a militia weapon and in self-defense. What do you think about that?",
+"before": "sauer: That I do not know."
+},
+{
+"turn": 385,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "84:16",
+"text": "Is that a potential line, though, for distinguishing between semi-automatic and automatic fire?",
+"before": "sauer:  useful for self-defense and the other lawful purposes. It is not the judge or the government who should be in the business of deciding that. And that, we think, is foundational to what the Second Amendment is all about."
+},
+{
+"turn": 387,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "84:20",
+"text": "A machine gun might not be useful for self-defense, even if it is useful for militia purposes?",
+"before": "sauer: I --"
+},
+{
+"turn": 389,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "85:5",
+"text": "And then there's been some discussion about the unusual lethality of the weapon. And I take that point seriously. On the other hand, I look at our history and you might have thought rifle was unusually lethal compared to a musket or that a revolver was unusually lethal compared to the single-shot pistol or that the semi-automatic handgun was unusually lethal compared to maybe even a revolver, though that's debatable. People -- people have their preferences and so on. So what -- what do we do about that?",
+"before": "sauer: bly true but what I would say is that's why the people have not taken up machine guns for lawful purposes in any significant numbers. And that's why they are not within the safe harbor for common use for lawful purposes."
+},
+{
+"turn": 391,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "85:21",
+"text": "I hope it is responsive. (Laughter.)",
+"before": "sauer: Here is what I say about this. I'm not sure it's going to be responsive but here is how I think about it."
+},
+{
+"turn": 395,
+"justice": "gorsuch",
+"to": "sauer",
+"page_line": "88:8",
+"text": "Well, Counsel, I think that was more or less responsive and you managed to work in blaggard too. (Laughter.)",
+"before": "sauer: -- including people physically weaker than others. Sorry, go ahead."
+},
+{
+"turn": 398,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "88:16",
+"text": "Going back to our precedent and the point that machine guns can be banned and handguns, including semi-automatic handguns, cannot be banned under Heller, that's our precedent. Suppose the test were simply especially dangerous. Okay? Just I know you don't agree with that. Just suppose the test were especially dangerous, unusually dangerous. Why would you classify semi-automatic rifles more like handguns than machine guns if the test -- again, take the hypo, if the test were solely especially dangerous?",
+"before": "roberts: Justice Kavanaugh?"
+},
+{
+"turn": 400,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "89:16",
+"text": "And suppose usefulness for self-defense or necessity for self-defense were the overriding factor. Why do you need semi-automatic rifles rather than handguns for self-defense if that's a factor?",
+"before": "sauer:  violent crime with the handguns. So if the handgun is not especially dangerous, then obviously the AR-15 is not especially dangerous as well and it's a fortiori case under that standard, which of course we don't accept."
+},
+{
+"turn": 402,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "90:15",
+"text": "What do we do with the fact that all guns are dangerous in the sense that a criminal who wants to commit a violent crime is going to be able to use any of these firearms that we're talking about? At the same time, someone who wants to protect their house from an invader will appreciate having these dangerous weapons at their disposal.",
+"before": "sauer:  make them desirable for self-defense purposes. And that's probably why you see 80, 90 percent of the people saying in their response to surveys, I own it for self and home defense in addition to other -- other purposes."
+},
+{
+"turn": 404,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "91:21",
+"text": "Last question. On the schools issue, how schools can protect themselves. What else can they do? You heard the answer from your colleague to protect themselves.",
+"before": "sauer: be great for both the legislatures and frankly the courts to say well, these are especially dangerous because they kill. And of course the fact that it is lethal is what is protected by the Second Amendment in some ways."
+},
+{
+"turn": 406,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "92:5",
+"text": "Of course, if they ban arms in schools, doesn't mean someone is not going to show up with an arm, so -- and even if a state bans all guns in the state, people are going to have guns and use them. So what can schools do to -- given the fact that there are 400 million to 500 million guns in the United States, estimates show, what can schools do to ensure that they protect themselves consistent with the Constitution?",
+"before": "sauer: We agree with the Court's statement in Heller they can be treated as sensitive spaces and ban arms in schools. They can also --"
+},
+{
+"turn": 408,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "92:23",
+"text": "Well, even -- even if the entire United States banned all guns, there's still going to be risk. So what -- what can schools -- what should schools do --",
+"before": "sauer: o has referred to in some of his writings that there's a problem on how effective it would be to -- for one state to prohibit it when they're legal in 30-plus other states and so forth. But there are many factors that --"
+},
+{
+"turn": 410,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "93:4",
+"text": "-- in the judgment of the United States, what should schools do or what can schools do?",
+"before": "sauer: There are many things --"
+},
+{
+"turn": 412,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "93:13",
+"text": "Does that include magnetometers -- magnetometers?",
+"before": "sauer: One thing that -- that jumps to my mind is hiring armed officers if they have a serious concern about it and adopting sort of like security precautions at the entrances to the schools and so forth. And have --"
+},
+{
+"turn": 414,
+"justice": "kavanaugh",
+"to": "sauer",
+"page_line": "93:18",
+"text": "Ten -- I think 10 percent of schools have those.",
+"before": "sauer: I assume that that's wide -- widely used in areas where they are concerned about these kind of problems and --"
+},
+{
+"turn": 418,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "94:2",
+"text": "General Sauer, do you understand the common use test? It sounds -- it sounds like you do. So I want to make sure I'm understanding you. Is the common use test independent of the dangerous and unusual or, you know, dangerous or unusual? Because I think the sources that Justice Scalia cited actually weren't just dangerous or unusual. I think they were both. And as I understand it, I'll redo the sentence in Heller, it says \"we think the limitation in common use at the time, that is, is fairly supported by the historical tradition of prohibiting the caring of dangerous and unusual weapons.\" So I guess I had understood the common use test or the common use phrase that's thrown around to derive from the word \"unusual\" and that test, but it seems like in some of your interchanges with various of my colleagues, you have presented it as something independent of the dangerous and unusual test.",
+"before": "roberts: Justice Barrett?"
+},
+{
+"turn": 422,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "95:19",
+"text": "Doesn't that mean that \"dangerous\" doesn't do any work because everything's turning on whether it's unusual?",
+"before": "sauer: ous and unusual weapons. I think the only way to read that is, if it's in the common use for lawful purposes area, it is therefore not dangerous or unusual. So, in some ways, they're flip sides of the same coin, which --"
+},
+{
+"turn": 424,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "96:11",
+"text": "Let me ask you -- let me ask you this: So, in Wolford, we talked about -- I think we crystallized in Wolford something that was from Bruen, which is that when you're evaluating whether tradition supports a gun regulation, you're asking what the how and the why is. And so, in some respects, the dangerous and unusual test deviates a little bit from that. And I think the common use test has a lot of the problems that you've heard about this morning. So is another way to get at this simply to ask about the how and the why of this ban on AR-15s? I mean, we know the why is -- is tailored at a particular problem. It's not broadly public safety because, if you treat that as the why, then that really swallows the Second Amendment right because all guns are dangerous, right? So the why is a targeted response. Let's -- let's imagine -- I know Illinois's was a little bit different because it -- it predated the school shootings, the mass shootings problem. But, like, in Connecticut, this is strengthened after Sandy Hook. So the why is to address a very particular social problem. The how is eliminating the guns that were used in that particular incident. How -- is that a way -- is that test a legitimate way, you think, under the Second Amendment to evaluate a ban like this? I mean, to treat it -- it seems like we could treat it like we do all these other regulations by asking about the how and why, or we could treat it with this distinct dangerous and unusual test.",
+"before": "sauer: of Rights. And Hawkins, of course, says persons of quality with common weapons and the common fashion surely will not be deemed to be violating it. So right there, the elements of our test are all right there in Hawkins."
+},
+{
+"turn": 426,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "98:19",
+"text": "But you could heavily regulate it, maybe like the Bowie knife?",
+"before": "sauer:  19th Century cases say again and again you can't ban it, we don't do it this way -- this is the how -- you can't ban it if these are things that are commonly used for lawful purposes and not always in those exact words."
+},
+{
+"turn": 428,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "98:23",
+"text": "Like, you could heavily regulate it in some of the ways that Mr. Patterson said when I asked him these questions, like red flag laws, schools are sensitive places, licensing requirements, those sorts of things?",
+"before": "sauer: Yes. The --"
+},
+{
+"turn": 430,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "100:6",
+"text": "But you could maybe regulate the heck out of it.",
+"before": "sauer: em. They're only habitually carried by the bully, the blaggard, and the desperado, and, therefore, you can ban it. They're applying the same principle to what they perceive to be different facts. That principle is there."
+},
+{
+"turn": 432,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "100:9",
+"text": "But you could perhaps regulate the heck out of it in all kinds of other ways, right? By putting restrictions on -- maybe not banning the sale but putting restrictions, heightening restrictions, maybe extra taxes or things like that?",
+"before": "sauer: So --"
+},
+{
+"turn": 434,
+"justice": "barrett",
+"to": "sauer",
+"page_line": "100:20",
+"text": "Okay. I wouldn't expect you to concede that.",
+"before": "sauer: I -- I -- I would not say you could regulate the heck out of it because I think that would be a Wolford problem."
+},
+{
+"turn": 440,
+"justice": "jackson",
+"to": "sauer",
+"page_line": "101:12",
+"text": "General, I was actually pretty surprised that the federal government came into this case as an amicus, you're not a party, you don't have to be here, but that you came here and took the position that you have, because my understanding from the briefs and the submitted materials is that these kinds of assault weapons in civilian hands pose a very grave threat to law enforcement and -- and perhaps even the greatest. So we're not just talking about weapons that generate or tend to or can generate mass casualties. That's a difficult enough circumstance for officers to deal with. But these weapons in terms of their capability, my understanding is, can pierce body armor, the steel, the things that would ordinary -- ordinarily protect law enforcement, that it has the capabilities of penetrating those kinds of protective measures, and, therefore, it can deliver lethal force to officers in the field, inflicting damage that handguns really can't. I mean, they're just incomparable in terms of the damage and the threat. So I would think that the popularity, the common use of this actually magnifies the threat because it means that these guns are everywhere. And Petitioners, as we heard this morning, are taking the position that, despite any danger that they -- that the lethality of these weapons cause and perhaps even because of it, the states and federal government can't do anything about it. So I guess I just want to ask about the United States's decision to come into the case in this way. It would have been understandable, I think, for you to take a pass perhaps on a case of this nature given the fact that the federal government employs hundreds of thousands of law enforcement officers. But to inject yourself here on behalf of the view that civilians have to be permitted to carry around assault rifles despite the risk that it poses to law enforcement is pretty stunning from my perspective.",
+"before": "roberts: Justice Jackson?"
+},
+{
+"turn": 442,
+"justice": "jackson",
+"to": "sauer",
+"page_line": "103:14",
+"text": "Even -- even at increased threatened risk to law enforcement?",
+"before": "sauer: The federal government believes in defending the original understanding of the Constitution that guarantees the right of the people to keep and bear arms that are in common use for lawful purposes. And, empirically --"
+},
+{
+"turn": 446,
+"justice": "jackson",
+"to": "sauer",
+"page_line": "104:2",
+"text": "-- do you disagree -- do you disagree that, relative to handguns, these guns are more effective in terms of lethality, that they -- well, first of all, that they operate differently? I mean, you keep putting them in the handgun category. Others would put them in the machine gun category. So going back to Justice Kavanaugh's question, why is it that you think this is closer to handguns than to machine guns?",
+"before": "sauer: -- every single one of which is a tragedy."
+},
+{
+"turn": 448,
+"justice": "jackson",
+"to": "sauer",
+"page_line": "104:17",
+"text": "No, I understand what the line is. I'm talking about the operation of the gun. We -- I see the line. The line is we have semiautomatic handguns on one side, and we have automatic machine guns on the other side. And the question is, which bucket does this gun properly fit into? And I think you would have to -- you -- you said in response to Justice Kavanaugh it has something to do with common use. But, actually, isn't it about the way in which the gun operates, the effect of it in -- in use, how it is designed? Why wouldn't all those things make this closer to a machine gun, which you agree can be banned, than a handgun?",
+"before": "sauer: Both this Court's cases and our regulatory tradition draw -- draw a clean -- clear line between fully automatic operation and semiautomatic operation."
+},
+{
+"turn": 453,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "108:4",
+"text": "Can you give me a single instance in the 18th or 19th Century in which a state banned the ownership of a firearm in the home?",
+"before": "prelogar:  mean that a law's validity could turn entirely on the happenstance of when the law is challenged. No other constitutional right works that way. The Court should reject Petitioners' test. I welcome the Court's questions."
+},
+{
+"turn": 455,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "108:11",
+"text": "The affray laws are in public. I taught that -- I discuss that at great length in -- in Bruen. That's public. That's creating terror. If you're in your home, you're not creating terror in public.",
+"before": "prelogar: So I think that the affray laws were sometimes understood to contain the questions --"
+},
+{
+"turn": 459,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "108:24",
+"text": "But that's not a gun. That's not a firearm. A slungshot is basically a rock in a sock.",
+"before": "prelogar: -- machine gun ban was that way."
+},
+{
+"turn": 461,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "109:6",
+"text": "And the argument was that only criminals carry these things.",
+"before": "prelogar: There -- so there were a number of restrictions on small concealable handguns that did not ban possession but did operate to ban sale in numerous states with --"
+},
+{
+"turn": 463,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "109:20",
+"text": "Were any of those weapons banned in the home?",
+"before": "prelogar:  I wanted this because I felt a need to protect myself. And yet it was well recognized that states could enact a variety of restrictions specifically because of the risk that those weapons could be misused. As of that --"
+},
+{
+"turn": 465,
+"justice": "sotomayor",
+"to": "prelogar",
+"page_line": "111:11",
+"text": "Could you -- could you go back to Justice Barrett's question on the how and why versus dangerous or -- and unusual? So how do you address her point, and how do you answer those two questions?",
+"before": "prelogar:  the sweep of history and what it means across seven centuries, there has never been an understanding that regulators were limited strictly to just a carry ban, for example, or some lesser form of regulation. And I'll --"
+},
+{
+"turn": 468,
+"justice": "barrett",
+"to": "prelogar",
+"page_line": "113:5",
+"text": "What about the how -- oh, sorry.",
+"before": "sotomayor: So --"
+},
+{
+"turn": 470,
+"justice": "barrett",
+"to": "prelogar",
+"page_line": "113:8",
+"text": "I was just going to ask you about the how, though.",
+"before": "sotomayor: Go ahead."
+},
+{
+"turn": 472,
+"justice": "barrett",
+"to": "prelogar",
+"page_line": "113:11",
+"text": "I mean, you responded to Justice Thomas that you didn't have examples -- let's put aside the English examples, but from the American experience -- of outright bans on possession in the home. So, if we looked at the historical analogs on the how, that you can regulate these dangerous and unusual weapons, you might say: Okay, you can't take AR-15s out of the home. You can only use them for target shooting practice, but you can't otherwise carry them in public. Why not a narrower targeted how at the why?",
+"before": "prelogar: Yeah."
+},
+{
+"turn": 474,
+"justice": "barrett",
+"to": "prelogar",
+"page_line": "115:3",
+"text": "Okay. But this is my problem. So remember I said to Mr. Patterson that I think you have line-drawing problems on your side too. This is my problem with your test. It is true that semiautomatic handguns have been responsible for mass shootings, and a lot of the danger comes from the semiautomatic feature. And you said in your opening that AR-15s can discharge, like, up to a hundred rounds, but that's partly a magazine-size issue, right, which isn't before us. So it's a lot -- a lot of the harm and the risk comes from the semiautomatic feature. My problem with your -- your test is I don't understand how you can get around Heller, because all of the reasons why you say AR-15s are dangerous and unusual and, therefore, can be categorically banned would seemingly translate right over to semiautomatic handguns. And Heller has already said those can't be banned. So how can I really draw a distinction between those two?",
+"before": "prelogar: ld itself justify a somewhat looser fit. You know, there just wasn't an arm that would be capable of allowing a single shooter to carry out a mass casualty event anything like an AR-15 at those earlier points in history."
+},
+{
+"turn": 476,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "119:12",
+"text": "Counsel, isn't that a hotly disputed empirical point?",
+"before": "prelogar: t itself. So, in the record evidence here, there are reports from medical specialists, trauma surgeons explaining how materially different it is to treat someone who is wounded by an AR-15 versus a semiautomatic handgun."
+},
+{
+"turn": 478,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "119:18",
+"text": "Well, I'm sure you're -- I'm sure you're familiar with a -- a study that was published in the Journal of American -- the Journal of the American College of Surgeons authored by Babak Surani and others that drew exactly the opposite conclusion.",
+"before": "prelogar: I don't -- I think the record evidence here clearly demonstrates that as a general matter, AR-15s are capable of far greater wounding capacity than handguns."
+},
+{
+"turn": 482,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "120:13",
+"text": "Well, what I said was -- what I said --",
+"before": "prelogar: ntage of people who died, and it, for example, heavily weighted a Wisconsin shooting where six out of seven people died with a handgun but said that that was less lethal than, for example, the Pulse Nightclub shooting --"
+},
+{
+"turn": 484,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "120:17",
+"text": "Counsel, what I said was that it's a hotly disputed point. What is your best authority on the other side?",
+"before": "prelogar: -- where 40 people died, but a hundred were shot."
+},
+{
+"turn": 486,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "120:24",
+"text": "Can you cite a study on the other side of that question? What is your best one? Because I -- I want to understand this -- this issue.",
+"before": "prelogar: The best authority to demonstrate that AR-15s are more dangerous or have more greater wounding capacity? So I -- I think it's the --"
+},
+{
+"turn": 488,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "121:12",
+"text": "But can you cite a study, not -- not just anecdotal statements?",
+"before": "prelogar: re are declarations from medical specialists, including, for example, someone who operated as a field officer in the Army and has a great amount of experience treating people with both kinds of wounds who opined on this."
+},
+{
+"turn": 492,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "122:1",
+"text": "Well, you've made some -- you've made some statements. I want to understand the -- I'm very far from a firearms expert, so I -- I could use help on this. But you've made some statements that are inconsistent with my understanding. But my understanding may be not -- may not be well -- well-informed, such as penetrating through walls. Will a shot fired from a 9-millimeter semiautomatic handgun also penetrate ordinary household walls?",
+"before": "prelogar: -- that's been done with an AR-15-style rifle."
+},
+{
+"turn": 496,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "122:22",
+"text": "You -- you know, it's absolutely -- I mean, it's absolutely clear that any rifle is going to be a whole lot more accurate at distance than any handgun. As far as penetrating Kevlar vests, is that also true of ordinary hunting rifles?",
+"before": "prelogar: -- to go through steel helmets on a battlefield, for example."
+},
+{
+"turn": 499,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "123:13",
+"text": "The most moving argument in support of your position has to do with these school shootings. And they are unspeakably horrible, and just the thought of them is -- is haunting. So I do want to understand the implications of the issue before us for these school shootings. And I would appreciate a comparison of the degree to which an AR-15-type weapon as compared with a 9-millimeter -- a 9-millimeter semiautomatic handgun, which I -- I understand you to say is protected by Heller, the extent to which the AR-15-type weapon would contribute to more casualties and more fatalities. Now it seems to me that many of the characteristics of the AR-15-type weapon that are singled out in these regulations, in these statutes, have to do with accuracy at a distance. How important is that in a school shooting?",
+"before": "kavanaugh: And in --"
+},
+{
+"turn": 501,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "124:14",
+"text": "All right. Well, I'll get to that. But, as far as --",
+"before": "prelogar: I think it can obviously vary based on the circumstances of the particular shooting, but I think it's not just the accuracy at a distance that's captured by that concern but the force and penetrability."
+},
+{
+"turn": 503,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "124:17",
+"text": "-- accuracy is concerned, how important is that if the target is, let's say, 15 or 20 feet away?",
+"before": "prelogar: Yeah."
+},
+{
+"turn": 505,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "124:23",
+"text": "I'm talking -- one thing -- one thing at --",
+"before": "prelogar: I think that there is still far less felt recoil, so with respect to rapid and sustained fire --"
+},
+{
+"turn": 509,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "125:5",
+"text": "Okay. It's helpful for me to think of one thing at a time, so that's -- that's the question of accuracy. Magazine capacity, the ability to accept a high capacity magazine, any different?",
+"before": "prelogar: -- because the recoil can affect the accuracy."
+},
+{
+"turn": 511,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "125:11",
+"text": "What's the -- what is the standard capacity for a Glock 19, which I think is the most common semiautomatic pistol?",
+"before": "prelogar: So --"
+},
+{
+"turn": 513,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "125:17",
+"text": "Well, I think it's -- I think it's --",
+"before": "prelogar: I apologize that I don't know the normal magazine, but it's certainly not 30 rounds."
+},
+{
+"turn": 517,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "125:24",
+"text": "No, I think it's -- it's 15, I believe.",
+"before": "prelogar: -- maybe has fewer than 10. Six maybe."
+},
+{
+"turn": 521,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "126:5",
+"text": "All right. How important is -- how important is that? How long does it take to eject a -- a canister from a semiautomatic weapon and -- and insert a new one?",
+"before": "prelogar: It's not 30 like the AR-15."
+},
+{
+"turn": 523,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "126:18",
+"text": "And you don't think that's true of a Glock 19?",
+"before": "prelogar: l weapons. It depends on the particular semiautomatic. And some of them take quite a bit more time to reload than others. The AR-15, the evidence demonstrates that you can swap out the magazines in three seconds or less."
+},
+{
+"turn": 525,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "126:23",
+"text": "Well, that's the most -- that's the most common. The second most common, I think, is the SIG SAUER 365. Is the -- how long does it take to reload that?",
+"before": "prelogar: Well, I think that you might be able to identify specific arms, although they might have differences --"
+},
+{
+"turn": 527,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "127:7",
+"text": "All right. Speed of -- speed of firing, for all semiautomatic weapons, isn't -- as long as there are cartridges in the canister, it's just how fast the shoot -- the shooter can pull the trigger. Isn't that true?",
+"before": "prelogar: I don't think there's any record evidence that speaks to how long it takes to reload that weapon. The focus here was on the weapon that was being regulated, and Connecticut law leaves that one unregulated."
+},
+{
+"turn": 530,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "127:23",
+"text": "All right. So it does seem -- if I could just ask one more question, and I'll be done with this line. And I apologize for taking up a lot of time on this, but I -- I find it at least important. I do think it then comes down to the muzzle energy for the school shooting. For any shooting in a confined space where the shooter is shooting at defenseless targets, that it comes down to muzzle energy and the nature of the ammunition. And that's why I began by saying isn't it a hotly disputed and empirical issue whether an AR-15-type weapon is more lethal in that sense than a 9-millimeter semiautomatic handgun?",
+"before": "kagan: Ms. Prelogar --"
+},
+{
+"turn": 534,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "129:6",
+"text": "Ms. Prelogar, what proportion of the horrific school mass shootings in this country have been accomplished by the use of these weapons?",
+"before": "prelogar:  response because, if you have a school shooter at close range with the Glock that you are imagining, it is not going to prevent police officers from entering the room and doing something about it, as happened in Uvalde."
+},
+{
+"turn": 536,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "129:25",
+"text": "Is it -- is it --",
+"before": "prelogar:  mass shootings. And then as you get into the double digits like 24 might be murdered, you're going to have AR-15s being the vast, vast overwhelming majority of that. Once you get to 40 and above it's exclusively AR-14s."
+},
+{
+"turn": 538,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "130:2",
+"text": "Isn't that the relevant question, rather than if we take this like feature by feature by feature, and say exactly how this feature plays out, exactly how that feature plays out? I mean, in point of fact, if you're the kind of person who goes and tries to commit one of these mass shootings, it is by far the weapon of choice.",
+"before": "prelogar: AR-15s."
+},
+{
+"turn": 540,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "130:22",
+"text": "So that -- that -- that is your -- I'm sorry. I cut off your sentence. Finish your sentence.",
+"before": "prelogar: hat specifically designed to enable someone to kill as many people as quickly as possible. That was the whole purpose for inventing it for this battlefield purpose and to have it -- have the military function. So that --"
+},
+{
+"turn": 542,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "131:10",
+"text": "So -- so this is your version of the common use argument?",
+"before": "prelogar:  but the specific features that we're worried about are those that in combination allow for mass casualty events. And many other weapons will lack those capabilities and they would not be regulated within this tradition."
+},
+{
+"turn": 544,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "131:13",
+"text": "So because the -- because the shooters, you say, in these mass shootings prefer the AR-15-type weapon, that -- that's a ground for -- for banning it?",
+"before": "prelogar: So we think this is --"
+},
+{
+"turn": 548,
+"justice": "alito",
+"to": "prelogar",
+"page_line": "132:8",
+"text": "-- you've gone back -- now you've gone back to technical capabilities.",
+"before": "prelogar: -- just a real world evidence --"
+},
+{
+"turn": 550,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "132:12",
+"text": "And is that because -- is that because unusual can be thought of in that way, that to say that this is dangerous and/or dangerous or unusual, the unusual doesn't have to mean, as your friend on the other side assumes, not in common use. The unusual can be the design and the technical capabilities of the weapon?",
+"before": "prelogar: And let me be very clear. Our test is technical capabilities --"
+},
+{
+"turn": 557,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "133:12",
+"text": "We're all polite to one another. I -- I -- I take that point, the daggers and the buoy knives. But we also have a tradition of -- of linear changes in our technology, right? I mean, one might have said rifles are unusually dangerous in a time when muskets were prevalent. And that a revolver was unusually dangerous in a time when single-shot pistols were prevalent. And I -- I -- I just wonder if a similar argument like yours could have been made at the introduction of any of those technological changes, including most specifically semi-automatic handguns, which are responsible for most -- most deaths by gun in this country. And couldn't a state stand where you are and make just that argument?",
+"before": "gorsuch: No, please. All right. (Laughter.)"
+},
+{
+"turn": 561,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "134:17",
+"text": "Why not? It was a big technological change when those came in compared to revolvers, for example, or single-shot pistols if you will. And -- and -- and they were unusually dangerous compared to their contemporaries, if you want to call it that. Much more effective. There's a reason why people took them up, in part for lawful purposes.",
+"before": "prelogar: A real outlier."
+},
+{
+"turn": 563,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "135:10",
+"text": "Boy, people sure thought the Colt revolver was a revolution. And it -- it stood out. And it -- and -- and it won enormous popularity for just that purpose because it was so much more effective and deadly than its predecessors.",
+"before": "prelogar: that semi-automatic handguns, for example, would have really stood out as being in this narrow group of weapons that are so extraordinarily dangerous, they are differentiated from the ordinary class of arms. And maybe --"
+},
+{
+"turn": 567,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "135:24",
+"text": "The Colt revolver is what I'm talking about.",
+"before": "prelogar: Well, the -- the small concealable handguns I'm thinking of in the 1800s."
+},
+{
+"turn": 569,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "136:3",
+"text": "I'm not talking about a dagger. You know, the Colt revolver was a revolution in arms in this country. And it was enormously more dangerous and deadly and effective. And portable in a way. And it had a lot of virtues for that that. It had both dangerous effects for criminality purposes and self-defense in militia purposes.",
+"before": "prelogar: Right. And -- and -- so I'm --"
+},
+{
+"turn": 573,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "136:23",
+"text": "They could have -- they could have banned the Colt revolver?",
+"before": "prelogar: -- arm at that time."
+},
+{
+"turn": 575,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "137:1",
+"text": "I think that's -- I think that's --",
+"before": "prelogar: I don't know --"
+},
+{
+"turn": 583,
+"justice": "gorsuch",
+"to": "prelogar",
+"page_line": "137:20",
+"text": "I understand that. But you're saying it is possible that -- that -- that -- that the Colt revolver could have been banned. And that's -- that -- that -- that's an interesting point. Thank you.",
+"before": "prelogar: -- at the time."
+},
+{
+"turn": 584,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "138:1",
+"text": "In Heller, itself, in the oral argument, as -- as you're aware, the attorney standing in -- in your shoes said that handguns were uniquely dangerous, or unusually dangerous. And distinguished rifles and shotguns saying they were not as dangerous. And the vast majority, as Justice Gorsuch says, of violent crimes committed with guns and murders with guns in this country are with handguns. And the technical feature that makes them, according to counsel in Heller, uniquely dangerous, especially dangerous, was that they could be concealed and easily carried. And rifles, of course, cannot. Now, despite that, despite the statistics of all the murders, and it was the District of Columbia that was the defendant in that case, and although they have gone down now, murders in the '90s, late '80s, early '90s, by handguns were very prevalent in D.C., despite that, the Court said that handguns were constitutionally protected. I realize you're in a tough spot given that but, you know, how do we deal with the fact that the vast majority of -- of murders with guns are handguns, that they're concealable, that it was argued exactly the opposite from what you're arguing was argued in -- in Heller itself?",
+"before": "gorsuch: I understand that. But you're saying it is possible that -- that -- that -- that the Colt revolver could have been banned. And that's -- that -- that -- that's an interesting point. Thank you."
+},
+{
+"turn": 586,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "139:25",
+"text": "It was talking about mass death committed with handguns in the District of Columbia.",
+"before": "prelogar: ct, it didn't try to invoke that regulatory tradition. It wasn't talking about launcegays and crossbows and pocket dags and steelets and Bowie knives and trap guns and slungshots. It it was not focused on the specific --"
+},
+{
+"turn": 588,
+"justice": "roberts",
+"to": "prelogar",
+"page_line": "141:1",
+"text": "Thank you, counsel. What is your understanding of the common use test? Does it refer to common in the sense of broad, a -- a large percentage of the population, or does it refer to common use as a typical sort of use with -- as a -- as a means of self-defense?",
+"before": "prelogar: reas. So I don't think anyone in Heller understood the case to implicate this particular regulatory tradition. This is the first time this Court has the opportunity to actually consider what the tradition is composed of."
+},
+{
+"turn": 590,
+"justice": "roberts",
+"to": "prelogar",
+"page_line": "141:13",
+"text": "So it's not just me? (Laughter.)",
+"before": "prelogar: So I think actually there's some ambiguity in this Court's case law in particular about that reference to common use."
+},
+{
+"turn": 592,
+"justice": "roberts",
+"to": "prelogar",
+"page_line": "142:19",
+"text": "Okay. In terms of common use, in terms of the breadth of use, the -- the number is a somewhere around more than 20 million, would it matter if an even broader percentage of the population used these for permissible purposes, whether target practice or -- or self-defense?",
+"before": "prelogar: tradition were very prevalent, were very popular, and never -- and were used for self-defense. I mean, that certainly describes Bowie knives, small concealable handguns, and before the Founding, launcegays and crossbows."
+},
+{
+"turn": 595,
+"justice": "thomas",
+"to": "prelogar",
+"page_line": "144:2",
+"text": "Yes. Just your back and forth with Justice Gorsuch reminds me of this. There was an 1893 Florida law that regulated and, to a great extent on discretionary basis, banned the use of Winchester repeater rifles. I was curious as to why you did not use that as a comparator?",
+"before": "roberts: Thank you, counsel. Justice Thomas?"
+},
+{
+"turn": 600,
+"justice": "sotomayor",
+"to": "prelogar",
+"page_line": "144:19",
+"text": "This \"in common use\" issue is so difficult and has so many line-drawing problems. I was surprised to learn in my research in this case that there are currently 175,000 machine guns owned by citizens who are not in the military and who are not law enforcement because they bought the guns before the bans were instituted, correct?",
+"before": "roberts: Justice Alito? Justice Sotomayor?"
+},
+{
+"turn": 606,
+"justice": "sotomayor",
+"to": "prelogar",
+"page_line": "145:8",
+"text": "And -- and those guns are largely being used for self-defense, correct?",
+"before": "prelogar: Counting law --"
+},
+{
+"turn": 608,
+"justice": "sotomayor",
+"to": "prelogar",
+"page_line": "145:15",
+"text": "Or target practice, which is what many -- many of these types of rifles are being used for, correct?",
+"before": "prelogar: Well, I -- I don't hear about machine guns being used each and every day. So, yes, I would assume many of the 200,000 machine guns --"
+},
+{
+"turn": 612,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "145:23",
+"text": "I think I want to take you back to the question of whether you have sufficiently shown a tradition of prohibitions on the possession of such weapons. In other words, taking for granted that you have shown a lot about regulation of unusually dangerous weapons, but whether the right thing to do here, I think, is -- is -- one possibility is to say, well, you know, Connecticut should go back to the drawing board, and it can regulate these weapons up the wazoo, as long as it doesn't ban their possession entirely. And what you would think of that approach to the historical tradition that you've laid out?",
+"before": "roberts: Justice Kagan?"
+},
+{
+"turn": 614,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "147:22",
+"text": "Well, Justice Kavanaugh suggested that maybe he won't be persuaded by a possession ban either, that he can go out and bay a gun someplace else.",
+"before": "prelogar: e AR-15 is specifically designed to threaten that kind of situation. The only thing that can possibly guard against these risks is to actually prevent the person from getting their hands on the weapon in the first place."
+},
+{
+"turn": 618,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "148:14",
+"text": "I was suggesting that in making the point that schools can't rely on laws to ensure that guns stay out of the hands of dangerous people. So that was the only reason.",
+"before": "roberts: Justice Kavanaugh?"
+},
+{
+"turn": 619,
+"justice": "kagan",
+"to": "prelogar",
+"page_line": "148:19",
+"text": "Sorry. I wasn't suggesting anything other. (Laughter.)",
+"before": "kavanaugh: I was suggesting that in making the point that schools can't rely on laws to ensure that guns stay out of the hands of dangerous people. So that was the only reason."
+},
+{
+"turn": 620,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "148:22",
+"text": "On the -- on the unusually dangerous test that you would have us apply, I mean, I think they're all dangerous if used by the wrong person for the wrong purposes. All guns can be dangerous. So just as succinctly as you can, again, what makes it unusually dangerous? I realize this kind of line-drawing is -- is challenging, but have at it.",
+"before": "kagan: Sorry. I wasn't suggesting anything other. (Laughter.)"
+},
+{
+"turn": 624,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "150:16",
+"text": "The concealed feature of handguns is what is the reason, I think, and the ease of use is the reason it's used in the vast number of murders that are committed every day in the United States. That -- that presents -- I mean, I don't know what to do about that. You're accepting Heller as correctly decided, I assume.",
+"before": "prelogar: -- other thing you can look at is the breadth of the law."
+},
+{
+"turn": 630,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "151:11",
+"text": "Counsel in Heller itself said that's what differentiated handguns from rifles and shotguns, was that exact feature. In any event, AR-15s, are they useful for self-defense?",
+"before": "prelogar: And we do know this is a narrow category."
+},
+{
+"turn": 636,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "153:13",
+"text": "On your public safety -- two more. On your public-safety general theme, which I understand, how relevant is it that about 40 states allow AR-15s? Are those states less safe? How -- how should we factor that in, think about it?",
+"before": "prelogar: AR-15-style rifle that doesn't fit within these parameters if you take away the features that you're not probably going to need for the self-defense situation but that you very much would want if you're the mass shooter."
+},
+{
+"turn": 640,
+"justice": "kavanaugh",
+"to": "prelogar",
+"page_line": "154:18",
+"text": "To the extent you're arguing unusually dangerous, which is, you know, unusually unsafe, is it not relevant to look at what's going on in states that allow AR-15s as compared to states that prohibit AR-15s?",
+"before": "prelogar: -- to say that you can't do it if other states aren't doing it."
+},
+{
+"turn": 643,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "155:16",
+"text": "So you heard earlier discussions of is this more like a handgun or more like a machine gun? Do you think that's a relevant way to think about it? And, if so, how -- how -- why does that matter?",
+"before": "roberts: Justice Barrett? Justice Jackson?"
+},
+{
+"turn": 645,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "156:11",
+"text": "I mean, in it -- in its creation, didn't it start automatic and then -- maybe I don't have that right.",
+"before": "prelogar:  of the line. It is identical to the M-16 except for the selective-fire button. So, yes, it cannot fire fully auto by itself, although with bump stocks you can achieve the same rate of fire or an equivalent rate of fire."
+},
+{
+"turn": 647,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "157:14",
+"text": "Such that -- That's why the military only uses the M-16 or is instructed to on semi-automatic mode.",
+"before": "prelogar: answer clearly has to be no, because you can still achieve high, enormously high rates of fire using an AR-15 on its semi-automatic mode, and, in fact, the fire can be even more accurate and, therefore, even more lethal."
+},
+{
+"turn": 648,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "157:18",
+"text": "Yeah. So -- so if we're just looking at the way this was developed, it isn't really a linear descendant of the handgun, right?",
+"before": "jackson: Such that -- That's why the military only uses the M-16 or is instructed to on semi-automatic mode."
+},
+{
+"turn": 650,
+"justice": "jackson",
+"to": "prelogar",
+"page_line": "158:2",
+"text": "So I also don't want to lose sight of the fact that any time this Court strikes down a duly enacted statute as unconstitutional, it's a pretty big deal. Because we have a community that has actually, as you said before, made its own determination with respect to what it thinks is important here. Its will has been -- its will is actually reflected in the ban. And so what do you think about the conversations we had earlier about assessing the will with respect to the consumerism, with respect to how many people have purchased it versus the will of the people who actually decided that, in this community, it is going to be banned?",
+"before": "prelogar: I think it -- I think it has much more in common with the M-16, which is really its sister rifle. I mean, it -- they are not identical twins, but they are at least fraternal twins, I would say."
+},
+{
+"turn": 653,
+"justice": "roberts",
+"to": "prelogar",
+"page_line": "159:22",
+"text": "Thank you, counsel. Rebuttal, Mr. Patterson?",
+"before": "jackson: Thank you."
+},
+{
+"turn": 655,
+"justice": "roberts",
+"to": "rebuttal",
+"page_line": "162:7",
+"text": "Thank you, counsel. The case is submitted. (Whereupon, at 12:22 p.m., the case",
+"before": "patterson: \"If cowardly and dishonorable men sometimes shoot unarmed men with army pistols or guns, the evil must be prevented by the penitentiary and gallows, not by a general deprivation of a constitutional privilege.\" Thank you."
+}
+]

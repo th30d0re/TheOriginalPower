@@ -1,0 +1,1773 @@
+[
+  {
+    "turn": 0,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Opens session stating \"We will hear argument this morning\""
+  },
+  {
+    "turn": 2,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks open methodology question: \"what's our first inquiry?\""
+  },
+  {
+    "turn": 4,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Highlights absence of \"historical basis for banning mere possession\""
+  },
+  {
+    "turn": 6,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Sets carrying aside to focus on \"Mere possession in the home\""
+  },
+  {
+    "turn": 8,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests scope asking \"Can you ban the carrying\" publicly"
+  },
+  {
+    "turn": 10,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses \"a direct question\" on banning carry \"anywhere in public\""
+  },
+  {
+    "turn": 12,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Corrects pronoun to \"the state\" and repeats question"
+  },
+  {
+    "turn": 14,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Cites victims \"pulverized\" and asks why gun isn't \"too dangerous\""
+  },
+  {
+    "turn": 16,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Doubts public carry frequency: \"How many AR-15s do you see\""
+  },
+  {
+    "turn": 18,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses rarity of people who \"carry those in public for self-defense\""
+  },
+  {
+    "turn": 20,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Suggests public alarm: \"wouldn't scare you\" seeing rifle \"outside the courtroom?\""
+  },
+  {
+    "turn": 22,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Introduces timing hypothetical: \"what if this were enacted in 1990?\""
+  },
+  {
+    "turn": 24,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tests timing problem if rifles \"were not in common use\" then"
+  },
+  {
+    "turn": 26,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Says \"common use doesn't seem to make much sense\" under reply"
+  },
+  {
+    "turn": 28,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions claim firearm \"was in common use at the turn\""
+  },
+  {
+    "turn": 32,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Pushes on vague word \"around\" while \"trying to get a handle\""
+  },
+  {
+    "turn": 36,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Rejects low-count protection: \"a thousand\" is \"not common use\""
+  },
+  {
+    "turn": 38,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions shifting \"common\" away from \"the extent of use\""
+  },
+  {
+    "turn": 41,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Redirects exchange: \"trying to go the other way\""
+  },
+  {
+    "turn": 43,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Restates counsel's numeric premise: \"millions and millions of people\""
+  },
+  {
+    "turn": 45,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tests low-ownership boundary: \"what if there are 3,000 people?\""
+  },
+  {
+    "turn": 47,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Forecloses low threshold: \"not going to say 3,000 people is common\""
+  },
+  {
+    "turn": 49,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Reframes hypothetical where \"a kind of weapon comes on the market\""
+  },
+  {
+    "turn": 51,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Sets day-one premise: \"just on the market\" before wide adoption"
+  },
+  {
+    "turn": 53,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions whether brand-new weapon is \"automatically in common use\""
+  },
+  {
+    "turn": 55,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Calls reply \"designed to avoid\" whether new \"machine guns\" were protected"
+  },
+  {
+    "turn": 57,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Challenges rule penalizing legislatures awaiting \"the benefit of experience\""
+  },
+  {
+    "turn": 59,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Presses protection holding \"no matter how dangerous that arm proved\""
+  },
+  {
+    "turn": 61,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Cut-off opening fragment: \"I have to tell you I --\""
+  },
+  {
+    "turn": 62,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Tests if unrepealed federal ban meant \"you wouldn't have a case\""
+  },
+  {
+    "turn": 66,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Turns counsel's \"explanation that you just gave\" against 1994 claim"
+  },
+  {
+    "turn": 68,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Doubts knowing popular judgment \"unless we're looking at legislation\""
+  },
+  {
+    "turn": 70,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Exposes contradiction: \"don't understand your argument about common use\""
+  },
+  {
+    "turn": 72,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Contrasts \"surveying these people\" with will \"reflected by the legislation\""
+  },
+  {
+    "turn": 74,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Pins counsel back to numbers: \"So it is the prevalence\""
+  },
+  {
+    "turn": 76,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses for non-numerical proof: \"what else could there be?\""
+  },
+  {
+    "turn": 78,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Suggests \"unusual\" refers to \"the features of the weapon\""
+  },
+  {
+    "turn": 80,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Faults counsel for \"changing the definition\" away from functional difference"
+  },
+  {
+    "turn": 82,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Insists on functional answer: \"why isn't it unusual in that sense?\""
+  },
+  {
+    "turn": 86,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks factual question on \"how many people use these\" hunting"
+  },
+  {
+    "turn": 88,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Dismisses hunting utility because rifle \"pulverizes whatever it hits\""
+  },
+  {
+    "turn": 90,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Asserts self-defense use is \"an infinitesimally small number\""
+  },
+  {
+    "turn": 92,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Brushes off surveys and asks for \"proven incidents of self-defense\""
+  },
+  {
+    "turn": 94,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Interrupted start citing statistic: \"I saw the number, and it was\""
+  },
+  {
+    "turn": 96,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Cites Heller allowing bans on weapons \"most useful in military service\""
+  },
+  {
+    "turn": 98,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Asks why rifle isn't \"every bit as dangerous\" as machine guns"
+  },
+  {
+    "turn": 100,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Transitions to seriatim questioning: \"Thank you, counsel. Justice Thomas?\""
+  },
+  {
+    "turn": 101,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Helps show civilians could previously \"purchase a similar semiautomatic rifle\""
+  },
+  {
+    "turn": 105,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Prompts counsel on \"prior military ones\" sold to civilians"
+  },
+  {
+    "turn": 107,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites favorable Garand comparison: \"in what way did they differ\""
+  },
+  {
+    "turn": 109,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Supplies helpful distinction: \"standard magazine, isn't that correct?\""
+  },
+  {
+    "turn": 111,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Tees up history that Garands were \"widely purchased by civilians\""
+  },
+  {
+    "turn": 118,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Clarifies counsel's proposed line: \"So the difference is the automatic fire?\""
+  },
+  {
+    "turn": 120,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Counters military-fire claim: \"But they prefer the AR-15\""
+  },
+  {
+    "turn": 122,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses military preference for \"that kind of semiautomatic rifle\""
+  },
+  {
+    "turn": 124,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Rebuts counsel by citing \"what the Army field manual says\""
+  },
+  {
+    "turn": 126,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Links military preference to lethality: \"kill more people faster?\""
+  },
+  {
+    "turn": 128,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Declares rifle \"most effective for the number of people\" killed"
+  },
+  {
+    "turn": 130,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Rebuts consensus claim: \"vast majority of Americans have not chosen\""
+  },
+  {
+    "turn": 132,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Stresses ban states represent \"a third of the population\""
+  },
+  {
+    "turn": 134,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Unfinished pivot remark: \"They're good sport, but they're also --\""
+  },
+  {
+    "turn": 136,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Cites mass shootings and calls gun \"closer to an M-16\""
+  },
+  {
+    "turn": 138,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Rejects handgun parallel given casualty \"number that have happened with AR-15s\""
+  },
+  {
+    "turn": 144,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Frames \"18 million compared to 277 million\" as \"a small percentage\""
+  },
+  {
+    "turn": 146,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Says gun-owning \"minority\" is \"trumping the right\" to self-protection"
+  },
+  {
+    "turn": 150,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Stresses removing a \"dangerous weapon is what a legislature can do\""
+  },
+  {
+    "turn": 152,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Narrows ban scope as targeting \"a particular type of weapon\""
+  },
+  {
+    "turn": 155,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Probes claim rifle was common from \"moment that it was put\""
+  },
+  {
+    "turn": 157,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Refuses sidestep: \"no, it's very important to understand\""
+  },
+  {
+    "turn": 159,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses mechanics since \"You're hinging everything on the common use test\""
+  },
+  {
+    "turn": 161,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Pins counsel on day-one entry: \"Is it in common use?\""
+  },
+  {
+    "turn": 165,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tests day-one rule when \"machine guns are put on the market\""
+  },
+  {
+    "turn": 169,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Asks why day-one machine guns are \"not in common use because?\""
+  },
+  {
+    "turn": 173,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Reduces test to line \"between semiautomatic fire and automatic fire\""
+  },
+  {
+    "turn": 175,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Questions why \"just one feature\" marks \"the constitutional dividing line\""
+  },
+  {
+    "turn": 177,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Cut-off transitional remark: \"I mean, you say that people --\""
+  },
+  {
+    "turn": 179,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Catches departure from premise: \"I stipulated that this was day one\""
+  },
+  {
+    "turn": 181,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Forecloses popularity answer: \"had not made their choice on day one\""
+  },
+  {
+    "turn": 183,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Bridges to next rationale: \"brings us to your second answer\""
+  },
+  {
+    "turn": 185,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Reframes machine-gun rule around \"legislative determination built solely on dangerousness\""
+  },
+  {
+    "turn": 189,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Faults circular return to popularity after \"you admitted that popularity can't\""
+  },
+  {
+    "turn": 191,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Insists \"the question is dangerousness\" and legislative reach"
+  },
+  {
+    "turn": 193,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Presses whether \"no matter what empirical evidence exists, the state cannot act?\""
+  },
+  {
+    "turn": 195,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Faults \"popularity test\" for failing to explain regulable \"machine guns\""
+  },
+  {
+    "turn": 197,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Locks in concession: \"regulable by your own admission on the first day\""
+  },
+  {
+    "turn": 201,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Critiques both \"counting up numbers today\" and \"automatically regulable\" extremes"
+  },
+  {
+    "turn": 203,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Steers counsel from numbers back to \"talking about the test\""
+  },
+  {
+    "turn": 205,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Offers helpful \"linear descendent\" test for \"self-defense and militia purposes\""
+  },
+  {
+    "turn": 207,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Guides counsel showing \"the semiautomatic shotgun meets that standard\""
+  },
+  {
+    "turn": 209,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Solves day-one objection \"even though nobody owns it\" initially"
+  },
+  {
+    "turn": 211,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Supplies machine-gun distinction: \"not useful for self-defense purposes\""
+  },
+  {
+    "turn": 217,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks framing question on \"AR-15\" versus \"broader category of semiautomatic rifles\""
+  },
+  {
+    "turn": 219,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites affirmative case on \"usefulness of the AR-15 for self-defense\""
+  },
+  {
+    "turn": 221,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites rebuttal to \"other side's theme\" on handgun availability"
+  },
+  {
+    "turn": 223,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Clarifies counsel's comparison: \"saying that handguns are more dangerous\""
+  },
+  {
+    "turn": 225,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Highlights \"handguns are used in the vast majority of violent crimes\""
+  },
+  {
+    "turn": 227,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Elicits broad ownership statistic: \"how many households in America\""
+  },
+  {
+    "turn": 229,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Narrows dispute favorably: \"the magazine issue is distinct\""
+  },
+  {
+    "turn": 233,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Pushes counsel on favoring market over \"deference to the legislature\""
+  },
+  {
+    "turn": 235,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tells counsel \"you have a line-drawing problem\" on \"common use\""
+  },
+  {
+    "turn": 237,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Sets premise asking agreement \"that mass shootings are a problem\""
+  },
+  {
+    "turn": 239,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Pairs legislative response need with Heller barring handgun \"categorical ban\""
+  },
+  {
+    "turn": 241,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests permissible alternatives: \"do you agree that red flag laws\" work"
+  },
+  {
+    "turn": 243,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests alternative measure: \"schools could be designated as sensitive spaces?\""
+  },
+  {
+    "turn": 245,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Cuts off evasion impatiently: \"I know. I know. But\""
+  },
+  {
+    "turn": 247,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Faults rigid stance: \"leave the legislature without a lot of options\""
+  },
+  {
+    "turn": 249,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Bars 1791-only dodge when addressing \"the Bowie knives evidence\""
+  },
+  {
+    "turn": 251,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Stipulates premise: \"say I think the Bowie knife evidence is relevant\""
+  },
+  {
+    "turn": 253,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Notes Bowie decisions struck bans yet allowed \"prohibiting the sale\""
+  },
+  {
+    "turn": 255,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Asks if Bowie laws justify \"restrictions on the purchase or carry\""
+  },
+  {
+    "turn": 257,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Incomplete lead-in question: \"those were the kinds of things\""
+  },
+  {
+    "turn": 259,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Confirms uncontested narrow limit: \"banning the sale to minors?\""
+  },
+  {
+    "turn": 264,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Challenges lineage test since rifle came from \"M-16 automatic scenario\""
+  },
+  {
+    "turn": 266,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Interrupted question fragment: \"Would you have made -- would you\""
+  },
+  {
+    "turn": 270,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Stresses gun was \"developed first for the military\" before removing automatic"
+  },
+  {
+    "turn": 272,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Brief mid-exchange acknowledgment: \"I understand it's in a different class\""
+  },
+  {
+    "turn": 273,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Insists lineage inquiry asks \"what is it descended from\""
+  },
+  {
+    "turn": 275,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Faults \"linear descendant test\" for ignoring \"actual development of the weapon\""
+  },
+  {
+    "turn": 279,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Questions how \"common use being the be all\" fits Bruen"
+  },
+  {
+    "turn": 283,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Points out historically \"very popular items were still banned\""
+  },
+  {
+    "turn": 287,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Comments skeptically on \"the many, many steps\" behind counsel's test"
+  },
+  {
+    "turn": 289,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Cites banned \"Bowie knives and trap guns\" where popularity wasn't asked"
+  },
+  {
+    "turn": 295,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes evasiveness: \"not sure how this is answering common use\""
+  },
+  {
+    "turn": 302,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks if proof belongs at \"step 1\" or \"step 2\""
+  },
+  {
+    "turn": 304,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Highlights government burden of \"proving unusual and dangerous at step 2\""
+  },
+  {
+    "turn": 306,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Calls counsel \"confused\" while prompting weapon is \"presumptively covered\""
+  },
+  {
+    "turn": 308,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks open doctrinal question: \"what must the government demonstrate?\""
+  },
+  {
+    "turn": 310,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Presses beyond generalities on \"what must the government show?\""
+  },
+  {
+    "turn": 312,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Prompts step-two burden: showing weapon \"is dangerous and unusual?\""
+  },
+  {
+    "turn": 314,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Re-anchors baseline that weapon is \"presumptively covered at step 1\""
+  },
+  {
+    "turn": 316,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Presses repeatedly: \"What does the government have to show\""
+  },
+  {
+    "turn": 318,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Prompts weapon-specific focus: \"What is the nature of the weapon?\""
+  },
+  {
+    "turn": 320,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Continues pressing step-two standard: \"what do they have to show?\""
+  },
+  {
+    "turn": 322,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Places burden on regulator \"to prove the opposite at step 2\""
+  },
+  {
+    "turn": 324,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Argues safe harbor pushes states to \"ban everything on day one\""
+  },
+  {
+    "turn": 326,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Says \"you're losing me\" and presses \"too unusually dangerous\" principle"
+  },
+  {
+    "turn": 328,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Reads Heller as excluding \"grade-A military technology\" regardless of buyers"
+  },
+  {
+    "turn": 330,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Calls barring bans on \"super-dangerous qualities\" \"inconceivable to me\""
+  },
+  {
+    "turn": 332,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Mocks consumer-choice rule with \"hand-grenade launchers, well, too bad\""
+  },
+  {
+    "turn": 334,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Polite interruption fragment: \"Can I -- can I ask --\""
+  },
+  {
+    "turn": 336,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites precedent case grouping rifles with protected \"semiautomatic handguns\""
+  },
+  {
+    "turn": 340,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Highlights modern \"single shooter\" inflicting \"a large number of casualties\""
+  },
+  {
+    "turn": 342,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Undercuts founding analog asking \"how many shooters\" committed Boston Massacre"
+  },
+  {
+    "turn": 344,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Distinguishes Boston Massacre as involving \"more than one\" shooter"
+  },
+  {
+    "turn": 347,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests step-two method asking about \"higher level of generality\""
+  },
+  {
+    "turn": 351,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes Heller sources disjunctive wording makes test \"hard to defend\""
+  },
+  {
+    "turn": 353,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Doubts narrow M-16 line: \"Only because of its continuous fire?\""
+  },
+  {
+    "turn": 357,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses whether \"bump stocks and forced reset triggers\" permit bans"
+  },
+  {
+    "turn": 359,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Notes conversion parts \"can be 3D-printed at home,\" hindering narrow laws"
+  },
+  {
+    "turn": 361,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Notes M-16 is also \"a linear descendant\" enabling \"mass killings\""
+  },
+  {
+    "turn": 363,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Says \"you're missing my point\" about guns causing \"mass killings\""
+  },
+  {
+    "turn": 365,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Rejects handgun comparison: \"not on the scale that these have\""
+  },
+  {
+    "turn": 367,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Insists handguns produce nothing \"close to the scale\""
+  },
+  {
+    "turn": 375,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks open scope question on permissible \"lesser regulations\""
+  },
+  {
+    "turn": 383,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "friendly",
+    "why": "Doubts \"numbers question\" and tests \"linear descendent\" dual-use approach"
+  },
+  {
+    "turn": 385,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Offers \"potential line\" separating \"semi-automatic and automatic fire\""
+  },
+  {
+    "turn": 387,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Supplies machine-gun distinction: \"might not be useful for self-defense\""
+  },
+  {
+    "turn": 389,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Undercuts lethality test via historical \"rifle,\" \"revolver,\" and \"semi-automatic handgun\""
+  },
+  {
+    "turn": 391,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "friendly",
+    "why": "Shares lighthearted quip: \"I hope it is responsive.\""
+  },
+  {
+    "turn": 395,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "friendly",
+    "why": "Jokes warmly that counsel \"managed to work in blaggard too\""
+  },
+  {
+    "turn": 398,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites showing rifles win even under \"especially dangerous\" test"
+  },
+  {
+    "turn": 400,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests hypothetical factor: \"Why do you need semi-automatic rifles\""
+  },
+  {
+    "turn": 402,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Notes \"all guns are dangerous\" and homeowners \"appreciate having these\""
+  },
+  {
+    "turn": 404,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites reassuring options for \"how schools can protect themselves\""
+  },
+  {
+    "turn": 406,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Argues \"even if a state bans all guns,\" criminals still get them"
+  },
+  {
+    "turn": 408,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Notes risk persists even if nation \"banned all guns\""
+  },
+  {
+    "turn": 410,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Invites concrete security measures: \"what should schools do\""
+  },
+  {
+    "turn": 412,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Prompts non-ban school security measure: \"Does that include magnetometers\""
+  },
+  {
+    "turn": 414,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Supplies factual estimate: \"think 10 percent of schools have those\""
+  },
+  {
+    "turn": 418,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions treating \"common use\" as \"independent of the dangerous and unusual\""
+  },
+  {
+    "turn": 422,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Critiques test where dangerousness \"doesn't do any work\""
+  },
+  {
+    "turn": 424,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Faults \"common use test\" and floats targeted \"how and the why\""
+  },
+  {
+    "turn": 426,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests non-ban middle ground: \"heavily regulate it, maybe like the Bowie\""
+  },
+  {
+    "turn": 428,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Tests non-ban options like \"red flag laws\" and \"licensing requirements\""
+  },
+  {
+    "turn": 430,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Pushes broad regulatory power: \"maybe regulate the heck out of it\""
+  },
+  {
+    "turn": 432,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses counsel to accept \"heightening restrictions, maybe extra taxes\""
+  },
+  {
+    "turn": 434,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Acknowledges counsel holding line: \"wouldn't expect you to concede that\""
+  },
+  {
+    "turn": 440,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "hostile",
+    "why": "Calls government's amicus intervention \"pretty stunning\" given \"grave threat\""
+  },
+  {
+    "turn": 442,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses counsel on accepting \"increased threatened risk to law enforcement?\""
+  },
+  {
+    "turn": 446,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Challenges \"handgun category\" since rifles prove \"more effective\" in lethality"
+  },
+  {
+    "turn": 448,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Argues design and operation make rifle \"closer to a machine gun\""
+  },
+  {
+    "turn": 453,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Demands \"a single instance\" historically banning \"a firearm in the home\""
+  },
+  {
+    "turn": 455,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Rejects affray analog: \"in your home, you're not creating terror\""
+  },
+  {
+    "turn": 459,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Dismisses slungshot analog as \"basically a rock in a sock\""
+  },
+  {
+    "turn": 461,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Distinguishes pistol laws aimed where \"only criminals carry these things\""
+  },
+  {
+    "turn": 463,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Exposes missing precedent: \"Were any of those weapons banned in the home?\""
+  },
+  {
+    "turn": 465,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "friendly",
+    "why": "Invites counsel to address \"the how and why\" framework"
+  },
+  {
+    "turn": 468,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Politely yields mid-question: \"What about the how -- oh, sorry.\""
+  },
+  {
+    "turn": 470,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Brief lead-in remark: \"going to ask you about the how\""
+  },
+  {
+    "turn": 472,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Notes missing home-ban history, asking \"Why not a narrower targeted how\""
+  },
+  {
+    "turn": 474,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Says \"don't understand how you can get around Heller\" on handguns"
+  },
+  {
+    "turn": 476,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Challenges wounding claim as \"a hotly disputed empirical point\""
+  },
+  {
+    "turn": 478,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Cites surgical study that \"drew exactly the opposite conclusion\""
+  },
+  {
+    "turn": 482,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Cut-off attempt to restate question: \"Well, what I said was\""
+  },
+  {
+    "turn": 484,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Insists point is \"hotly disputed\" and demands \"your best authority\""
+  },
+  {
+    "turn": 486,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses counsel for empirical proof: \"Can you cite a study\""
+  },
+  {
+    "turn": 488,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Dismisses declarations as \"just anecdotal statements\" and demands \"a study\""
+  },
+  {
+    "turn": 492,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes \"9-millimeter semiautomatic handgun\" may also \"penetrate ordinary household walls\""
+  },
+  {
+    "turn": 496,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Notes distance accuracy and Kevlar penetration apply to \"ordinary hunting rifles\""
+  },
+  {
+    "turn": 499,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions how rifle \"accuracy at a distance\" matters in \"school shooting\""
+  },
+  {
+    "turn": 501,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Defers point briefly: \"Well, I'll get to that\""
+  },
+  {
+    "turn": 503,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Doubts accuracy advantage when target is \"15 or 20 feet away\""
+  },
+  {
+    "turn": 505,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Stops pivot to recoil, insisting on \"one thing\" first"
+  },
+  {
+    "turn": 509,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions if accepting \"high capacity magazine\" is \"any different\" on pistols"
+  },
+  {
+    "turn": 511,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tests pistol comparison asking \"standard capacity for a Glock 19\""
+  },
+  {
+    "turn": 513,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Cut-off start before supplying figure: \"Well, I think it's\""
+  },
+  {
+    "turn": 517,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Corrects counsel's pistol capacity guess: \"it's 15, I believe\""
+  },
+  {
+    "turn": 521,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Questions capacity gap given quick reload to \"insert a new one\""
+  },
+  {
+    "turn": 523,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Doubts fast reload differs from \"a Glock 19\""
+  },
+  {
+    "turn": 525,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses reload comparison with common pistol \"SIG SAUER 365\""
+  },
+  {
+    "turn": 527,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Equates semiautomatic rate with how fast \"the shooter can pull the trigger\""
+  },
+  {
+    "turn": 530,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Reduces indoor lethality to \"muzzle energy,\" calling difference \"hotly disputed\""
+  },
+  {
+    "turn": 534,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Tees up share of \"horrific school mass shootings\" using AR-15s"
+  },
+  {
+    "turn": 536,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Interrupted question start: \"Is it -- is it --\""
+  },
+  {
+    "turn": 538,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Rejects \"feature by feature\" test; calls rifle \"the weapon of choice\""
+  },
+  {
+    "turn": 540,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Politely yields floor: \"I cut off your sentence. Finish your sentence.\""
+  },
+  {
+    "turn": 542,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Jabs mass-shooter preference claim as \"your version of the common use\""
+  },
+  {
+    "turn": 544,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Questions whether shooters preferring gun is \"a ground for\" banning"
+  },
+  {
+    "turn": 548,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Calls out retreat: \"now you've gone back to technical capabilities\""
+  },
+  {
+    "turn": 550,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Helps define \"unusual\" via \"the design and the technical capabilities\""
+  },
+  {
+    "turn": 557,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Argues counsel's test could have banned \"rifles,\" \"revolver,\" and \"semi-automatic handguns\""
+  },
+  {
+    "turn": 561,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Presses \"Why not?\" since pistols were \"a big technological change\""
+  },
+  {
+    "turn": 563,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Cites \"Colt revolver\" standing out as \"more effective and deadly\""
+  },
+  {
+    "turn": 567,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Blocks pivot to pocket pistols: \"The Colt revolver is what I'm talking\""
+  },
+  {
+    "turn": 569,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Stresses \"Colt revolver was a revolution\" and \"enormously more dangerous\""
+  },
+  {
+    "turn": 573,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Incredulously highlights implication: \"they could have banned the Colt revolver?\""
+  },
+  {
+    "turn": 575,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "skeptical",
+    "why": "Cut-off reaction fragment: \"I think that's -- I think that's\""
+  },
+  {
+    "turn": 583,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Locks in damaging concession that \"the Colt revolver could have been banned\""
+  },
+  {
+    "turn": 584,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Notes Heller protected handguns despite \"uniquely dangerous\" claim and murders"
+  },
+  {
+    "turn": 586,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Rebuts Heller distinction, citing \"mass death committed with handguns\""
+  },
+  {
+    "turn": 588,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks counsel's \"understanding of the common use test\""
+  },
+  {
+    "turn": 590,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "friendly",
+    "why": "Shares lighthearted joke on ambiguity: \"So it's not just me?\""
+  },
+  {
+    "turn": 592,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Tests if ban holds past \"20 million\" with \"even broader percentage\""
+  },
+  {
+    "turn": 595,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks why counsel omitted \"1893 Florida law\" as \"a comparator\""
+  },
+  {
+    "turn": 600,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Undercuts common-use numbers citing \"175,000 machine guns owned by citizens\""
+  },
+  {
+    "turn": 606,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Builds machine-gun counterexample: \"largely being used for self-defense, correct?\""
+  },
+  {
+    "turn": 608,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Equates machine-gun \"target practice\" with how \"these types of rifles\" are used"
+  },
+  {
+    "turn": 612,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Floats telling Connecticut to \"go back to the drawing board\" on possession"
+  },
+  {
+    "turn": 614,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "neutral",
+    "why": "Notes buyer \"can go out and bay a gun someplace else\""
+  },
+  {
+    "turn": 618,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Clarifies earlier remark: \"schools can't rely on laws\" alone"
+  },
+  {
+    "turn": 619,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Collegial aside with laughter: \"wasn't suggesting anything other\""
+  },
+  {
+    "turn": 620,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes \"All guns can be dangerous\" and calls \"line-drawing\" challenging"
+  },
+  {
+    "turn": 624,
+    "harder_for": "respondents",
+    "strength": 2,
+    "tone": "skeptical",
+    "why": "Presses handgun \"vast number of murders\" alongside \"accepting Heller\""
+  },
+  {
+    "turn": 630,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes \"Counsel in Heller\" argued opposite and asks about \"self-defense\""
+  },
+  {
+    "turn": 636,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Notes \"about 40 states allow AR-15s\" and asks if \"less safe\""
+  },
+  {
+    "turn": 640,
+    "harder_for": "respondents",
+    "strength": 1,
+    "tone": "skeptical",
+    "why": "Presses comparing \"states that allow AR-15s\" with states prohibiting them"
+  },
+  {
+    "turn": 643,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Asks if rifle is \"more like a handgun\" or machine gun"
+  },
+  {
+    "turn": 645,
+    "harder_for": "challengers",
+    "strength": 1,
+    "tone": "friendly",
+    "why": "Prompts military origin: \"in its creation, didn't it start automatic\""
+  },
+  {
+    "turn": 647,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Reinforces counsel: military is \"instructed to on semi-automatic mode\""
+  },
+  {
+    "turn": 648,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Supplies rebuttal: \"isn't really a linear descendant of the handgun, right?\""
+  },
+  {
+    "turn": 650,
+    "harder_for": "challengers",
+    "strength": 2,
+    "tone": "friendly",
+    "why": "Champions community \"will is actually reflected in the ban\" over \"consumerism\""
+  },
+  {
+    "turn": 653,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Calls rebuttal speaker: \"Thank you, counsel. Rebuttal, Mr. Patterson?\""
+  },
+  {
+    "turn": 655,
+    "harder_for": "neither",
+    "strength": 0,
+    "tone": "neutral",
+    "why": "Closes argument session: \"Thank you, counsel. The case is submitted.\""
+  }
+]

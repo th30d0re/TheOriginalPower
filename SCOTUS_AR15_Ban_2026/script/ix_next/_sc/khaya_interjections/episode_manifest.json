@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "episode_id": "khaya_interjections",
+  "source_file": "SCOTUS_AR15_Ban_2026/script/KHAYA_v_COOK_COUNTY.md",
+  "model_id": "prince-canuma/Kokoro-82M",
+  "engine": "archive, omnivoice",
+  "sample_rate": 48000,
+  "created_at": "2026-12-03T02:17:43.790792Z",
+  "speakers": [
+    {
+      "speaker_id": "oral_argument",
+      "display_name": "Oral Argument",
+      "voice": "unknown",
+      "turn_count": 1,
+      "engine": "archive",
+      "character_profile": "Official audio, Supreme Court of the United States, December 2, 2026"
+    },
+    {
+      "speaker_id": "emmanuel_theodore",
+      "display_name": "Emmanuel Theodore",
+      "voice": "unknown",
+      "turn_count": 2,
+      "engine": "omnivoice",
+      "character_profile": "Host and author of The Original Power"
+    }
+  ],
+  "turns": [
+    {
+      "turn_index": 0,
+      "turn_id": "4b2f251892b1fadb",
+      "speaker_id": "oral_argument",
+      "source_timestamp": "00:00",
+      "segments": [],
+      "start_ms": 0,
+      "end_ms": 0
+    },
+    {
+      "turn_index": 1,
+      "turn_id": "492bcf1828d1a8e6",
+      "speaker_id": "emmanuel_theodore",
+      "source_timestamp": "00:32",
+      "segments": [],
+      "start_ms": 0,
+      "end_ms": 0
+    },
+    {
+      "turn_index": 2,
+      "turn_id": "364c8ec2fcd02611",
+      "speaker_id": "emmanuel_theodore",
+      "source_timestamp": "00:51",
+      "segments": [],
+      "start_ms": 0,
+      "end_ms": 0
+    }
+  ]
+}

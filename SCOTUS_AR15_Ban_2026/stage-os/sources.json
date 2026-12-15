@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sar_registry",
+    "label": "Small Arms Review, machine gun registry counts",
+    "url": "https://smallarmsreview.com/?p=34663"
+  },
+  {
+    "id": "cdc_state_homicide",
+    "label": "CDC, gun deaths by state",
+    "url": "https://data.cdc.gov/resource/fpsi-y8tj"
+  },
+  {
+    "id": "mapping_inequality",
+    "label": "Mapping Inequality, University of Richmond",
+    "url": "https://dsl.richmond.edu/panorama/redlining/"
+  },
+  {
+    "id": "argument_audio",
+    "label": "Supreme Court oral argument, transcript 123:3",
+    "url": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+  },
+  {
+    "id": "docket",
+    "label": "Supreme Court docket 25-238",
+    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html"
+  },
+  {
+    "id": "heller627",
+    "label": "District of Columbia v. Heller, page 627",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf#page=58"
+  },
+  {
+    "id": "heller598",
+    "label": "District of Columbia v. Heller, page 598",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf#page=29"
+  },
+  {
+    "id": "miller178",
+    "label": "United States v. Miller, page 178",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep307/usrep307174/usrep307174.pdf#page=5"
+  },
+  {
+    "id": "miller179",
+    "label": "United States v. Miller, page 179",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep307/usrep307174/usrep307174.pdf#page=6"
+  },
+  {
+    "id": "staples603",
+    "label": "Staples v. United States, page 603",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511600/usrep511600.pdf#page=4"
+  },
+  {
+    "id": "second_amendment",
+    "label": "National Archives, enrolled Bill of Rights",
+    "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+  },
+  {
+    "id": "bruen17",
+    "label": "NYSRPA v. Bruen, page 17 (page 8 in this copy)",
+    "url": "https://www.supremecourt.gov/opinions/21pdf/20-843_7j80.pdf#page=14"
+  },
+  {
+    "id": "mcdonald750",
+    "label": "McDonald v. City of Chicago, page 750",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep561/usrep561742/usrep561742.pdf#page=9"
+  },
+  {
+    "id": "caetano411",
+    "label": "Caetano v. Massachusetts, page 411 (per curiam)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep577/usrep577411/usrep577411.pdf#page=1"
+  },
+  {
+    "id": "caetano417",
+    "label": "Caetano v. Massachusetts, page 417 (Alito, J., concurring)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep577/usrep577411/usrep577411.pdf#page=7"
+  },
+  {
+    "id": "caetano420c",
+    "label": "Caetano v. Massachusetts, page 420 (Alito, J., concurring)",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep577/usrep577411/usrep577411.pdf#page=10"
+  },
+  {
+    "id": "rahimi691",
+    "label": "United States v. Rahimi, page 691 (page 7 in this copy)",
+    "url": "https://www.supremecourt.gov/opinions/23pdf/22-915_8o6b.pdf#page=11"
+  },
+  {
+    "id": "cook_county_law",
+    "label": "Cook County ordinance, petition appendix 29a",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/370875/20250827115014594_25-%20Petition.pdf#page=76"
+  },
+  {
+    "id": "connecticut_law",
+    "label": "Connecticut General Statutes, chapter 943",
+    "url": "https://www.cga.ct.gov/current/pub/chap_943.htm"
+  },
+  {
+    "id": "bjs",
+    "label": "Bureau of Justice Statistics, Homicide Trends",
+    "url": "https://bjs.ojp.gov/content/pub/pdf/htius.pdf"
+  },
+  {
+    "id": "usgs_lead",
+    "label": "U.S. Geological Survey, historical lead statistics (Data Series 140)",
+    "url": "https://doi.org/10.3133/ds140"
+  },
+  {
+    "id": "chicago_lead",
+    "label": "City of Chicago, child lead tests",
+    "url": "https://data.cityofchicago.org/d/v2z5-jyrq"
+  },
+  {
+    "id": "lead_gun_cities",
+    "label": "Lead and gun violence, 6 cities and the US",
+    "url": "https://github.com/th30d0re/TheOriginalPower/blob/main/Paper/data/lead_gun_cities/RESULTS.md"
+  },
+  {
+    "id": "levitt2004",
+    "label": "Levitt 2004, why crime fell in the 1990s",
+    "url": "https://doi.org/10.1257/089533004773563485"
+  },
+  {
+    "id": "cfr478",
+    "label": "27 CFR 478.12, receivers",
+    "url": "https://www.law.cornell.edu/cfr/text/27/478.12"
+  },
+  {
+    "id": "fbi_officers",
+    "label": "FBI, officers killed in the line of duty, 2025",
+    "url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/Officers%20Killed%20and%20Assaulted%20in%20the%20Line%20of%20Duty%2C%202025.pdf"
+  },
+  {
+    "id": "declaration",
+    "label": "National Archives, Declaration transcript",
+    "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+  },
+  {
+    "id": "illinois_foid",
+    "label": "Illinois State Police, FOID requirements",
+    "url": "https://isp.illinois.gov/Foid/Foid"
+  },
+  {
+    "id": "ct_long_gun",
+    "label": "Connecticut DESPP, long-gun eligibility",
+    "url": "https://portal.ct.gov/despp/division-of-state-police/special-licensing-and-firearms/firearms-and-permit-related-forms-and-information"
+  },
+  {
+    "id": "hard_to_cancel",
+    "label": "Deceptive Design, hard to cancel",
+    "url": "https://deceptive.design/types/hard-to-cancel/"
+  },
+  {
+    "id": "sunstein_sludge",
+    "label": "Sunstein, Sludge and Ordeals (2019)",
+    "url": "https://scholarship.law.duke.edu/dlj/vol68/iss8/6/"
+  },
+  {
+    "id": "christiana",
+    "label": "NPS, Christiana Resistance trial history",
+    "url": "https://www.nps.gov/articles/000/inde-chanway-christiana-resistance-1851.htm"
+  },
+  {
+    "id": "fugitive_slave_act",
+    "label": "Fugitive Slave Act of 1850, 9 Stat. 462",
+    "url": "https://www.govinfo.gov/app/details/STATUTE-9/STATUTE-9-Pg462"
+  },
+  {
+    "id": "saint_domingue_1802",
+    "label": "BnF, 1802 Saint-Domingue expedition",
+    "url": "https://heritage.bnf.fr/france-ameriques/en/1802-expedition-saint-domingue-haiti-and-louisiana-purchase"
+  },
+  {
+    "id": "snope983",
+    "label": "Snope v. Brown, pages 982–983",
+    "url": "https://www.supremecourt.gov/opinions/preliminaryprint/605US1PP_Ord.pdf#page=1000"
+  },
+  {
+    "id": "bevis31",
+    "label": "Bevis v. Naperville, slip opinion page 31",
+    "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca7-23-01353/pdf/USCOURTS-ca7-23-01353-0.pdf#page=31"
+  },
+  {
+    "id": "grant_petition",
+    "label": "Grant v. Lamont, petition appendix",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-566/383954/20251107165354155_25-%20Petition.pdf"
+  },
+  {
+    "id": "ohio_deer",
+    "label": "Ohio deer cartridge rule, 1501:31-15-11",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-1501:31-15-11"
+  },
+  {
+    "id": "michigan_deer",
+    "label": "Michigan DNR, 2026 deer rule changes",
+    "url": "https://content.govdelivery.com/accounts/MIDNR/bulletins/41773a3"
+  },
+  {
+    "id": "machinegun_definition",
+    "label": "26 U.S.C. 5845(b), machinegun definition",
+    "url": "https://uscode.house.gov/us/usc/119-124/t26/s5845/"
+  },
+  {
+    "id": "sarani2019",
+    "label": "Sarani et al., mass-shooting wound patterns",
+    "url": "https://hsrc.himmelfarb.gwu.edu/smhs_surgery_facpubs/717/"
+  },
+  {
+    "id": "argument_transcript",
+    "label": "Supreme Court oral argument transcript, No. 25-238",
+    "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf"
+  },
+  {
+    "id": "cruikshank553",
+    "label": "United States v. Cruikshank, 92 U.S. 542, 553",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep092/usrep092542/usrep092542.pdf#page=12"
+  },
+  {
+    "id": "logan286",
+    "label": "Logan v. United States, 144 U.S. 263, 286–287",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep144/usrep144263/usrep144263.pdf#page=24"
+  },
+  {
+    "id": "nssf_msr",
+    "label": "NSSF, Modern Sporting Rifle production figures (15 Jan 2026)",
+    "url": "https://www.nssf.org/articles/nssf-releases-most-recent-firearm-production-figures-3/"
+  },
+  {
+    "id": "novotny_thomas",
+    "label": "supremecourt.gov, Statement of Thomas, J., Novotny v. Moore",
+    "url": "https://www.supremecourt.gov/opinions/26pdf/25-1324_0pm1.pdf"
+  },
+  {
+    "id": "fed46",
+    "label": "Founders Online, Madison, Federalist No. 46 (1788)",
+    "url": "https://founders.archives.gov/documents/Madison/01-10-02-0261"
+  },
+  {
+    "id": "mason_va_1788",
+    "label": "Mason, Virginia ratifying convention (1788)",
+    "url": "https://press-pubs.uchicago.edu/founders/documents/a1_8_12s27.html"
+  },
+  {
+    "id": "henry_va_1788",
+    "label": "Founders' Constitution, Henry, Virginia ratifying convention (June 14, 1788)",
+    "url": "https://press-pubs.uchicago.edu/founders/documents/a1_8_12s27.html"
+  },
+  {
+    "id": "coxe_1789",
+    "label": "Founders Online, Coxe to Madison on Federal Gazette arms article (1789)",
+    "url": "https://founders.archives.gov/documents/Madison/01-12-02-0144"
+  },
+  {
+    "id": "brn180",
+    "label": "Brownells, BRN-180 upper",
+    "url": "https://www.brownells.com/promotions/brn-180/"
+  },
+  {
+    "id": "psa_jakl",
+    "label": "Palmetto State Armory, JAKL upper",
+    "url": "https://palmettostatearmory.com/psa-jakl-rifle-upper-assembly-16-5-56-nato-1-7-nitride-w-knurled-ch-bcg.html"
+  },
+  {
+    "id": "wall_test_gunsite",
+    "label": "Gunsite wall test by U.S. Customs staff (2003 repost)",
+    "url": "https://www.ar15.com/forums/ar-15/comparison-of-223-penetration-vs-handgun-calibers-/118-169328/"
+  },
+  {
+    "id": "rifleman_2014",
+    "label": "American Rifleman, AR-15 penetration tests (2014)",
+    "url": "https://www.americanrifleman.org/articles/2014/8/5/the-ar-15-for-home-defense-penetration-tests/"
+  },
+  {
+    "id": "cargill429",
+    "label": "Garland v. Cargill, Alito concurrence, page 429",
+    "url": "https://www.supremecourt.gov/opinions/23pdf/602us1r36_o7kq.pdf#page=25"
+  },
+  {
+    "id": "cargill415",
+    "label": "Garland v. Cargill, opinion of the Court, page 415",
+    "url": "https://www.supremecourt.gov/opinions/23pdf/602us1r36_o7kq.pdf#page=11"
+  },
+  {
+    "id": "marbury180",
+    "label": "Marbury v. Madison, 5 U.S. 137, page 180",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep005/usrep005137/usrep005137.pdf"
+  },
+  {
+    "id": "bruen26lawabiding",
+    "label": "NYSRPA v. Bruen, page 26 (quoting Heller at 635)",
+    "url": "https://www.supremecourt.gov/opinions/21pdf/20-843_7j80.pdf#page=23"
+  },
+  {
+    "id": "brooklyn_da_taylor",
+    "label": "Brooklyn DA, Dexter Taylor sentencing release",
+    "url": "https://brooklynda.org/?p=18440"
+  },
+  {
+    "id": "saf_darkeh",
+    "label": "Second Amendment Foundation, Justice Darkeh quote (per defense counsel)",
+    "url": "https://saf.org/your-civil-rights-shouldnt-depend-on-your-address-or-your-judge/"
+  },
+  {
+    "id": "gothamist_taylor",
+    "label": "Gothamist, Dexter Taylor: 8 rifles, 5 pistols, April 2022 raid",
+    "url": "https://gothamist.com/news/unlicensed-bushwick-gunmaker-serving-10-years-for-his-hobby-blurs-the-gun-rights-debate"
+  },
+  {
+    "id": "duke_gunsmiths",
+    "label": "Duke Center for Firearms Law, colonial gunsmith estimates",
+    "url": "https://firearmslaw.duke.edu/2023/09/an-eighteenth-century-gun-culture-shaped-by-constraints"
+  },
+  {
+    "id": "ny_pl_26503",
+    "label": "N.Y. Penal Law 265.03 (violent felony under 70.02)",
+    "url": "https://nysenate.gov/legislation/laws/PEN/265.03"
+  },
+  {
+    "id": "annals2026_new_owners",
+    "label": "Annals of Internal Medicine, 2026",
+    "url": "https://doi.org/10.7326/ANNALS-25-05181"
+  },
+  {
+    "id": "nssf_retailers2021",
+    "label": "NSSF retailer surveys, 2021",
+    "url": "https://www.nssf.org/articles/nssf-retailer-surveys-indicate-5-4-million-first-time-gun-buyers-in-2021/"
+  },
+  {
+    "id": "lexifina_repo",
+    "label": "Lexifina, lean-us-law (GitHub)",
+    "url": "https://github.com/lexifina/lean-us-law"
+  },
+  {
+    "id": "lexifina_blog",
+    "label": "Lexifina: logical errors in US law",
+    "url": "https://lexifina.com/blog/logical-errors-in-us-law"
+  },
+  {
+    "id": "usc922s",
+    "label": "18 U.S.C. 922(s)",
+    "url": "https://www.law.cornell.edu/uscode/text/18/922"
+  },
+  {
+    "id": "rcw941390",
+    "label": "RCW 9.41.390",
+    "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.390"
+  },
+  {
+    "id": "heller597",
+    "label": "District of Columbia v. Heller, page 597",
+    "url": "https://tile.loc.gov/storage-services/service/ll/usrep/usrep554/usrep554570/usrep554570.pdf#page=28"
+  },
+  {
+    "id": "va_1680",
+    "label": "Virginia, Act for preventing Negroes Insurrections (1680)",
+    "url": "https://encyclopediavirginia.org/primary-documents/an-act-for-preventing-negroes-insurrections-1680/"
+  },
+  {
+    "id": "ct_53a_35a",
+    "label": "Connecticut General Statutes § 53a-35a, prison terms",
+    "url": "https://www.cga.ct.gov/current/pub/chap_952.htm#sec_53a-35a"
+  }
+]

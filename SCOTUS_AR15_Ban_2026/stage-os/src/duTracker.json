@@ -1,0 +1,538 @@
+[
+ {
+  "speaker": "patterson",
+  "time": 154.3,
+  "page_line": "6:15",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": " the common use test is fairly supported by the historical tradition of prohibiting the carrying of dangerous and unusual weapons."
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 967.26,
+  "page_line": "23:9",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "very small. Justice Scalia, in his majority opinion for the Court in Heller, at page 627, said that dangerous and unusual weapons could be banned, and he described that category of weapon as \"most useful in military servi"
+ },
+ {
+  "speaker": "patterson",
+  "time": 1293.8,
+  "page_line": "29:14",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "ether these arms are in common use. And the only time that the alternative here, the only time this unusually dangerous standard would come into play would be if a -- if the government is trying to convince the Court to"
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 1380.64,
+  "page_line": "31:8",
+  "kind": "AND",
+  "match": "unusual and dangerous",
+  "context": "-- but taking out an unusual -- we've already said that taking out an unusual and dangerous -- or dangerous weapon is what a legislature can do. It's not taking away all weapons."
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 1380.64,
+  "page_line": "31:8",
+  "kind": "SELFFIX",
+  "match": "AND->OR: unusual and dangerous -- or dangerous",
+  "context": "-- but taking out an unusual -- we've already said that taking out an unusual and dangerous -- or dangerous weapon is what a legislature can do. It's not taking away all weapons."
+ },
+ {
+  "speaker": "patterson",
+  "time": 2181.68,
+  "page_line": "47:13",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "Well, the flip side of common use was dangerous and unusual. And I think these are semiautomatic rifles that are like other semiautomatic rifles. They have acc"
+ },
+ {
+  "speaker": "patterson",
+  "time": 2181.68,
+  "page_line": "47:13",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "me relative to the number of them. So I just don't see a basis by which a court could say these are unusually dangerous or somehow not fit for use by the people of this nation when they are the most -- and I -- you know"
+ },
+ {
+  "speaker": "patterson",
+  "time": 2181.68,
+  "page_line": "47:13",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": " more in the principle that underlies -- Heller said underlies the common use test, which was about dangerous and unusual weapons."
+ },
+ {
+  "speaker": "jackson",
+  "time": 2581.82,
+  "page_line": "55:19",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ested, that seems to be your primary argument. You've even said that common use is the flip side of dangerous and unusual to suggest that your test is, you know, no regulation of popular weapons, no matter how dangerous. "
+ },
+ {
+  "speaker": "patterson",
+  "time": 2678.84,
+  "page_line": "57:13",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "n use test was fairly supported by the historical tradition of carry -- prohibiting the carrying of dangerous and unusual weapon. Now, presumably, why Heller said fairly supported is because those were not possession bans"
+ },
+ {
+  "speaker": "patterson",
+  "time": 2758.46,
+  "page_line": "58:25",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "-- dangerous and unusual."
+ },
+ {
+  "speaker": "patterson",
+  "time": 2759.73,
+  "page_line": "59:3",
+  "kind": "AND",
+  "match": "Dangerous and unusual",
+  "context": "Dangerous and unusual tradition. Also, in those cases, the argument in those case -- it's clear that unusual danger was n"
+ },
+ {
+  "speaker": "sauer",
+  "time": 2808.0,
+  "page_line": "60:4",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ncient militia laws and fairly supported by the historical tradition of prohibiting the carrying of dangerous and unusual weapons. After the Glorious Revolution, persons of quality wearing common weapons in the common fas"
+ },
+ {
+  "speaker": "thomas",
+  "time": 2870.54,
+  "page_line": "61:7",
+  "kind": "AND",
+  "match": "unusual and dangerous",
+  "context": "eneral, just so I'm clear, does common use have to be proven at or demonstrated at step 1, or is it unusual and dangerous is to be proven at step 2 by the regulating body?"
+ },
+ {
+  "speaker": "thomas",
+  "time": 2893.76,
+  "page_line": "61:15",
+  "kind": "AND",
+  "match": "unusual and dangerous",
+  "context": "So we're not -- so we're not proving common use. We're proving unusual and dangerous at step 2?"
+ },
+ {
+  "speaker": "sauer",
+  "time": 2902.86,
+  "page_line": "61:18",
+  "kind": "AND",
+  "match": "unusual and dangerous",
+  "context": "y exclusive in a certain way. So, if it is in common use for lawful purposes, ipso facto, it is not unusual and dangerous."
+ },
+ {
+  "speaker": "thomas",
+  "time": 2947.8,
+  "page_line": "62:15",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "To what -- to what end? That it is dangerous and unusual?"
+ },
+ {
+  "speaker": "kagan",
+  "time": 3185.24,
+  "page_line": "67:4",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "up the numbers -- any independent principle indicating that a weapon can just be too dangerous, too unusually dangerous, to be protected by the Second Amendment?"
+ },
+ {
+  "speaker": "sauer",
+  "time": 3732.14,
+  "page_line": "76:24",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "terson's answer. I think he alluded to your separate opinion in Caetano, where you talked about how dangerous and unusual, it's got to be both of those. And so keep in mind that weapons are lethal, and the features of the"
+ },
+ {
+  "speaker": "sauer",
+  "time": 3732.14,
+  "page_line": "76:24",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "make it lethal are what make it attractive for use for lawful purposes. So it would have to be both dangerous and unusual. They would presumably point to the dangerous and unusual weapons tradition divorced from the commo"
+ },
+ {
+  "speaker": "sauer",
+  "time": 3732.14,
+  "page_line": "76:24",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ful purposes. So it would have to be both dangerous and unusual. They would presumably point to the dangerous and unusual weapons tradition divorced from the common use test. Again, we say, if it is in common use for lawf"
+ },
+ {
+  "speaker": "sauer",
+  "time": 3732.14,
+  "page_line": "76:24",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "e common use test. Again, we say, if it is in common use for lawful purposes, ipso facto, it is not dangerous and unusual. But I think the right way to analyze that is, in Caetano, I think you correctly said in your separ"
+ },
+ {
+  "speaker": "sauer",
+  "time": 3732.14,
+  "page_line": "76:24",
+  "kind": "AND",
+  "match": "dangerousness and unusuality",
+  "context": " that the per curiam opinion assumes that that is a conjunctive test. And so they have to show both dangerousness and unusuality, so to speak, which they couldn't possibly do here, where there's tens of millions of them in circu"
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 3818.02,
+  "page_line": "78:20",
+  "kind": "OR",
+  "match": "unusual or dangerous",
+  "context": "on what Justice Thomas asked, which is, if it's at Bruen's second step, then there is a category of unusual or dangerous or dangerous and unusual weapon that the government has to show. Here, you accept that an M-16 qual"
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 3818.02,
+  "page_line": "78:20",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "sked, which is, if it's at Bruen's second step, then there is a category of unusual or dangerous or dangerous and unusual weapon that the government has to show. Here, you accept that an M-16 qualifies under that test, co"
+ },
+ {
+  "speaker": "sotomayor",
+  "time": 3818.02,
+  "page_line": "78:20",
+  "kind": "BOTH",
+  "match": "OR->AND: unusual or dangerous or dangerous and unusual",
+  "context": "on what Justice Thomas asked, which is, if it's at Bruen's second step, then there is a category of unusual or dangerous or dangerous and unusual weapon that the government has to show. Here, you accept that an M-16 qualifies under that test, co"
+ },
+ {
+  "speaker": "kavanaugh",
+  "time": 4321.42,
+  "page_line": "88:16",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "rous. Okay? Just I know you don't agree with that. Just suppose the test were especially dangerous, unusually dangerous. Why would you classify semi-automatic rifles more like handguns than machine guns if the test -- a"
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ike you do. So I want to make sure I'm understanding you. Is the common use test independent of the dangerous and unusual or, you know, dangerous or unusual? Because I think the sources that Justice Scalia cited actually "
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "OR",
+  "match": "dangerous or unusual",
+  "context": "'m understanding you. Is the common use test independent of the dangerous and unusual or, you know, dangerous or unusual? Because I think the sources that Justice Scalia cited actually weren't just dangerous or unusual. "
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "OR",
+  "match": "dangerous or unusual",
+  "context": ", dangerous or unusual? Because I think the sources that Justice Scalia cited actually weren't just dangerous or unusual. I think they were both. And as I understand it, I'll redo the sentence in Heller, it says \"we thin"
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": " at the time, that is, is fairly supported by the historical tradition of prohibiting the caring of dangerous and unusual weapons.\" So I guess I had understood the common use test or the common use phrase that's thrown ar"
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "r interchanges with various of my colleagues, you have presented it as something independent of the dangerous and unusual test."
+ },
+ {
+  "speaker": "barrett",
+  "time": 4612.84,
+  "page_line": "94:2",
+  "kind": "BOTH",
+  "match": "AND->OR: dangerous and unusual or, you know, dangerous or unusual",
+  "context": "ike you do. So I want to make sure I'm understanding you. Is the common use test independent of the dangerous and unusual or, you know, dangerous or unusual? Because I think the sources that Justice Scalia cited actually weren't just dangerous or unusual. "
+ },
+ {
+  "speaker": "sauer",
+  "time": 4670.96,
+  "page_line": "95:5",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ommon use test is also fairly supported by the fact that we have a tradition that allows you to ban dangerous and unusual weapons. I think the only way to read that is, if it's in the common use for lawful purposes area, "
+ },
+ {
+  "speaker": "sauer",
+  "time": 4670.96,
+  "page_line": "95:5",
+  "kind": "OR",
+  "match": "dangerous or unusual",
+  "context": "e only way to read that is, if it's in the common use for lawful purposes area, it is therefore not dangerous or unusual. So, in some ways, they're flip sides of the same coin, which --"
+ },
+ {
+  "speaker": "sauer",
+  "time": 4705.42,
+  "page_line": "95:22",
+  "kind": "AND",
+  "match": "dangerous\" and \"unusual",
+  "context": "I think \"dangerous\" and \"unusual\" work together. Whether it's an and/or, of course, Heller says \"and\" and so does Hawkins. We think "
+ },
+ {
+  "speaker": "barrett",
+  "time": 4735.66,
+  "page_line": "96:11",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "supports a gun regulation, you're asking what the how and the why is. And so, in some respects, the dangerous and unusual test deviates a little bit from that. And I think the common use test has a lot of the problems tha"
+ },
+ {
+  "speaker": "barrett",
+  "time": 4735.66,
+  "page_line": "96:11",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ll these other regulations by asking about the how and why, or we could treat it with this distinct dangerous and unusual test."
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5217.38,
+  "page_line": "105:18",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "Chief Justice, and may it please the Court: Our nation's history of arms regulation permits bans on unusually dangerous weapons. For seven centuries, lawmakers have enacted targeted regulations of specific arms that sta"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5217.38,
+  "page_line": "105:18",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "launcegays to Bowie knives to machine guns. AR-15 bans fit within that tradition because AR-15s are unusually dangerous. They're designed to allow one shooter to kill as many people as quickly as possible. Even an unski"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5217.38,
+  "page_line": "105:18",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "matter how dangerous it is. But neither of those cases involved a targeted regulation of a specific unusually dangerous arm, so this Court had no need to do a deep dive into this regulatory tradition. And with the issue"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5217.38,
+  "page_line": "105:18",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "e issue now squarely presented, Petitioners' test is profoundly ahistorical. Across centuries, many unusually dangerous weapons have been restricted even though they were commonly owned. And Petitioners' rule also contr"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5448.68,
+  "page_line": "109:22",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "dealing with identifying the proper restrictions for these categories of dangerous people or, here, unusually dangerous weapons. And if you'll let me go from before the founding, I think the English evidence is relevant"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5547.44,
+  "page_line": "111:16",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "So I think that the Court has recognized this tradition of regulating dangerous and unusual or dangerous or unusual. We completely agree that the historical tradition alternated between those"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5547.44,
+  "page_line": "111:16",
+  "kind": "OR",
+  "match": "dangerous or unusual",
+  "context": "So I think that the Court has recognized this tradition of regulating dangerous and unusual or dangerous or unusual. We completely agree that the historical tradition alternated between those formulations. And we th"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 5547.44,
+  "page_line": "111:16",
+  "kind": "BOTH",
+  "match": "AND->OR: dangerous and unusual or dangerous or unusual",
+  "context": "So I think that the Court has recognized this tradition of regulating dangerous and unusual or dangerous or unusual. We completely agree that the historical tradition alternated between those formulations. And we th"
+ },
+ {
+  "speaker": "barrett",
+  "time": 5633.5,
+  "page_line": "113:11",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ion in the home. So, if we looked at the historical analogs on the how, that you can regulate these dangerous and unusual weapons, you might say: Okay, you can't take AR-15s out of the home. You can only use them for targ"
+ },
+ {
+  "speaker": "barrett",
+  "time": 5722.54,
+  "page_line": "115:3",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "I don't understand how you can get around Heller, because all of the reasons why you say AR-15s are dangerous and unusual and, therefore, can be categorically banned would seemingly translate right over to semiautomatic h"
+ },
+ {
+  "speaker": "jackson",
+  "time": 6616.52,
+  "page_line": "132:12",
+  "kind": "ANDOR",
+  "match": "dangerous and/or dangerous",
+  "context": " is that because -- is that because unusual can be thought of in that way, that to say that this is dangerous and/or dangerous or unusual, the unusual doesn't have to mean, as your friend on the other side assumes, not in comm"
+ },
+ {
+  "speaker": "jackson",
+  "time": 6616.52,
+  "page_line": "132:12",
+  "kind": "SELFFIX",
+  "match": "ANDOR->OR: dangerous and/or dangerous or unusual",
+  "context": " is that because -- is that because unusual can be thought of in that way, that to say that this is dangerous and/or dangerous or unusual, the unusual doesn't have to mean, as your friend on the other side assumes, not in common use. The"
+ },
+ {
+  "speaker": "jackson",
+  "time": 6616.52,
+  "page_line": "132:12",
+  "kind": "OR",
+  "match": "dangerous or unusual",
+  "context": "-- is that because unusual can be thought of in that way, that to say that this is dangerous and/or dangerous or unusual, the unusual doesn't have to mean, as your friend on the other side assumes, not in common use. The"
+ },
+ {
+  "speaker": "gorsuch",
+  "time": 6662.34,
+  "page_line": "133:12",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": " tradition of -- of linear changes in our technology, right? I mean, one might have said rifles are unusually dangerous in a time when muskets were prevalent. And that a revolver was unusually dangerous in a time when s"
+ },
+ {
+  "speaker": "gorsuch",
+  "time": 6662.34,
+  "page_line": "133:12",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": " said rifles are unusually dangerous in a time when muskets were prevalent. And that a revolver was unusually dangerous in a time when single-shot pistols were prevalent. And I -- I -- I just wonder if a similar argumen"
+ },
+ {
+  "speaker": "gorsuch",
+  "time": 6736.42,
+  "page_line": "134:17",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "compared to revolvers, for example, or single-shot pistols if you will. And -- and -- and they were unusually dangerous compared to their contemporaries, if you want to call it that. Much more effective. There's a reaso"
+ },
+ {
+  "speaker": "kavanaugh",
+  "time": 6875.76,
+  "page_line": "138:1",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "'re aware, the attorney standing in -- in your shoes said that handguns were uniquely dangerous, or unusually dangerous. And distinguished rifles and shotguns saying they were not as dangerous. And the vast majority, as"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 6959.8,
+  "page_line": "139:5",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ty with different capabilities. So we think out of the gate, DC could not have tried to invoke this dangerous and unusual weapons historical tradition for a ban like that. And, in fact, it didn't try to invoke that regula"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7006.06,
+  "page_line": "140:3",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "k based on aggregate statistics. And we don't think that gets you over the line to demonstrating an unusually dangerous weapon. What you have to do is narrow in on the specific firearm with its specific capabilities and"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7083.66,
+  "page_line": "141:16",
+  "kind": "AND",
+  "match": "dangerous and unusual",
+  "context": "ould be prohibited as well. And so I think maybe in setting up that juxtaposition of common use and dangerous and unusual, Justice Scalia might have been focused on that particular tradition. But that, of course, isn't th"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7159.46,
+  "page_line": "143:1",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": " I don't think that can properly be part of the calculation when you're looking at regulation of an unusually dangerous weapon. And that's in part because it's not like there's any weapon that's exclusively designed to "
+ },
+ {
+  "speaker": "kagan",
+  "time": 7306.0,
+  "page_line": "145:23",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "n of such weapons. In other words, taking for granted that you have shown a lot about regulation of unusually dangerous weapons, but whether the right thing to do here, I think, is -- is -- one possibility is to say, we"
+ },
+ {
+  "speaker": "kavanaugh",
+  "time": 7467.77,
+  "page_line": "148:22",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "On the -- on the unusually dangerous test that you would have us apply, I mean, I think they're all dangerous if used by the wrong perso"
+ },
+ {
+  "speaker": "kavanaugh",
+  "time": 7467.77,
+  "page_line": "148:22",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "e wrong purposes. All guns can be dangerous. So just as succinctly as you can, again, what makes it unusually dangerous? I realize this kind of line-drawing is -- is challenging, but have at it."
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7493.62,
+  "page_line": "149:6",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "g our cues from what we think the historical tradition reflect. And it's that a weapon qualifies as unusually dangerous when, based on its technical capabilities, often reflected in actual misuse, it really stands apart"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7727.38,
+  "page_line": "153:20",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "tion within the bounds of the Constitution and the narrow strip of weapons that can be qualified as unusually dangerous to make their own choices. But it would be a really strange constitutional doctrine --"
+ },
+ {
+  "speaker": "kavanaugh",
+  "time": 7772.18,
+  "page_line": "154:18",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "To the extent you're arguing unusually dangerous, which is, you know, unusually unsafe, is it not relevant to look at what's going on in states that"
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7787.88,
+  "page_line": "154:24",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "inciples of federalism. And it would also mean only the federal government could do something about unusually dangerous weapons, which flips the presumption."
+ },
+ {
+  "speaker": "prelogar",
+  "time": 7870.32,
+  "page_line": "156:14",
+  "kind": "UD",
+  "match": "unusually dangerous",
+  "context": "fference make all the difference to take it out of the kind of category of weapon that qualifies as unusually dangerous? And I think the answer clearly has to be no, because you can still achieve high, enormously high r"
+ }
+]

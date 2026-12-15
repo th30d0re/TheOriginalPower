@@ -1,0 +1,1 @@
+export type FcClaim = {start: number; end: number; claimId: number; verdict: string};

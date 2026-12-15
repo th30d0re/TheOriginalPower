@@ -1,0 +1,635 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "c533c79f50e16dbe",
+   "file": "c533c79f50e16dbe.wav",
+   "at": 1.0,
+   "text": "Let's start with the specification itself.",
+   "duration": 2.12
+  },
+  {
+   "id": "a6106c419488eae3",
+   "file": "a6106c419488eae3.wav",
+   "at": 2.0,
+   "text": "Let's look at the militia clause.",
+   "duration": 1.56
+  },
+  {
+   "id": "cb409c3f74c9f508",
+   "file": "cb409c3f74c9f508.wav",
+   "at": 3.0,
+   "text": "Whether you read it as a reason or a condition, the command comes out the same.",
+   "duration": 4.15
+  },
+  {
+   "id": "50a1d90ea742bda3",
+   "file": "50a1d90ea742bda3.wav",
+   "at": 4.0,
+   "text": "Now let's load the codebase.",
+   "duration": 1.6
+  },
+  {
+   "id": "1c14ecdbd5aca675",
+   "file": "1c14ecdbd5aca675.wav",
+   "at": 5.0,
+   "text": "Let's watch one detail: the conjunctive reading of dangerous and unusual and the two-hundred-thousand stun-gun count sit in Justice Alito's two-justice concurrence.",
+   "duration": 10.16
+  },
+  {
+   "id": "99d7831c9dd31820",
+   "file": "99d7831c9dd31820.wav",
+   "at": 6.0,
+   "text": "Now let's check the two statutes exploiting those opinions.",
+   "duration": 3.46
+  },
+  {
+   "id": "be9e38a5caeba2e0",
+   "file": "be9e38a5caeba2e0.wav",
+   "at": 7.0,
+   "text": "Let's notice the first precedent bug right underneath Patterson's opening.",
+   "duration": 3.68
+  },
+  {
+   "id": "0df9271dca6709ad",
+   "file": "0df9271dca6709ad.wav",
+   "at": 8.0,
+   "text": "Let's pause right there.",
+   "duration": 1.37
+  },
+  {
+   "id": "23612636f9a46f62",
+   "file": "23612636f9a46f62.wav",
+   "at": 9.0,
+   "text": "Let's compare it to another semiautomatic rifle.",
+   "duration": 2.7
+  },
+  {
+   "id": "d5dc220959297455",
+   "file": "d5dc220959297455.wav",
+   "at": 10.0,
+   "text": "Let's give Justice Sotomayor fair credit here.",
+   "duration": 2.51
+  },
+  {
+   "id": "c0e9d9763c14d43e",
+   "file": "c0e9d9763c14d43e.wav",
+   "at": 11.0,
+   "text": "Now let's watch Roberts and Kagan hit the biggest undefined function in Heller.",
+   "duration": 4.48
+  },
+  {
+   "id": "26d1b69d767e87fa",
+   "file": "26d1b69d767e87fa.wav",
+   "at": 12.0,
+   "text": "Let's keep its exact scope in mind.",
+   "duration": 1.94
+  },
+  {
+   "id": "23eecb745ec9fa98",
+   "file": "23eecb745ec9fa98.wav",
+   "at": 13.0,
+   "text": "The Court could define common use as national lawful possession.",
+   "duration": 3.76
+  },
+  {
+   "id": "dc3f46cd84841c00",
+   "file": "dc3f46cd84841c00.wav",
+   "at": 14.0,
+   "text": "It could exclude any rarity produced by the challenged ban.",
+   "duration": 3.23
+  },
+  {
+   "id": "0df9271dca6709ad",
+   "file": "0df9271dca6709ad.wav",
+   "at": 15.0,
+   "text": "Let's pause right there.",
+   "duration": 1.23
+  },
+  {
+   "id": "2c6c5a12f42a657f",
+   "file": "2c6c5a12f42a657f.wav",
+   "at": 16.0,
+   "text": "Let's look at how state game rules actually work.",
+   "duration": 2.51
+  },
+  {
+   "id": "399ff7bf0e47f546",
+   "file": "399ff7bf0e47f546.wav",
+   "at": 17.0,
+   "text": "The Court could name the line Heller left unstated: select-fire capability, the federal machine-gun line.",
+   "duration": 6.4
+  },
+  {
+   "id": "3abc93a6c2bd3863",
+   "file": "3abc93a6c2bd3863.wav",
+   "at": 18.0,
+   "text": "Justice Sotomayor, let's look at who these rifles help.",
+   "duration": 3.14
+  },
+  {
+   "id": "a9a9ba2513b27e90",
+   "file": "a9a9ba2513b27e90.wav",
+   "at": 19.0,
+   "text": "The Court could define common use by national lawful possession and state that defensive-firing frequency is irrelevant.",
+   "duration": 7.26
+  },
+  {
+   "id": "43f7c6a3080bffda",
+   "file": "43f7c6a3080bffda.wav",
+   "at": 20.0,
+   "text": "Now let's listen to Sotomayor's next exchange right after it.",
+   "duration": 3.37
+  },
+  {
+   "id": "b93e3ac27df7ddeb",
+   "file": "b93e3ac27df7ddeb.wav",
+   "at": 21.0,
+   "text": "Let's ask who actually commits the crimes.",
+   "duration": 2.23
+  },
+  {
+   "id": "46b48a4f32aa11b7",
+   "file": "46b48a4f32aa11b7.wav",
+   "at": 22.0,
+   "text": "Now let's read her literal words: the right of people to protect themselves.",
+   "duration": 4.23
+  },
+  {
+   "id": "f6be26e80da67257",
+   "file": "f6be26e80da67257.wav",
+   "at": 23.0,
+   "text": "Let's hold onto Justice Kagan's word: feature.",
+   "duration": 2.44
+  },
+  {
+   "id": "12bdf09520e51ebd",
+   "file": "12bdf09520e51ebd.wav",
+   "at": 24.0,
+   "text": "Let's apply that question to both laws here, just as we saw with the Mini-fourteen.",
+   "duration": 4.68
+  },
+  {
+   "id": "0a7d6dbef7e1b7ce",
+   "file": "0a7d6dbef7e1b7ce.wav",
+   "at": 25.0,
+   "text": "Let's watch one edge case in that phrasing.",
+   "duration": 2.6
+  },
+  {
+   "id": "c31afd9cd98142fa",
+   "file": "c31afd9cd98142fa.wav",
+   "at": 26.0,
+   "text": "Let's keep two limits in mind: FBI tables report rifles of all types with no AR-fifteen breakout, and raw totals blend prevalence with concealability without isolating per-incident lethality.",
+   "duration": 11.93
+  },
+  {
+   "id": "72c9c88b228a6c57",
+   "file": "72c9c88b228a6c57.wav",
+   "at": 27.0,
+   "text": "Let's look at the precedent bug behind Barrett's question.",
+   "duration": 2.93
+  },
+  {
+   "id": "54c5cc818fd120b1",
+   "file": "54c5cc818fd120b1.wav",
+   "at": 28.0,
+   "text": "Let's watch two tracks here.",
+   "duration": 1.45
+  },
+  {
+   "id": "1ac3ce3934e7085d",
+   "file": "1ac3ce3934e7085d.wav",
+   "at": 29.0,
+   "text": "Now let's look at who keeps AR-fifteens under these laws.",
+   "duration": 3.39
+  },
+  {
+   "id": "d271b1b5f5309d9d",
+   "file": "d271b1b5f5309d9d.wav",
+   "at": 30.0,
+   "text": "Let's listen to Justice Kagan's phrase: super-dangerous qualities.",
+   "duration": 3.97
+  },
+  {
+   "id": "3e1e8e6dede924a9",
+   "file": "3e1e8e6dede924a9.wav",
+   "at": 31.0,
+   "text": "Let's compare those words to the hardware list in both laws.",
+   "duration": 3.54
+  },
+  {
+   "id": "4deae57ea7ce1963",
+   "file": "4deae57ea7ce1963.wav",
+   "at": 32.0,
+   "text": "Let's take the grenade launcher on its own terms.",
+   "duration": 2.66
+  },
+  {
+   "id": "3755880e5a17cfc3",
+   "file": "3755880e5a17cfc3.wav",
+   "at": 33.0,
+   "text": "Let's look at what the state did here.",
+   "duration": 2.009
+  },
+  {
+   "id": "d19a86769a0d1088",
+   "file": "d19a86769a0d1088.wav",
+   "at": 34.0,
+   "text": "Now let's look at the history Sauer named and left half-told.",
+   "duration": 3.2
+  },
+  {
+   "id": "8e653ea6702e0667",
+   "file": "8e653ea6702e0667.wav",
+   "at": 35.0,
+   "text": "The Court could write Justice Alito's Caetano framework into binding law.",
+   "duration": 4.36
+  },
+  {
+   "id": "a0af3f7566605423",
+   "file": "a0af3f7566605423.wav",
+   "at": 36.0,
+   "text": "Let's take Justice Sotomayor's textual point with full respect on the undefined-connector bug from Kagan's grenade question.",
+   "duration": 7.2
+  },
+  {
+   "id": "b748a51339406f68",
+   "file": "b748a51339406f68.wav",
+   "at": 37.0,
+   "text": "Let's test what happens if or becomes the rule.",
+   "duration": 2.36
+  },
+  {
+   "id": "a714c376489bf574",
+   "file": "a714c376489bf574.wav",
+   "at": 38.0,
+   "text": "Let's look strictly at the federal statutory definitions.",
+   "duration": 3.26
+  },
+  {
+   "id": "11e1260eda347fb2",
+   "file": "11e1260eda347fb2.wav",
+   "at": 39.0,
+   "text": "Let's check Sauer's claim that the people have not taken up machine guns in any significant numbers.",
+   "duration": 5.87
+  },
+  {
+   "id": "73e5e4f71a1bf940",
+   "file": "73e5e4f71a1bf940.wav",
+   "at": 40.0,
+   "text": "Let's look at the federal freeze.",
+   "duration": 1.64
+  },
+  {
+   "id": "4c8557a697847581",
+   "file": "4c8557a697847581.wav",
+   "at": 41.0,
+   "text": "Let's follow the loophole.",
+   "duration": 1.31
+  },
+  {
+   "id": "5138e009fa7bffbe",
+   "file": "5138e009fa7bffbe.wav",
+   "at": 42.0,
+   "text": "Let's start with a firearm that is dangerous and ordinary, then restrict it until very few people can legally buy or afford one.",
+   "duration": 7.72
+  },
+  {
+   "id": "0cb2e668cd7387d2",
+   "file": "0cb2e668cd7387d2.wav",
+   "at": 43.0,
+   "text": "Let's listen to what Justice Barrett flags to Sauer.",
+   "duration": 2.57
+  },
+  {
+   "id": "9b18a6544976f92a",
+   "file": "9b18a6544976f92a.wav",
+   "at": 44.0,
+   "text": "Now let's trace that Mini-fourteen from our first clip across actual ban texts.",
+   "duration": 4.87
+  },
+  {
+   "id": "2656f335e9d6e527",
+   "file": "2656f335e9d6e527.wav",
+   "at": 45.0,
+   "text": "Let's listen closely to her first two sentences.",
+   "duration": 2.5
+  },
+  {
+   "id": "2391a86f8c171e3a",
+   "file": "2391a86f8c171e3a.wav",
+   "at": 46.0,
+   "text": "Now let's import the amendment into that OR rule.",
+   "duration": 3.05
+  },
+  {
+   "id": "5a34d73d72681cf5",
+   "file": "5a34d73d72681cf5.wav",
+   "at": 47.0,
+   "text": "Let's restore the AND.",
+   "duration": 1.35
+  },
+  {
+   "id": "4d8dd2807e63572a",
+   "file": "4d8dd2807e63572a.wav",
+   "at": 48.0,
+   "text": "Let's count common use nationally.",
+   "duration": 1.97
+  },
+  {
+   "id": "a005ed09b42363be",
+   "file": "a005ed09b42363be.wav",
+   "at": 49.0,
+   "text": "Let's remember where that phrase comes from.",
+   "duration": 2.18
+  },
+  {
+   "id": "75e6bbeafa1ff844",
+   "file": "75e6bbeafa1ff844.wav",
+   "at": 50.0,
+   "text": "Let's put the ninety-one-row analogue scorecard on screen.",
+   "duration": 3.37
+  },
+  {
+   "id": "d5ca9ca0f762469b",
+   "file": "d5ca9ca0f762469b.wav",
+   "at": 51.0,
+   "text": "Let's run the three filters.",
+   "duration": 1.64
+  },
+  {
+   "id": "672ff1c04abfc553",
+   "file": "672ff1c04abfc553.wav",
+   "at": 52.0,
+   "text": "Let's listen to Prelogar try to carve semiautomatic handguns out of her rule.",
+   "duration": 4.41
+  },
+  {
+   "id": "bedb5887c972b2b3",
+   "file": "bedb5887c972b2b3.wav",
+   "at": 53.0,
+   "text": "Let's pause on Elizabeth Prelogar's two sentences: They come in all kinds of varieties.",
+   "duration": 5.02
+  },
+  {
+   "id": "78719fd8dece5cd1",
+   "file": "78719fd8dece5cd1.wav",
+   "at": 54.0,
+   "text": "Let's compare a semiautomatic Glock nineteen and a semiautomatic AR-pattern rifle chambered in nine-millimeter Luger.",
+   "duration": 7.29
+  },
+  {
+   "id": "2dbba8103a656009",
+   "file": "2dbba8103a656009.wav",
+   "at": 55.0,
+   "text": "Let's test Prelogar's magazine and wounding claims against commercial firearms.",
+   "duration": 4.66
+  },
+  {
+   "id": "7371e4d0ee1d4f38",
+   "file": "7371e4d0ee1d4f38.wav",
+   "at": 56.0,
+   "text": "Let's watch two familiar bugs collide right here: the common-use gap from Roberts and Sotomayor's questions, and the unbounded analogy test Barrett just warned Sauer about.",
+   "duration": 10.35
+  },
+  {
+   "id": "de23a36095d70af9",
+   "file": "de23a36095d70af9.wav",
+   "at": 57.0,
+   "text": "Let's watch Justice Alito test her empirical bundle right now.",
+   "duration": 3.32
+  },
+  {
+   "id": "9d393fd9800163ab",
+   "file": "9d393fd9800163ab.wav",
+   "at": 58.0,
+   "text": "Now let's read the two laws before the Supreme Court.",
+   "duration": 2.7
+  },
+  {
+   "id": "11e71e4a950ba81b",
+   "file": "11e71e4a950ba81b.wav",
+   "at": 59.0,
+   "text": "Let's look at the full century.",
+   "duration": 1.57
+  },
+  {
+   "id": "20a3cde010fae9ec",
+   "file": "20a3cde010fae9ec.wav",
+   "at": 60.0,
+   "text": "Let's start with Prohibition.",
+   "duration": 1.5
+  },
+  {
+   "id": "6351fb81de47e5f8",
+   "file": "6351fb81de47e5f8.wav",
+   "at": 61.0,
+   "text": "Let's look at who paid the heaviest price in that drug-war surge.",
+   "duration": 3.54
+  },
+  {
+   "id": "6f25e8015000e9d2",
+   "file": "6f25e8015000e9d2.wav",
+   "at": 62.0,
+   "text": "Now let's compare the states.",
+   "duration": 1.6
+  },
+  {
+   "id": "c6315e097542443c",
+   "file": "c6315e097542443c.wav",
+   "at": 63.0,
+   "text": "Let's take that gun-law question to the nineteen nineties.",
+   "duration": 3.06
+  },
+  {
+   "id": "20d5e0045bb8c119",
+   "file": "20d5e0045bb8c119.wav",
+   "at": 64.0,
+   "text": "Now let's step away from street markets and lead, and look inside the home.",
+   "duration": 4.13
+  },
+  {
+   "id": "4b2f33f96f1e1a95",
+   "file": "4b2f33f96f1e1a95.wav",
+   "at": 65.0,
+   "text": "If we compare neighborhoods with the same poverty today, the low grades still have more shootings in all five cities we checked.",
+   "duration": 7.4
+  },
+  {
+   "id": "e8e2453efee97ca4",
+   "file": "e8e2453efee97ca4.wav",
+   "at": 66.0,
+   "text": "If we count segregation too, the gap fades in three of the five.",
+   "duration": 3.54
+  },
+  {
+   "id": "e6791b0dcef7157e",
+   "file": "e6791b0dcef7157e.wav",
+   "at": 67.0,
+   "text": "Let's remember that Florida eighteen ninety-three question when Patterson returns for rebuttal.",
+   "duration": 4.96
+  },
+  {
+   "id": "20f268487616fb6f",
+   "file": "20f268487616fb6f.wav",
+   "at": 68.0,
+   "text": "Let's check those counts, straight from the freeze loophole we saw with Gorsuch and Sauer.",
+   "duration": 5.06
+  },
+  {
+   "id": "9f9a38134784fac3",
+   "file": "9f9a38134784fac3.wav",
+   "at": 69.0,
+   "text": "Let's watch two logical flaws in Prelogar's pushback.",
+   "duration": 2.84
+  },
+  {
+   "id": "99fec4660519106f",
+   "file": "99fec4660519106f.wav",
+   "at": 70.0,
+   "text": "Let's look at who that hurts.",
+   "duration": 1.62
+  },
+  {
+   "id": "4c701fdec8716578",
+   "file": "4c701fdec8716578.wav",
+   "at": 71.0,
+   "text": "Now let's add these bans.",
+   "duration": 1.38
+  },
+  {
+   "id": "bee27248cd4c14d5",
+   "file": "bee27248cd4c14d5.wav",
+   "at": 72.0,
+   "text": "Let's hold onto two remaining claims from Prelogar and Justice Jackson's M-sixteen close.",
+   "duration": 5.25
+  },
+  {
+   "id": "20d828a45e180580",
+   "file": "20d828a45e180580.wav",
+   "at": 73.0,
+   "text": "Let's listen closely when he answers Justice Thomas on eighteen ninety-three Florida.",
+   "duration": 4.59
+  },
+  {
+   "id": "b44772911b8c2ed7",
+   "file": "b44772911b8c2ed7.wav",
+   "at": 74.0,
+   "text": "Let's check Patterson's opening line first.",
+   "duration": 2.52
+  },
+  {
+   "id": "1c83324edaec9a2c",
+   "file": "1c83324edaec9a2c.wav",
+   "at": 75.0,
+   "text": "Let's notice the exact boundary here.",
+   "duration": 1.77
+  },
+  {
+   "id": "8cff5a8fbd4f95ed",
+   "file": "8cff5a8fbd4f95ed.wav",
+   "at": 76.0,
+   "text": "Let's add firing-frequency substitution, testing unusual as design, local circularity, democratic pedigree, consequences, and nineteen ninety-four correlation.",
+   "duration": 10.17
+  },
+  {
+   "id": "297a2798a54f5e95",
+   "file": "297a2798a54f5e95.wav",
+   "at": 77.0,
+   "text": "Now let's run the same compiler on the challengers' branch.",
+   "duration": 3.14
+  },
+  {
+   "id": "bc0f1b6df4d303fe",
+   "file": "bc0f1b6df4d303fe.wav",
+   "at": 78.0,
+   "text": "Now let's put the full bug tracker on the table.",
+   "duration": 2.44
+  },
+  {
+   "id": "3e3315c5d145a265",
+   "file": "3e3315c5d145a265.wav",
+   "at": 79.0,
+   "text": "Let's check the logic: given that a handgun is dangerous and protected by Heller, turning AND into OR breaks Heller's handgun holding, and assuming every firearm is dangerous, an OR rule empties protection altogether.",
+   "duration": 13.5
+  },
+  {
+   "id": "145c9021815653a4",
+   "file": "145c9021815653a4.wav",
+   "at": 80.0,
+   "text": "I'd ask the Court to hold the test conjunctive: a weapon must be both dangerous and unusual.",
+   "duration": 5.09
+  },
+  {
+   "id": "dc6ce2a6aa5142c6",
+   "file": "dc6ce2a6aa5142c6.wav",
+   "at": 81.0,
+   "text": "Unusual would then mean the negation of common lawful use.",
+   "duration": 3.67
+  },
+  {
+   "id": "41c657ad78cabf7f",
+   "file": "41c657ad78cabf7f.wav",
+   "at": 82.0,
+   "text": "Rarity created by the challenged ban or by federal freezes would not count.",
+   "duration": 4.12
+  },
+  {
+   "id": "36aecdd6c3856bd6",
+   "file": "36aecdd6c3856bd6.wav",
+   "at": 83.0,
+   "text": "Genuinely new day-one arms would go to Bruen step-two history.",
+   "duration": 3.52
+  },
+  {
+   "id": "73b74e2772d14f6c",
+   "file": "73b74e2772d14f6c.wav",
+   "at": 84.0,
+   "text": "Let's notice the punchline: every state and federal machine-gun ban from nineteen twenty-five to nineteen thirty-four falls outside both dates.",
+   "duration": 8.71
+  },
+  {
+   "id": "83acecacbf8fb2f2",
+   "file": "83acecacbf8fb2f2.wav",
+   "at": 85.0,
+   "text": "Let's look at the exploit.",
+   "duration": 1.26
+  },
+  {
+   "id": "9db0a5d0e2839c12",
+   "file": "9db0a5d0e2839c12.wav",
+   "at": 86.0,
+   "text": "Let's take everything in this next section as a prediction \u2014 a read of the questions and doctrinal hooks ahead of a twenty twenty-seven ruling.",
+   "duration": 8.26
+  },
+  {
+   "id": "63c9281ac3dcdec9",
+   "file": "63c9281ac3dcdec9.wav",
+   "at": 87.0,
+   "text": "Let's remember that older root behind the word power: potis, tied to lord and master.",
+   "duration": 5.14
+  },
+  {
+   "id": "9daabb31fd190b91",
+   "file": "9daabb31fd190b91.wav",
+   "at": 88.0,
+   "text": "I'd test any arms law by what it removes from law-abiding citizens when the state owes them no general constitutional duty to protect them outside custody.",
+   "duration": 9.32
+  },
+  {
+   "id": "89f6acbfaf7730e9",
+   "file": "89f6acbfaf7730e9.wav",
+   "at": 89.0,
+   "text": "I'd ask you to define the terms: hold dangerous and unusual conjunctive, and anchor common use in national lawful possession, excluding rarity the government created.",
+   "duration": 10.65
+  },
+  {
+   "id": "3187664761f3c52a",
+   "file": "3187664761f3c52a.wav",
+   "at": 90.0,
+   "text": "And I'd ask you to hold that a home-possession ban requires possession-ban analogues of equal burden, keeping real legislative tools intact against dangerous individuals and criminal misuse.",
+   "duration": 11.97
+  }
+ ]
+}

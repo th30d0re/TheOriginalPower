@@ -1,0 +1,101 @@
+{
+ "levels": {
+  "P0": {
+   "name": "Critical",
+   "means": "Decides this case",
+   "icon": "M8 2h8l6 6v8l-6 6H8l-6-6V8z M12 7v6 M12 16.5v.01"
+  },
+  "P1": {
+   "name": "High",
+   "means": "Drove the rulings under review",
+   "icon": "M12 3L2 20h20z M12 9v5 M12 17v.01"
+  },
+  "P2": {
+   "name": "Debt",
+   "means": "Needs cleanup",
+   "icon": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M8 12h8"
+  }
+ },
+ "bugs": [
+  {
+   "id": "BUG-01",
+   "level": "P0",
+   "short": "Military use",
+   "icon": "M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z M12 3v18",
+   "owner": "alito",
+   "why": "Asked the States more tough questions than anyone at argument."
+  },
+  {
+   "id": "BUG-02",
+   "level": "P0",
+   "short": "Dangerous and unusual",
+   "icon": "M5 5h6a7 7 0 0 1 0 14H5z M1 9h4 M1 15h4 M18 12h5",
+   "owner": "gorsuch",
+   "why": "Asked if rifles and revolvers were once “unusually dangerous” too (133:12)."
+  },
+  {
+   "id": "BUG-03",
+   "level": "P0",
+   "short": "Common use",
+   "icon": "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6 M16 4.5a3.5 3.5 0 0 1 0 6.5 M18 14.5c2.2.8 3.5 2.6 3.5 5.5",
+   "owner": "kagan",
+   "why": "Asked at argument how the common-use test works (32:10)."
+  },
+  {
+   "id": "BUG-04",
+   "level": "P1",
+   "short": "1791 or 1868",
+   "icon": "M4 6h16v14H4z M4 10h16 M8 3v4 M16 3v4 M9 15h6",
+   "owner": "barrett",
+   "why": "Flagged the open date question in her Bruen concurrence."
+  },
+  {
+   "id": "BUG-05",
+   "level": "P1",
+   "short": "Loose analogies",
+   "icon": "M3 9c3-4 6-4 9 0s6 4 9 0 M3 16c3-4 6-4 9 0s6 4 9 0",
+   "owner": "jackson",
+   "why": "Wrote in Rahimi that lower courts are struggling to apply Bruen."
+  },
+  {
+   "id": "BUG-06",
+   "level": "P1",
+   "short": "Racist laws as tradition",
+   "icon": "M3 5h18l-7 8v6l-4 2v-8z",
+   "owner": "thomas",
+   "why": "Wrote in Bruen about freed people arming to defend themselves."
+  },
+  {
+   "id": "BUG-07",
+   "level": "P2",
+   "short": "Untested exceptions",
+   "icon": "M9 6h12 M9 12h12 M9 18h12 M4 6h.01 M4 12h.01 M4 18h.01",
+   "owner": "kavanaugh",
+   "why": "Repeated Heller’s list of exceptions in his Bruen concurrence."
+  },
+  {
+   "id": "BUG-08",
+   "level": "P1",
+   "short": "10 years open",
+   "icon": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7v5l3.5 2",
+   "owner": "roberts",
+   "why": "Leads the Court that left this question open for 10 years."
+  },
+  {
+   "id": "BUG-09",
+   "level": "P2",
+   "short": "Caetano left unfinished",
+   "icon": "M13 2L5 14h6l-1 8 8-12h-6z",
+   "owner": "alito",
+   "why": "Wrote the Caetano concurrence that never became the holding."
+  },
+  {
+   "id": "BUG-10",
+   "level": "P2",
+   "short": "1 rifle, 2 descriptions",
+   "icon": "M8 3h12v13H8z M8 8H4v13h12v-5",
+   "owner": "sotomayor",
+   "why": "Pressed the AR-15 and M-16 comparison at argument (23:21)."
+  }
+ ]
+}

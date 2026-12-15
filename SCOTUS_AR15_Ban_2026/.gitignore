@@ -1,0 +1,36 @@
+audio/raw/*
+!audio/raw/.gitkeep
+*.wav
+*.mp3
+*.m4a
+video/source/
+
+# --- Keep out of the public repo (2026-12-14) ---
+# Rifle 3D models: derived from gun CAD files (Deterrence Dispensed, M4A1 CAD, FOSSCAD) or unclear licences
+*.glb
+*.blend
+*.rar
+*.stl
+*.step
+*.stp
+# Copyrighted photos and product images
+**/assets/photos/scotus_police_scar.webp
+**/assets/photos/dexter_taylor.webp
+video/models_src/ar15_82/reference/
+# Dependencies and build output
+node_modules/
+dist/
+.test-dist/
+stage-os/.*-tests/
+# Scratch, backups, review images
+scratchpad/
+script/backups/
+*.pre_*
+stage-os/stills/
+stage-os/stills_verify/
+**/screenshots/
+video/os_review/
+# Census tract zips (download again with the lead scripts)
+research/lead/**/*.zip
+# Voice render work folders (Ableton sessions, render state)
+**/_work/

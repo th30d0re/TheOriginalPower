@@ -1,0 +1,38 @@
+.voice-ring {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.voice-ring svg {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  flex: 0 0 auto;
+}
+
+.voice-ring-status {
+  font: 600 28px/1 "IBM Plex Mono", monospace;
+  color: #8c9aa6;
+  letter-spacing: 0.06em;
+}
+
+.voice-ring-status.live {
+  color: #4de2ff;
+}
+
+.voice-ring-status.paused {
+  color: #f2ba54;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-ring svg [data-rotates="1"] {
+    animation: none !important;
+  }
+}

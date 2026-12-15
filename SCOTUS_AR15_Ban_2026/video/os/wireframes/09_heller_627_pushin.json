@@ -1,0 +1,421 @@
+[
+  {
+    "command": "page.setBackground",
+    "params": {
+      "color": "#0d1b2a"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "width": 1920,
+      "height": 1080,
+      "name": "09_heller_627_pushin",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "vertical",
+        "gap": 0,
+        "padding": 0,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 64,
+      "name": "MENU BAR",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          0,
+          32
+        ],
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeBottomWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 1060,
+      "height": 40,
+      "name": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGIN",
+      "text": "KHAYA VERSUS COOK COUNTY  ·  GRANT VERSUS HIGGINS",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 500,
+      "height": 40,
+      "name": "THE CODEBASE UNDER REVIEW",
+      "text": "THE CODEBASE UNDER REVIEW",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 3,
+      "width": 250,
+      "height": 40,
+      "name": "BUG-01 · P0",
+      "text": "BUG-01 · P0",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "right"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 928,
+      "name": "CANVAS",
+      "props": {
+        "fill": "#0d1b2a",
+        "layout": "horizontal",
+        "gap": 24,
+        "padding": [
+          24,
+          32
+        ],
+        "crossAlign": "center"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 7,
+      "width": 1856,
+      "height": 880,
+      "name": "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627",
+      "props": {
+        "fill": "#13263a",
+        "stroke": "#e0a33c",
+        "strokeWeight": 2,
+        "cornerRadius": 10,
+        "layout": "vertical",
+        "gap": 16,
+        "padding": 20,
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 8,
+      "width": 1816,
+      "height": 42,
+      "name": "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · ",
+      "text": "DISTRICT OF COLUMBIA v. HELLER · 554 U.S. 570 · 627",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 30,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 8,
+      "width": 1816,
+      "height": 742,
+      "name": "OPINION VIEWER",
+      "props": {
+        "fill": "none",
+        "layout": "horizontal",
+        "gap": 24
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 1040,
+      "height": 742,
+      "name": "HELLER PAGE 627",
+      "props": {
+        "fill": "#e8c99b",
+        "clip": true
+      }
+    }
+  },
+  {
+    "command": "image.place",
+    "params": {
+      "parent": 11,
+      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/heller_627_crop.png",
+      "width": 1040,
+      "height": 742,
+      "name": "HELLER 627 CROP",
+      "mode": "fit"
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 11,
+      "width": 690,
+      "height": 100,
+      "name": "DANGEROUS AND UNUSUAL HIGHLIGHT",
+      "props": {
+        "fill": "#e0a33c55",
+        "stroke": "#e0a33c",
+        "strokeWeight": 4,
+        "absolute": true,
+        "x": 175,
+        "y": 145,
+        "cornerRadius": 4
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "rectangle",
+      "parent": 11,
+      "width": 700,
+      "height": 95,
+      "name": "M16 HIGHLIGHT",
+      "props": {
+        "fill": "#e052524d",
+        "stroke": "#e05252",
+        "strokeWeight": 4,
+        "absolute": true,
+        "x": 175,
+        "y": 515,
+        "cornerRadius": 4
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 10,
+      "width": 752,
+      "height": 742,
+      "name": "FOUR LINES DRIVE THIS CASE",
+      "props": {
+        "fill": "none",
+        "layout": "vertical",
+        "gap": 24
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 15,
+      "width": 712,
+      "height": 75,
+      "name": "FOUR LINES DRIVE THIS CASE.",
+      "text": "FOUR LINES DRIVE THIS CASE.",
+      "props": {
+        "fill": "#e8c99b",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 40,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 15,
+      "width": 712,
+      "height": 110,
+      "name": "dangerous and unusual weapons",
+      "text": "dangerous and unusual weapons",
+      "props": {
+        "fill": "#e0a33c",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 44,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 15,
+      "width": 712,
+      "height": 140,
+      "name": "M-16 rifles and the like may be banned",
+      "text": "M-16 rifles and the like may be banned",
+      "props": {
+        "fill": "#e05252",
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontSize": 44,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 15,
+      "width": 330,
+      "height": 50,
+      "name": "BUG-01 · P0",
+      "props": {
+        "fill": "#e05252",
+        "layout": "horizontal",
+        "padding": [
+          7,
+          14
+        ],
+        "crossAlign": "center",
+        "cornerRadius": 6
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 19,
+      "width": 302,
+      "height": 36,
+      "name": "BUG-01 · P0",
+      "text": "BUG-01 · P0",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 15,
+      "width": 712,
+      "height": 100,
+      "name": "which branch wins?",
+      "text": "which branch wins?",
+      "props": {
+        "fill": "#f1e6d2",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 42,
+        "lineHeight": "125%",
+        "textAutoResize": "height",
+        "textAlign": "left"
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "frame",
+      "parent": 2,
+      "width": 1920,
+      "height": 88,
+      "name": "DOCK",
+      "props": {
+        "fill": "#13263a",
+        "layout": "horizontal",
+        "padding": [
+          16,
+          32
+        ],
+        "mainAlign": "center",
+        "crossAlign": "center",
+        "stroke": "#8a6a45",
+        "strokeTopWeight": 2
+      }
+    }
+  },
+  {
+    "command": "node.create",
+    "params": {
+      "type": "text",
+      "parent": 22,
+      "width": 1780,
+      "height": 44,
+      "name": "HELLER   ·   554 U.S. 570   ·   627",
+      "text": "HELLER   ·   554 U.S. 570   ·   627",
+      "props": {
+        "fill": "#a8977c",
+        "fontFamily": "Menlo",
+        "fontStyle": "Bold",
+        "fontSize": 28,
+        "lineHeight": "125%",
+        "textAutoResize": "none",
+        "textAlign": "center"
+      }
+    }
+  }
+]

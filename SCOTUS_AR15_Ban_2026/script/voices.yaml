@@ -1,0 +1,13 @@
+speakers:
+  emmanuel_theodore:
+    name: "Emmanuel Theodore"
+    engine: "omnivoice"
+    reference_audio: "voices/candidates/emmanuel_expressive_clean.wav"
+    reference_text: "We can control electrons. We control them so precisely that I can put my voice and my face on the other side of the planet in real time."
+    reference_audio_expressive: "voices/candidates/emmanuel_expressive_clean.wav"
+    reference_text_expressive: "We can control electrons. We control them so precisely that I can put my voice and my face on the other side of the planet in real time."
+    character_profile: "Host and author of The Original Power"
+  oral_argument:
+    name: "Oral Argument"
+    engine: "archive"
+    character_profile: "Official audio, Supreme Court of the United States, December 2, 2026"

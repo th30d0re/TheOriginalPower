@@ -1,0 +1,40 @@
+{
+ "version": 1,
+ "phrases": [
+  {
+   "id": "unusually_dangerous",
+   "pattern": "unusually dangerous",
+   "label": "Changes the test",
+   "why": "Heller's words are \"dangerous and unusual.\" This phrase folds two requirements into one, so a common rifle can fail the test.",
+   "ref": "BUG-02 \u00b7 Heller, 554 U.S. at 627"
+  },
+  {
+   "id": "dangerous_or_unusual",
+   "pattern": "dangerous or unusual",
+   "label": "AND became OR",
+   "why": "Heller says \"dangerous and unusual.\" With \"or,\" any dangerous weapon could be banned, and that includes the handguns Heller protected.",
+   "ref": "BUG-02 \u00b7 theorem T1"
+  },
+  {
+   "id": "assault_weapon",
+   "pattern": "assault (?:weapons?|rifles?)",
+   "label": "Defined by a list",
+   "why": "The bans define this term by named models and features such as a pistol grip or a barrel shroud. The rifles they cover fire one shot per trigger pull.",
+   "ref": "Cook County and Connecticut statutes"
+  },
+  {
+   "id": "high_capacity",
+   "pattern": "high[- ]capacity",
+   "label": "Covers more than magazines",
+   "why": "Both laws still ban an AR-15 that has a five-round magazine, so magazine size does not explain the ban.",
+   "ref": "Theorem F1"
+  },
+  {
+   "id": "identical_m16",
+   "pattern": "identical to the M-?16 except for the selective-fire button",
+   "label": "The exception decides it",
+   "why": "The selective-fire setting is what makes the M-16 a machine gun under federal law. The sentence treats that difference as a small exception.",
+   "ref": "BUG-01 \u00b7 Staples, 511 U.S. at 602-603"
+  }
+ ]
+}

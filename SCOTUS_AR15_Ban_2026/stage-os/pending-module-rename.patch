@@ -1,0 +1,1908 @@
+diff --git a/formal/Formal/Amendment.lean b/formal/Formal/Amendment.lean
+deleted file mode 100644
+--- a/formal/Formal/Amendment.lean
++++ /dev/null
+@@ -1,108 +0,0 @@
+-/-
+-# The Second Amendment, as a specification
+-
+-"A well regulated Militia, being necessary to the security of a free State, the right of the
+-people to keep and bear Arms, shall not be infringed."   (ratified 1791)
+-
+-WHAT THIS FILE CHECKS: the text is written once, as a definition. Lean then checks that the
+-definition is consistent, that it can reject a law, and what follows from it. The files about the
+-right import this one.
+-
+-WHAT IT DOES NOT CHECK: a constitution is a rule people adopted. Lean cannot prove that the rule
+-is wise or that a court must read it this way. The text leaves "infringed" undefined, so it stays
+-an open predicate here. `Heller` below fills it in, and its premises are visible as fields.
+--/
+-
+-namespace Amendment
+-
+-/-- "to keep and bear" -/
+-inductive Act | keep | bear
+-
+-/-- The nouns and verbs of the sentence. Nothing here says how any of them applies. -/
+-structure World where
+-  Person : Type
+-  Thing : Type
+-  Law : Type
+-  ThePeople : Person → Prop                     -- "the people"
+-  Arms : Thing → Prop                           -- "Arms"
+-  Infringes : Law → Person → Act → Thing → Prop -- "infringed"
+-  Valid : Law → Prop                            -- the law may be enforced
+-  MilitiaNecessary : Prop                       -- "being necessary to the security of a free State"
+-
+-/-- "the right of the people to keep and bear Arms, shall not be infringed" -/
+-def ShallNotBeInfringed (w : World) : Prop :=
+-  ∀ law, w.Valid law →
+-    ∀ p, w.ThePeople p →
+-      ∀ act a, w.Arms a →
+-        ¬ w.Infringes law p act a
+-
+-/-- The whole sentence: the stated reason, and the command. -/
+-def SecondAmendment (w : World) : Prop :=
+-  w.MilitiaNecessary ∧ ShallNotBeInfringed w
+-
+-/-! ## What the text alone proves -/
+-
+-/-- The command has force: a law that infringes the right is void. -/
+-theorem infringing_law_is_void {w : World} (text : SecondAmendment w)
+-    {law : w.Law} {p : w.Person} {act : Act} {a : w.Thing}
+-    (person : w.ThePeople p) (arm : w.Arms a)
+-    (infringes : w.Infringes law p act a) : ¬ w.Valid law :=
+-  fun valid => text.2 law valid p person act a arm infringes
+-
+-/-- The specification is consistent and does work: in one world it holds, one law stands, and
+-another law is void. -/
+-theorem text_is_consistent :
+-    ∃ w : World, SecondAmendment w ∧ (∃ l, w.Valid l) ∧ (∃ l, ¬ w.Valid l) := by
+-  refine ⟨⟨Unit, Unit, Bool, fun _ => True, fun _ => True,
+-    fun l _ _ _ => l = false, fun l => l = true, True⟩,
+-    ⟨trivial, ?_⟩, ⟨true, rfl⟩, ⟨false, by simp⟩⟩
+-  intro law valid _ _ _ _ _ infringes
+-  simp_all
+-
+-/-- The militia clause read as a reason ("because") or as a condition ("if"): the command is the
+-same, since the sentence itself asserts that the militia is necessary. -/
+-theorem preface_does_not_change_command (w : World) :
+-    SecondAmendment w ↔
+-      (w.MilitiaNecessary ∧ (w.MilitiaNecessary → ShallNotBeInfringed w)) :=
+-  ⟨fun h => ⟨h.1, fun _ => h.2⟩, fun h => ⟨h.1, h.2 h.1⟩⟩
+-
+-/-- A reading that protects only people serving in a militia. -/
+-def MilitiaOnly (w : World) (Serving : w.Person → Prop) : Prop :=
+-  ∀ law, w.Valid law →
+-    ∀ p, w.ThePeople p → Serving p →
+-      ∀ act a, w.Arms a → ¬ w.Infringes law p act a
+-
+-/-- The militia-only reading is a different, weaker rule. It allows laws the text forbids. -/
+-theorem militia_only_is_a_different_rule :
+-    ¬ (∀ (w : World) (Serving : w.Person → Prop),
+-        MilitiaOnly w Serving → ShallNotBeInfringed w) := by
+-  intro h
+-  exact h ⟨Unit, Unit, Unit, fun _ => True, fun _ => True,
+-      fun _ _ _ _ => True, fun _ => True, True⟩ (fun _ => False)
+-    (fun _ _ _ _ serving => serving.elim) () trivial () trivial .keep () trivial trivial
+-
+-/-! ## Heller's reading, added on top of the text -/
+-
+-/-- What a court adds. `onlyExcuse` is the premise to defend: the "dangerous and unusual"
+-tradition is the only historical ground for a ban on possessing a class of arms, so any other
+-such ban infringes. The States dispute it. -/
+-structure Heller (w : World) where
+-  Bans : w.Law → w.Thing → Prop
+-  Excluded : w.Thing → Prop
+-  onlyExcuse : ∀ law p a, w.ThePeople p → w.Arms a →
+-    Bans law a → ¬ Excluded a → w.Infringes law p .keep a
+-
+-/-- Some enforceable law bans this arm. -/
+-def Bannable {w : World} (h : Heller w) (a : w.Thing) : Prop :=
+-  ∃ law, w.Valid law ∧ h.Bans law a
+-
+-/-- The bridge every downstream proof uses: the amendment forbids banning an arm that is outside
+-the exclusion. The earlier files assumed this step. Here it is proved from the text. -/
+-theorem protected_arm_cannot_be_banned {w : World} (text : SecondAmendment w) (h : Heller w)
+-    {p : w.Person} (person : w.ThePeople p) :
+-    ∀ a, (w.Arms a ∧ ¬ h.Excluded a) → ¬ Bannable h a :=
+-  fun a ⟨arm, notExcluded⟩ ⟨law, valid, bans⟩ =>
+-    infringing_law_is_void text person arm
+-      (h.onlyExcuse law p a person arm bans notExcluded) valid
+-
+-end Amendment
+diff --git a/formal/Formal/SecondAmendment.lean b/formal/Formal/SecondAmendment.lean
+--- a/formal/Formal/SecondAmendment.lean
++++ b/formal/Formal/SecondAmendment.lean
+@@ -1,171 +1,108 @@
+-/-
+-# Second Amendment tests as logic — the AR-15 ban cases (argued 2 Dec 2026)
+-
+-Source: `SCOTUS_AR15_Ban_2026/analysis/formal_logic.md`, theorems T1, T3, T4, T7.
+-
+-WHAT THIS FILE CHECKS: that each conclusion follows from the stated tests and
+-premises. Each premise is a hypothesis of the theorem, so every assumption is
+-visible in the signature.
+-
+-WHAT IT DOES NOT CHECK: whether a premise is true. "Every firearm is dangerous",
+-"a ban drives local possession to zero", "a .30-06 carries more energy than a
+-5.56" and "handguns can be converted" are empirical claims. They are verified
+-(or not) in `SCOTUS_AR15_Ban_2026/factcheck/claims.csv`, not here. Whether a
+-court is bound to read Heller this way is a legal question. Lean says nothing
+-about it. See `formal/README.md`.
+--/
+-
+-import Formal.Amendment
+-
+-namespace SecondAmendment
+-
+-variable {Arm : Type}
+-
+-/-! ## T1 — Heller's conjunction cannot be rewritten as a disjunction
+-
+-Heller, 554 U.S. at 627: the right does not extend to "dangerous and unusual"
+-weapons. Heller also holds handguns protected, and a handgun is dangerous. -/
+-
+-/-- The disjunctive rewrite (Worman, Capen) contradicts Heller's handgun holding. -/
+-theorem or_rewrite_contradicts_heller
+-    (Prot D U : Arm → Prop) (handgun : Arm)
+-    (hD : D handgun)                       -- a handgun is dangerous
+-    (hProt : Prot handgun)                 -- Heller: handguns are protected
+-    (orRule : ∀ a, ¬ Prot a ↔ (D a ∨ U a)) -- the rewritten test
+-    : False :=
+-  ((orRule handgun).mpr (Or.inl hD)) hProt
+-
+-/-- Heller's own conjunctive test is consistent with the same facts:
+-a dangerous handgun in common use stays protected. -/
+-theorem and_rule_consistent
+-    (Prot D U : Arm → Prop) (handgun : Arm)
+-    (hU : ¬ U handgun)                      -- handguns are in common use
+-    (andRule : ∀ a, ¬ Prot a ↔ (D a ∧ U a))
+-    : Prot handgun := by
+-  apply Classical.byContradiction
+-  intro hNot
+-  exact hU ((andRule handgun).mp hNot).2
+-
+-/-- Corollary: if every firearm is dangerous, the disjunctive test protects
+-no firearm at all. -/
+-theorem or_rewrite_empties_right
+-    (Prot D U Firearm : Arm → Prop)
+-    (allDangerous : ∀ a, Firearm a → D a)
+-    (orRule : ∀ a, ¬ Prot a ↔ (D a ∨ U a))
+-    : ∀ a, Firearm a → ¬ Prot a :=
+-  fun a hF => (orRule a).mpr (Or.inl (allDangerous a hF))
+-
+-/-! ## T3 — common use measured inside the banning jurisdiction is circular -/
+-
+-/-- If "unusual" means "not commonly possessed here", and a ban makes the arm
+-not commonly possessed here, then every ban of a dangerous arm passes the test.
+-The test rejects nothing. -/
+-theorem local_common_use_is_vacuous
+-    (Ban D CommonLocal : Arm → Prop)
+-    (banKillsLocalUse : ∀ a, Ban a → ¬ CommonLocal a)   -- empirical premise
+-    (allDangerous : ∀ a, D a)
+-    (Valid : Arm → Prop)
+-    (test : ∀ a, Valid a ↔ (D a ∧ ¬ CommonLocal a))     -- ban valid iff dangerous ∧ unusual (local)
+-    : ∀ a, Ban a → Valid a :=
+-  fun a hBan => (test a).mpr ⟨allDangerous a, banKillsLocalUse a hBan⟩
+-
+-/-- With a national measure that the local ban cannot move, the test can
+-reject a ban: an arm in common national use defeats any local ban of it. -/
+-theorem national_common_use_constrains
+-    (Ban D CommonNational : Arm → Prop)
+-    (Valid : Arm → Prop)
+-    (test : ∀ a, Valid a ↔ (D a ∧ ¬ CommonNational a))
+-    (a : Arm) (hBan : Ban a) (hCommon : CommonNational a)
+-    : Ban a ∧ ¬ Valid a :=
+-  ⟨hBan, fun hV => ((test a).mp hV).2 hCommon⟩
+-
+-/-! ## T4 — a ban justified by lethality must be upward-closed in lethality -/
+-
+-/-- If the banned set were defined by lethality, anything at least as lethal as
+-a banned arm would also be banned. A ban that covers the AR-15 and leaves a more
+-powerful bolt-action rifle legal is therefore not a lethality rule. -/
+-theorem ban_is_not_a_lethality_rule
+-    (Banned : Arm → Prop) (L : Arm → Nat) (ar15 boltRifle : Arm)
+-    (hAR : Banned ar15) (hBolt : ¬ Banned boltRifle)
+-    (hL : L ar15 ≤ L boltRifle)             -- empirical premise (claims C049)
+-    : ¬ (∀ a b, Banned a → L a ≤ L b → Banned b) :=
+-  fun upClosed => hBolt (upClosed ar15 boltRifle hAR hL)
+-
+-/-! ## T7 — "it can be converted" proves too much -/
+-
+-/-- If convertibility to automatic fire made an arm bannable, then protected
+-handguns, which can also be converted, would be bannable. Heller holds them
+-protected, and a protected arm cannot be banned. -/
+-theorem convertibility_proves_too_much
+-    (Prot Convertible Bannable : Arm → Prop) (handgun : Arm)
+-    (rule : ∀ a, Convertible a → Bannable a)   -- the opponents' rule
+-    (hConv : Convertible handgun)              -- empirical premise
+-    (hProt : Prot handgun)                     -- Heller
+-    (protNotBannable : ∀ a, Prot a → ¬ Bannable a)
+-    : False :=
+-  protNotBannable handgun hProt (rule handgun hConv)
+-
+-/-! ## Downstream of the text
+-
+-The theorems above take "a protected arm cannot be banned" as given. These versions import the
+-amendment and derive it (`Amendment.protected_arm_cannot_be_banned`). -/
+-
+-section FromTheText
+-open Amendment
+-
+-variable {w : World} (text : SecondAmendment w) (h : Heller w)
+-  {p : w.Person} (person : w.ThePeople p)
+-include text person
+-
+-/-- The result for these cases. Read "dangerous and unusual" as written, measure "unusual"
+-nationally, and no law may ban an arm in common use. -/
+-theorem common_arm_ban_is_void
+-    (Dangerous CommonNational : w.Thing → Prop)
+-    (andRule : ∀ a, h.Excluded a ↔ (Dangerous a ∧ ¬ CommonNational a))
+-    (ar15 : w.Thing) (arm : w.Arms ar15)
+-    (common : CommonNational ar15)          -- empirical premise
+-    : ¬ Bannable h ar15 :=
+-  protected_arm_cannot_be_banned text h person ar15
+-    ⟨arm, fun ex => ((andRule ar15).mp ex).2 common⟩
+-
+-/-- T7 from the text: "it can be converted" would ban handguns, which the amendment protects. -/
+-theorem convertibility_contradicts_the_text
+-    (Convertible : w.Thing → Prop) (handgun : w.Thing)
+-    (rule : ∀ a, Convertible a → Bannable h a)
+-    (hConv : Convertible handgun)           -- empirical premise
+-    (arm : w.Arms handgun) (heller : ¬ h.Excluded handgun)
+-    : False :=
+-  convertibility_proves_too_much (fun a => w.Arms a ∧ ¬ h.Excluded a) Convertible (Bannable h)
+-    handgun rule hConv ⟨arm, heller⟩ (protected_arm_cannot_be_banned text h person)
+-
+-end FromTheText
+-
+-open Amendment in
+-/-- T1 from the text: change AND to OR, and the amendment can hold, word for word, while one valid
+-law bans every arm, including arms in common use. -/
+-theorem or_rule_permits_total_ban :
+-    ∃ (w : World) (h : Heller w) (Dangerous Unusual : w.Thing → Prop),
+-      SecondAmendment w ∧ (∃ p, w.ThePeople p) ∧ (∃ a, w.Arms a) ∧
+-      (∀ a, h.Excluded a ↔ (Dangerous a ∨ Unusual a)) ∧
+-      (∀ a, ¬ Unusual a) ∧
+-      ∃ law, w.Valid law ∧ ∀ a, h.Bans law a :=
+-  ⟨⟨Unit, Unit, Unit, fun _ => True, fun _ => True, fun _ _ _ _ => False, fun _ => True, True⟩,
+-    ⟨fun _ _ => True, fun _ => True, fun _ _ _ _ _ _ notEx => notEx trivial⟩,
+-    fun _ => True, fun _ => False,
+-    ⟨trivial, fun _ _ _ _ _ _ _ bad => bad⟩, ⟨(), trivial⟩, ⟨(), trivial⟩,
+-    fun _ => ⟨fun _ => Or.inl trivial, fun _ => trivial⟩, fun _ bad => bad,
+-    (), trivial, fun _ => trivial⟩
+-
+-open Amendment in
+-/-- T3 from the text: count common use only where the ban applies, and every banned arm falls
+-into the exclusion. The amendment never reaches the ban. -/
+-theorem local_count_switches_off_the_text {w : World} (h : Heller w)
+-    (Dangerous CommonLocal : w.Thing → Prop)
+-    (localRule : ∀ a, h.Excluded a ↔ (Dangerous a ∧ ¬ CommonLocal a))
+-    (allDangerous : ∀ a, Dangerous a)
+-    (banKillsLocalUse : ∀ law a, h.Bans law a → ¬ CommonLocal a)   -- empirical premise
+-    : ∀ law a, h.Bans law a → h.Excluded a :=
+-  fun law a hBan => local_common_use_is_vacuous (fun a => ∃ l, h.Bans l a) Dangerous CommonLocal
+-    (fun a ⟨l, hl⟩ => banKillsLocalUse l a hl) allDangerous h.Excluded localRule a ⟨law, hBan⟩
+-
+-end SecondAmendment
++/-
++# The Second Amendment, as a specification
++
++"A well regulated Militia, being necessary to the security of a free State, the right of the
++people to keep and bear Arms, shall not be infringed."   (ratified 1791)
++
++WHAT THIS FILE CHECKS: the text is written once, as a definition. Lean then checks that the
++definition is consistent, that it can reject a law, and what follows from it. The files about the
++right import this one.
++
++WHAT IT DOES NOT CHECK: a constitution is a rule people adopted. Lean cannot prove that the rule
++is wise or that a court must read it this way. The text leaves "infringed" undefined, so it stays
++an open predicate here. `Heller` below fills it in, and its premises are visible as fields.
++-/
++
++namespace Amendment
++
++/-- "to keep and bear" -/
++inductive Act | keep | bear
++
++/-- The nouns and verbs of the sentence. Nothing here says how any of them applies. -/
++structure World where
++  Person : Type
++  Thing : Type
++  Law : Type
++  ThePeople : Person → Prop                     -- "the people"
++  Arms : Thing → Prop                           -- "Arms"
++  Infringes : Law → Person → Act → Thing → Prop -- "infringed"
++  Valid : Law → Prop                            -- the law may be enforced
++  MilitiaNecessary : Prop                       -- "being necessary to the security of a free State"
++
++/-- "the right of the people to keep and bear Arms, shall not be infringed" -/
++def ShallNotBeInfringed (w : World) : Prop :=
++  ∀ law, w.Valid law →
++    ∀ p, w.ThePeople p →
++      ∀ act a, w.Arms a →
++        ¬ w.Infringes law p act a
++
++/-- The whole sentence: the stated reason, and the command. -/
++def SecondAmendment (w : World) : Prop :=
++  w.MilitiaNecessary ∧ ShallNotBeInfringed w
++
++/-! ## What the text alone proves -/
++
++/-- The command has force: a law that infringes the right is void. -/
++theorem infringing_law_is_void {w : World} (text : SecondAmendment w)
++    {law : w.Law} {p : w.Person} {act : Act} {a : w.Thing}
++    (person : w.ThePeople p) (arm : w.Arms a)
++    (infringes : w.Infringes law p act a) : ¬ w.Valid law :=
++  fun valid => text.2 law valid p person act a arm infringes
++
++/-- The specification is consistent and does work: in one world it holds, one law stands, and
++another law is void. -/
++theorem text_is_consistent :
++    ∃ w : World, SecondAmendment w ∧ (∃ l, w.Valid l) ∧ (∃ l, ¬ w.Valid l) := by
++  refine ⟨⟨Unit, Unit, Bool, fun _ => True, fun _ => True,
++    fun l _ _ _ => l = false, fun l => l = true, True⟩,
++    ⟨trivial, ?_⟩, ⟨true, rfl⟩, ⟨false, by simp⟩⟩
++  intro law valid _ _ _ _ _ infringes
++  simp_all
++
++/-- The militia clause read as a reason ("because") or as a condition ("if"): the command is the
++same, since the sentence itself asserts that the militia is necessary. -/
++theorem preface_does_not_change_command (w : World) :
++    SecondAmendment w ↔
++      (w.MilitiaNecessary ∧ (w.MilitiaNecessary → ShallNotBeInfringed w)) :=
++  ⟨fun h => ⟨h.1, fun _ => h.2⟩, fun h => ⟨h.1, h.2 h.1⟩⟩
++
++/-- A reading that protects only people serving in a militia. -/
++def MilitiaOnly (w : World) (Serving : w.Person → Prop) : Prop :=
++  ∀ law, w.Valid law →
++    ∀ p, w.ThePeople p → Serving p →
++      ∀ act a, w.Arms a → ¬ w.Infringes law p act a
++
++/-- The militia-only reading is a different, weaker rule. It allows laws the text forbids. -/
++theorem militia_only_is_a_different_rule :
++    ¬ (∀ (w : World) (Serving : w.Person → Prop),
++        MilitiaOnly w Serving → ShallNotBeInfringed w) := by
++  intro h
++  exact h ⟨Unit, Unit, Unit, fun _ => True, fun _ => True,
++      fun _ _ _ _ => True, fun _ => True, True⟩ (fun _ => False)
++    (fun _ _ _ _ serving => serving.elim) () trivial () trivial .keep () trivial trivial
++
++/-! ## Heller's reading, added on top of the text -/
++
++/-- What a court adds. `onlyExcuse` is the premise to defend: the "dangerous and unusual"
++tradition is the only historical ground for a ban on possessing a class of arms, so any other
++such ban infringes. The States dispute it. -/
++structure Heller (w : World) where
++  Bans : w.Law → w.Thing → Prop
++  Excluded : w.Thing → Prop
++  onlyExcuse : ∀ law p a, w.ThePeople p → w.Arms a →
++    Bans law a → ¬ Excluded a → w.Infringes law p .keep a
++
++/-- Some enforceable law bans this arm. -/
++def Bannable {w : World} (h : Heller w) (a : w.Thing) : Prop :=
++  ∃ law, w.Valid law ∧ h.Bans law a
++
++/-- The bridge every downstream proof uses: the amendment forbids banning an arm that is outside
++the exclusion. The earlier files assumed this step. Here it is proved from the text. -/
++theorem protected_arm_cannot_be_banned {w : World} (text : SecondAmendment w) (h : Heller w)
++    {p : w.Person} (person : w.ThePeople p) :
++    ∀ a, (w.Arms a ∧ ¬ h.Excluded a) → ¬ Bannable h a :=
++  fun a ⟨arm, notExcluded⟩ ⟨law, valid, bans⟩ =>
++    infringing_law_is_void text person arm
++      (h.onlyExcuse law p a person arm bans notExcluded) valid
++
++end Amendment
+diff --git a/formal/Formal/ARBanTests.lean b/formal/Formal/ARBanTests.lean
+new file mode 100644
+--- /dev/null
++++ b/formal/Formal/ARBanTests.lean
+@@ -0,0 +1,171 @@
++/-
++# Second Amendment tests as logic — the AR-15 ban cases (argued 2 Dec 2026)
++
++Source: `SCOTUS_AR15_Ban_2026/analysis/formal_logic.md`, theorems T1, T3, T4, T7.
++
++WHAT THIS FILE CHECKS: that each conclusion follows from the stated tests and
++premises. Each premise is a hypothesis of the theorem, so every assumption is
++visible in the signature.
++
++WHAT IT DOES NOT CHECK: whether a premise is true. "Every firearm is dangerous",
++"a ban drives local possession to zero", "a .30-06 carries more energy than a
++5.56" and "handguns can be converted" are empirical claims. They are verified
++(or not) in `SCOTUS_AR15_Ban_2026/factcheck/claims.csv`, not here. Whether a
++court is bound to read Heller this way is a legal question. Lean says nothing
++about it. See `formal/README.md`.
++-/
++
++import Formal.SecondAmendment
++
++namespace SecondAmendment
++
++variable {Arm : Type}
++
++/-! ## T1 — Heller's conjunction cannot be rewritten as a disjunction
++
++Heller, 554 U.S. at 627: the right does not extend to "dangerous and unusual"
++weapons. Heller also holds handguns protected, and a handgun is dangerous. -/
++
++/-- The disjunctive rewrite (Worman, Capen) contradicts Heller's handgun holding. -/
++theorem or_rewrite_contradicts_heller
++    (Prot D U : Arm → Prop) (handgun : Arm)
++    (hD : D handgun)                       -- a handgun is dangerous
++    (hProt : Prot handgun)                 -- Heller: handguns are protected
++    (orRule : ∀ a, ¬ Prot a ↔ (D a ∨ U a)) -- the rewritten test
++    : False :=
++  ((orRule handgun).mpr (Or.inl hD)) hProt
++
++/-- Heller's own conjunctive test is consistent with the same facts:
++a dangerous handgun in common use stays protected. -/
++theorem and_rule_consistent
++    (Prot D U : Arm → Prop) (handgun : Arm)
++    (hU : ¬ U handgun)                      -- handguns are in common use
++    (andRule : ∀ a, ¬ Prot a ↔ (D a ∧ U a))
++    : Prot handgun := by
++  apply Classical.byContradiction
++  intro hNot
++  exact hU ((andRule handgun).mp hNot).2
++
++/-- Corollary: if every firearm is dangerous, the disjunctive test protects
++no firearm at all. -/
++theorem or_rewrite_empties_right
++    (Prot D U Firearm : Arm → Prop)
++    (allDangerous : ∀ a, Firearm a → D a)
++    (orRule : ∀ a, ¬ Prot a ↔ (D a ∨ U a))
++    : ∀ a, Firearm a → ¬ Prot a :=
++  fun a hF => (orRule a).mpr (Or.inl (allDangerous a hF))
++
++/-! ## T3 — common use measured inside the banning jurisdiction is circular -/
++
++/-- If "unusual" means "not commonly possessed here", and a ban makes the arm
++not commonly possessed here, then every ban of a dangerous arm passes the test.
++The test rejects nothing. -/
++theorem local_common_use_is_vacuous
++    (Ban D CommonLocal : Arm → Prop)
++    (banKillsLocalUse : ∀ a, Ban a → ¬ CommonLocal a)   -- empirical premise
++    (allDangerous : ∀ a, D a)
++    (Valid : Arm → Prop)
++    (test : ∀ a, Valid a ↔ (D a ∧ ¬ CommonLocal a))     -- ban valid iff dangerous ∧ unusual (local)
++    : ∀ a, Ban a → Valid a :=
++  fun a hBan => (test a).mpr ⟨allDangerous a, banKillsLocalUse a hBan⟩
++
++/-- With a national measure that the local ban cannot move, the test can
++reject a ban: an arm in common national use defeats any local ban of it. -/
++theorem national_common_use_constrains
++    (Ban D CommonNational : Arm → Prop)
++    (Valid : Arm → Prop)
++    (test : ∀ a, Valid a ↔ (D a ∧ ¬ CommonNational a))
++    (a : Arm) (hBan : Ban a) (hCommon : CommonNational a)
++    : Ban a ∧ ¬ Valid a :=
++  ⟨hBan, fun hV => ((test a).mp hV).2 hCommon⟩
++
++/-! ## T4 — a ban justified by lethality must be upward-closed in lethality -/
++
++/-- If the banned set were defined by lethality, anything at least as lethal as
++a banned arm would also be banned. A ban that covers the AR-15 and leaves a more
++powerful bolt-action rifle legal is therefore not a lethality rule. -/
++theorem ban_is_not_a_lethality_rule
++    (Banned : Arm → Prop) (L : Arm → Nat) (ar15 boltRifle : Arm)
++    (hAR : Banned ar15) (hBolt : ¬ Banned boltRifle)
++    (hL : L ar15 ≤ L boltRifle)             -- empirical premise (claims C049)
++    : ¬ (∀ a b, Banned a → L a ≤ L b → Banned b) :=
++  fun upClosed => hBolt (upClosed ar15 boltRifle hAR hL)
++
++/-! ## T7 — "it can be converted" proves too much -/
++
++/-- If convertibility to automatic fire made an arm bannable, then protected
++handguns, which can also be converted, would be bannable. Heller holds them
++protected, and a protected arm cannot be banned. -/
++theorem convertibility_proves_too_much
++    (Prot Convertible Bannable : Arm → Prop) (handgun : Arm)
++    (rule : ∀ a, Convertible a → Bannable a)   -- the opponents' rule
++    (hConv : Convertible handgun)              -- empirical premise
++    (hProt : Prot handgun)                     -- Heller
++    (protNotBannable : ∀ a, Prot a → ¬ Bannable a)
++    : False :=
++  protNotBannable handgun hProt (rule handgun hConv)
++
++/-! ## Downstream of the text
++
++The theorems above take "a protected arm cannot be banned" as given. These versions import the
++amendment and derive it (`Amendment.protected_arm_cannot_be_banned`). -/
++
++section FromTheText
++open Amendment
++
++variable {w : World} (text : SecondAmendment w) (h : Heller w)
++  {p : w.Person} (person : w.ThePeople p)
++include text person
++
++/-- The result for these cases. Read "dangerous and unusual" as written, measure "unusual"
++nationally, and no law may ban an arm in common use. -/
++theorem common_arm_ban_is_void
++    (Dangerous CommonNational : w.Thing → Prop)
++    (andRule : ∀ a, h.Excluded a ↔ (Dangerous a ∧ ¬ CommonNational a))
++    (ar15 : w.Thing) (arm : w.Arms ar15)
++    (common : CommonNational ar15)          -- empirical premise
++    : ¬ Bannable h ar15 :=
++  protected_arm_cannot_be_banned text h person ar15
++    ⟨arm, fun ex => ((andRule ar15).mp ex).2 common⟩
++
++/-- T7 from the text: "it can be converted" would ban handguns, which the amendment protects. -/
++theorem convertibility_contradicts_the_text
++    (Convertible : w.Thing → Prop) (handgun : w.Thing)
++    (rule : ∀ a, Convertible a → Bannable h a)
++    (hConv : Convertible handgun)           -- empirical premise
++    (arm : w.Arms handgun) (heller : ¬ h.Excluded handgun)
++    : False :=
++  convertibility_proves_too_much (fun a => w.Arms a ∧ ¬ h.Excluded a) Convertible (Bannable h)
++    handgun rule hConv ⟨arm, heller⟩ (protected_arm_cannot_be_banned text h person)
++
++end FromTheText
++
++open Amendment in
++/-- T1 from the text: change AND to OR, and the amendment can hold, word for word, while one valid
++law bans every arm, including arms in common use. -/
++theorem or_rule_permits_total_ban :
++    ∃ (w : World) (h : Heller w) (Dangerous Unusual : w.Thing → Prop),
++      SecondAmendment w ∧ (∃ p, w.ThePeople p) ∧ (∃ a, w.Arms a) ∧
++      (∀ a, h.Excluded a ↔ (Dangerous a ∨ Unusual a)) ∧
++      (∀ a, ¬ Unusual a) ∧
++      ∃ law, w.Valid law ∧ ∀ a, h.Bans law a :=
++  ⟨⟨Unit, Unit, Unit, fun _ => True, fun _ => True, fun _ _ _ _ => False, fun _ => True, True⟩,
++    ⟨fun _ _ => True, fun _ => True, fun _ _ _ _ _ _ notEx => notEx trivial⟩,
++    fun _ => True, fun _ => False,
++    ⟨trivial, fun _ _ _ _ _ _ _ bad => bad⟩, ⟨(), trivial⟩, ⟨(), trivial⟩,
++    fun _ => ⟨fun _ => Or.inl trivial, fun _ => trivial⟩, fun _ bad => bad,
++    (), trivial, fun _ => trivial⟩
++
++open Amendment in
++/-- T3 from the text: count common use only where the ban applies, and every banned arm falls
++into the exclusion. The amendment never reaches the ban. -/
++theorem local_count_switches_off_the_text {w : World} (h : Heller w)
++    (Dangerous CommonLocal : w.Thing → Prop)
++    (localRule : ∀ a, h.Excluded a ↔ (Dangerous a ∧ ¬ CommonLocal a))
++    (allDangerous : ∀ a, Dangerous a)
++    (banKillsLocalUse : ∀ law a, h.Bans law a → ¬ CommonLocal a)   -- empirical premise
++    : ∀ law a, h.Bans law a → h.Excluded a :=
++  fun law a hBan => local_common_use_is_vacuous (fun a => ∃ l, h.Bans l a) Dangerous CommonLocal
++    (fun a ⟨l, hl⟩ => banKillsLocalUse l a hl) allDangerous h.Excluded localRule a ⟨law, hBan⟩
++
++end SecondAmendment
+diff --git a/formal/Formal.lean b/formal/Formal.lean
+--- a/formal/Formal.lean
++++ b/formal/Formal.lean
+@@ -1,16 +1,16 @@
+-/-
+-The machine-checked core of *The Original Power*.
+-
+-See `formal/README.md` for what this project verifies and, more importantly,
+-what it does not.
+--/
+-import Formal.Nodes
+-import Formal.Circuit
+-import Formal.Wage
+-import Formal.Intersection
+-import Formal.Amendment
+-import Formal.SecondAmendment
+-import Formal.Fallacies
+-import Formal.FallaciesSweep
+-import Formal.Pro2AAudit
+-import Formal.StateViolence
++/-
++The machine-checked core of *The Original Power*.
++
++See `formal/README.md` for what this project verifies and, more importantly,
++what it does not.
++-/
++import Formal.Nodes
++import Formal.Circuit
++import Formal.Wage
++import Formal.Intersection
++import Formal.SecondAmendment
++import Formal.ARBanTests
++import Formal.Fallacies
++import Formal.FallaciesSweep
++import Formal.Pro2AAudit
++import Formal.StateViolence
+diff --git a/formal/Formal/Fallacies.lean b/formal/Formal/Fallacies.lean
+--- a/formal/Formal/Fallacies.lean
++++ b/formal/Formal/Fallacies.lean
+@@ -1,163 +1,163 @@
+-/-
+-# Argument forms from the 2 Dec 2026 AR-15 argument, checked
+-
+-Source quotes: `SCOTUS_AR15_Ban_2026/transcript/attributed.md` (machine transcript; verify
+-against the official transcript before citing). Analysis: `analysis/fallacies.md`.
+-
+-Two kinds of result:
+-
+-* **Invalidity** — `¬ (∀ model, premises → conclusion)`, proved by exhibiting one concrete
+-  model (over `Bool`) where the premises hold and the conclusion fails. This shows the
+-  inference FORM is not logically valid. It does not show the conclusion is false.
+-* **Inconsistency** — the speaker's stated premises plus a holding the Court must respect
+-  derive `False`. Then at least one premise has to go.
+-
+-WHAT THIS DOES NOT CHECK: that the speaker meant the form we attribute. That is a reading
+-of the transcript, recorded with the quote in `analysis/fallacies.md`.
+--/
+-
+-import Formal.Amendment
+-
+-namespace Fallacies
+-
+-/-! ## F1 — Moving the predicate (Prelogar, 1:48:28)
+-
+-Alito asked whether ordinary hunting rifles also penetrate Kevlar. Answer: they "potentially
+-are able to," but are limited by a "fixed three to five round magazine." The stated reason
+-for banning becomes magazine capacity. The challenged laws ban by model and features, so an
+-AR-15 holding a 5-round magazine is still banned. -/
+-
+-/-- If capacity is the reason, the ban must cover only high-capacity arms. One banned arm
+-with low capacity (an AR-15 with a 5-round magazine) shows the reason does not justify the
+-classification. -/
+-theorem reason_does_not_cover_ban {Arm : Type}
+-    (Banned HighCap : Arm → Prop) (ar15_5rd : Arm)
+-    (hBanned : Banned ar15_5rd)          -- statute: named model / features, any magazine
+-    (hLow : ¬ HighCap ar15_5rd)          -- fact: 5-round magazine
+-    : ¬ (∀ a, Banned a → HighCap a) :=
+-  fun h => hLow (h ar15_5rd hBanned)
+-
+-/-- And penetration cannot be the reason either: it is shared with unbanned hunting rifles. -/
+-theorem penetration_not_the_predicate {Arm : Type}
+-    (Banned Penetrates : Arm → Prop) (huntingRifle : Arm)
+-    (hPen : Penetrates huntingRifle)     -- conceded: "potentially are able to penetrate"
+-    (hLegal : ¬ Banned huntingRifle)
+-    : ¬ (∀ a, Penetrates a → Banned a) :=
+-  fun h => hLegal (h huntingRifle hPen)
+-
+-/-! ## F2 — Special pleading on handguns (Prelogar, 1:42:19)
+-
+-She says semi-automatic handguns fall outside the tradition that supports banning AR-15s.
+-If the operative reason is a capacity/lethality property P, and a protected handgun has P,
+-the rule "P → bannable" contradicts Heller unless P is redefined. -/
+-
+-theorem handgun_exception_is_inconsistent {Arm : Type}
+-    (P Bannable Prot : Arm → Prop) (semiAutoHandgun : Arm)
+-    (rule : ∀ a, P a → Bannable a)       -- the stated reason, applied evenly
+-    (hP : P semiAutoHandgun)              -- e.g. detachable 15+ round magazine
+-    (heller : Prot semiAutoHandgun)       -- Heller
+-    (protNotBannable : ∀ a, Prot a → ¬ Bannable a)
+-    : False :=
+-  protNotBannable semiAutoHandgun heller (rule semiAutoHandgun hP)
+-
+-open Amendment in
+-/-- The same result from the amendment's text: the stated reason, applied evenly, would ban a
+-handgun the text protects. -/
+-theorem handgun_exception_contradicts_the_text {w : World} (text : SecondAmendment w)
+-    (h : Heller w) {p : w.Person} (person : w.ThePeople p)
+-    (P : w.Thing → Prop) (semiAutoHandgun : w.Thing)
+-    (rule : ∀ a, P a → Bannable h a)
+-    (hP : P semiAutoHandgun)
+-    (arm : w.Arms semiAutoHandgun) (heller : ¬ h.Excluded semiAutoHandgun)
+-    : False :=
+-  handgun_exception_is_inconsistent P (Bannable h) (fun a => w.Arms a ∧ ¬ h.Excluded a)
+-    semiAutoHandgun rule hP ⟨arm, heller⟩ (protected_arm_cannot_be_banned text h person)
+-
+-/-! ## F3 — Frequency of defensive use substituted for common use (Sotomayor, ~0:10:50, 0:25:21)
+-
+-"How many people carry those in public for self-defense?" / "It's used very infrequently for
+-both of those things." Heller's test is common possession for lawful purposes. The inference
+-"possessed commonly for lawful purposes → used frequently in self-defense" is invalid. -/
+-
+-/-- Counter-model: an arm commonly possessed for lawful purposes that is rarely fired in
+-defense. So low defensive frequency cannot refute common use. -/
+-theorem common_use_does_not_imply_frequent_defense :
+-    ¬ (∀ (Arm : Type) (CommonUse FrequentDefense : Arm → Prop),
+-        ∀ a, CommonUse a → FrequentDefense a) := by
+-  intro h
+-  have := h Bool (fun _ => True) (fun _ => False) true trivial
+-  exact this
+-
+-/-- Applied evenly, a frequency test also removes handgun protection whenever handguns are
+-rarely fired in defense — contradicting Heller. -/
+-theorem frequency_test_contradicts_heller {Arm : Type}
+-    (Prot FrequentDefense : Arm → Prop) (handgun : Arm)
+-    (test : ∀ a, Prot a → FrequentDefense a)
+-    (hRare : ¬ FrequentDefense handgun)   -- empirical premise; verify before use
+-    (heller : Prot handgun)
+-    : False :=
+-  hRare (test handgun heller)
+-
+-/-! ## F4 — Carry rule offered for a possession ban (Sotomayor, 0:10:16)
+-
+-"Mobs were prohibited from carrying weapons..." Patterson: "This case is about possession."
+-A tradition of carry restrictions does not license a possession ban: the burden of a
+-possession ban strictly exceeds the burden of a carry rule, so Bruen's "how" fails. -/
+-
+-/-- Invalid form: "the state may restrict carrying X, therefore it may ban possessing X." -/
+-theorem carry_rule_does_not_license_possession_ban :
+-    ¬ (∀ (Arm : Type) (MayRestrictCarry MayBanPossession : Arm → Prop),
+-        ∀ a, MayRestrictCarry a → MayBanPossession a) := by
+-  intro h
+-  exact h Bool (fun _ => True) (fun _ => False) true trivial
+-
+-/-- With Bruen's "how": an analogue justifies a law only if its burden is at least as heavy. -/
+-theorem lighter_burden_is_no_analogue
+-    (burden : String → Nat) (carryRule possessionBan : String)
+-    (heavier : burden carryRule < burden possessionBan)
+-    (Analogue : String → String → Prop)
+-    (how : ∀ h r, Analogue h r → burden r ≤ burden h)
+-    : ¬ Analogue carryRule possessionBan :=
+-  fun hA => Nat.lt_irrefl _ (Nat.lt_of_lt_of_le heavier (how _ _ hA))
+-
+-/-! ## F12 (strengthened) — the right of self-protection cited against itself (Sotomayor, 0:28:49)
+-
+-"It's the minority basically trumping the right of people to protect themselves."
+-
+-Heller: the Second Amendment codifies an individual right whose central component is
+-self-defense — the right of each person to protect himself. DeShaney (1989) and Castle Rock
+-(2005): there is no constitutional right to protection by the state. So the only
+-constitutional "right of people to protect themselves" is the Second Amendment right itself,
+-held by every person, owners included. A ban restricts that right for owners. It cannot be
+-justified as vindicating that same right for others: what others gain is an interest in
+-safety from private violence, which DeShaney says is not a constitutional right.
+-
+-READING NOTE: she may mean the majority's democratic choice to protect itself by
+-legislation (see F11). On that reading the argument is an appeal to majority (F12 as Codex
+-wrote it). On the literal reading, it is the self-refutation below. -/
+-
+-/-- If the only constitutional right of self-protection is one every person holds against
+-the government, a law that burdens it for some holders cannot rest on that right. -/
+-theorem self_protection_cannot_justify_its_own_restriction {Person : Type}
+-    (SelfProtectRight : Person → Prop)        -- Heller: individual, held by each person
+-    (BurdenedByBan : Person → Prop)
+-    (Justifies : Prop)                         -- "the ban is justified by the right"
+-    (owner : Person)
+-    (hHeld : SelfProtectRight owner)           -- owners hold the right too
+-    (hBurden : BurdenedByBan owner)            -- the ban restricts their self-protection
+-    (rightLimitsGov : ∀ p, SelfProtectRight p → BurdenedByBan p → ¬ Justifies)
+-    : ¬ Justifies :=
+-  rightLimitsGov owner hHeld hBurden
+-
+-/-- No positive constitutional right to protection (DeShaney): a claimed "right" to be safe
+-from other people's arms is not a constitutional interest, so it cannot outweigh one. -/
+-theorem no_positive_right_no_trump {Person : Type}
+-    (ConstRightToStateProtection : Person → Prop)
+-    (deShaney : ∀ p, ¬ ConstRightToStateProtection p)
+-    (Trumps : Prop)
+-    (onlyARightCanTrumpARight : Trumps → ∃ p, ConstRightToStateProtection p)
+-    : ¬ Trumps :=
+-  fun hT => match onlyARightCanTrumpARight hT with
+-    | ⟨p, hp⟩ => deShaney p hp
+-
+-end Fallacies
++/-
++# Argument forms from the 2 Dec 2026 AR-15 argument, checked
++
++Source quotes: `SCOTUS_AR15_Ban_2026/transcript/attributed.md` (machine transcript; verify
++against the official transcript before citing). Analysis: `analysis/fallacies.md`.
++
++Two kinds of result:
++
++* **Invalidity** — `¬ (∀ model, premises → conclusion)`, proved by exhibiting one concrete
++  model (over `Bool`) where the premises hold and the conclusion fails. This shows the
++  inference FORM is not logically valid. It does not show the conclusion is false.
++* **Inconsistency** — the speaker's stated premises plus a holding the Court must respect
++  derive `False`. Then at least one premise has to go.
++
++WHAT THIS DOES NOT CHECK: that the speaker meant the form we attribute. That is a reading
++of the transcript, recorded with the quote in `analysis/fallacies.md`.
++-/
++
++import Formal.SecondAmendment
++
++namespace Fallacies
++
++/-! ## F1 — Moving the predicate (Prelogar, 1:48:28)
++
++Alito asked whether ordinary hunting rifles also penetrate Kevlar. Answer: they "potentially
++are able to," but are limited by a "fixed three to five round magazine." The stated reason
++for banning becomes magazine capacity. The challenged laws ban by model and features, so an
++AR-15 holding a 5-round magazine is still banned. -/
++
++/-- If capacity is the reason, the ban must cover only high-capacity arms. One banned arm
++with low capacity (an AR-15 with a 5-round magazine) shows the reason does not justify the
++classification. -/
++theorem reason_does_not_cover_ban {Arm : Type}
++    (Banned HighCap : Arm → Prop) (ar15_5rd : Arm)
++    (hBanned : Banned ar15_5rd)          -- statute: named model / features, any magazine
++    (hLow : ¬ HighCap ar15_5rd)          -- fact: 5-round magazine
++    : ¬ (∀ a, Banned a → HighCap a) :=
++  fun h => hLow (h ar15_5rd hBanned)
++
++/-- And penetration cannot be the reason either: it is shared with unbanned hunting rifles. -/
++theorem penetration_not_the_predicate {Arm : Type}
++    (Banned Penetrates : Arm → Prop) (huntingRifle : Arm)
++    (hPen : Penetrates huntingRifle)     -- conceded: "potentially are able to penetrate"
++    (hLegal : ¬ Banned huntingRifle)
++    : ¬ (∀ a, Penetrates a → Banned a) :=
++  fun h => hLegal (h huntingRifle hPen)
++
++/-! ## F2 — Special pleading on handguns (Prelogar, 1:42:19)
++
++She says semi-automatic handguns fall outside the tradition that supports banning AR-15s.
++If the operative reason is a capacity/lethality property P, and a protected handgun has P,
++the rule "P → bannable" contradicts Heller unless P is redefined. -/
++
++theorem handgun_exception_is_inconsistent {Arm : Type}
++    (P Bannable Prot : Arm → Prop) (semiAutoHandgun : Arm)
++    (rule : ∀ a, P a → Bannable a)       -- the stated reason, applied evenly
++    (hP : P semiAutoHandgun)              -- e.g. detachable 15+ round magazine
++    (heller : Prot semiAutoHandgun)       -- Heller
++    (protNotBannable : ∀ a, Prot a → ¬ Bannable a)
++    : False :=
++  protNotBannable semiAutoHandgun heller (rule semiAutoHandgun hP)
++
++open Amendment in
++/-- The same result from the amendment's text: the stated reason, applied evenly, would ban a
++handgun the text protects. -/
++theorem handgun_exception_contradicts_the_text {w : World} (text : SecondAmendment w)
++    (h : Heller w) {p : w.Person} (person : w.ThePeople p)
++    (P : w.Thing → Prop) (semiAutoHandgun : w.Thing)
++    (rule : ∀ a, P a → Bannable h a)
++    (hP : P semiAutoHandgun)
++    (arm : w.Arms semiAutoHandgun) (heller : ¬ h.Excluded semiAutoHandgun)
++    : False :=
++  handgun_exception_is_inconsistent P (Bannable h) (fun a => w.Arms a ∧ ¬ h.Excluded a)
++    semiAutoHandgun rule hP ⟨arm, heller⟩ (protected_arm_cannot_be_banned text h person)
++
++/-! ## F3 — Frequency of defensive use substituted for common use (Sotomayor, ~0:10:50, 0:25:21)
++
++"How many people carry those in public for self-defense?" / "It's used very infrequently for
++both of those things." Heller's test is common possession for lawful purposes. The inference
++"possessed commonly for lawful purposes → used frequently in self-defense" is invalid. -/
++
++/-- Counter-model: an arm commonly possessed for lawful purposes that is rarely fired in
++defense. So low defensive frequency cannot refute common use. -/
++theorem common_use_does_not_imply_frequent_defense :
++    ¬ (∀ (Arm : Type) (CommonUse FrequentDefense : Arm → Prop),
++        ∀ a, CommonUse a → FrequentDefense a) := by
++  intro h
++  have := h Bool (fun _ => True) (fun _ => False) true trivial
++  exact this
++
++/-- Applied evenly, a frequency test also removes handgun protection whenever handguns are
++rarely fired in defense — contradicting Heller. -/
++theorem frequency_test_contradicts_heller {Arm : Type}
++    (Prot FrequentDefense : Arm → Prop) (handgun : Arm)
++    (test : ∀ a, Prot a → FrequentDefense a)
++    (hRare : ¬ FrequentDefense handgun)   -- empirical premise; verify before use
++    (heller : Prot handgun)
++    : False :=
++  hRare (test handgun heller)
++
++/-! ## F4 — Carry rule offered for a possession ban (Sotomayor, 0:10:16)
++
++"Mobs were prohibited from carrying weapons..." Patterson: "This case is about possession."
++A tradition of carry restrictions does not license a possession ban: the burden of a
++possession ban strictly exceeds the burden of a carry rule, so Bruen's "how" fails. -/
++
++/-- Invalid form: "the state may restrict carrying X, therefore it may ban possessing X." -/
++theorem carry_rule_does_not_license_possession_ban :
++    ¬ (∀ (Arm : Type) (MayRestrictCarry MayBanPossession : Arm → Prop),
++        ∀ a, MayRestrictCarry a → MayBanPossession a) := by
++  intro h
++  exact h Bool (fun _ => True) (fun _ => False) true trivial
++
++/-- With Bruen's "how": an analogue justifies a law only if its burden is at least as heavy. -/
++theorem lighter_burden_is_no_analogue
++    (burden : String → Nat) (carryRule possessionBan : String)
++    (heavier : burden carryRule < burden possessionBan)
++    (Analogue : String → String → Prop)
++    (how : ∀ h r, Analogue h r → burden r ≤ burden h)
++    : ¬ Analogue carryRule possessionBan :=
++  fun hA => Nat.lt_irrefl _ (Nat.lt_of_lt_of_le heavier (how _ _ hA))
++
++/-! ## F12 (strengthened) — the right of self-protection cited against itself (Sotomayor, 0:28:49)
++
++"It's the minority basically trumping the right of people to protect themselves."
++
++Heller: the Second Amendment codifies an individual right whose central component is
++self-defense — the right of each person to protect himself. DeShaney (1989) and Castle Rock
++(2005): there is no constitutional right to protection by the state. So the only
++constitutional "right of people to protect themselves" is the Second Amendment right itself,
++held by every person, owners included. A ban restricts that right for owners. It cannot be
++justified as vindicating that same right for others: what others gain is an interest in
++safety from private violence, which DeShaney says is not a constitutional right.
++
++READING NOTE: she may mean the majority's democratic choice to protect itself by
++legislation (see F11). On that reading the argument is an appeal to majority (F12 as Codex
++wrote it). On the literal reading, it is the self-refutation below. -/
++
++/-- If the only constitutional right of self-protection is one every person holds against
++the government, a law that burdens it for some holders cannot rest on that right. -/
++theorem self_protection_cannot_justify_its_own_restriction {Person : Type}
++    (SelfProtectRight : Person → Prop)        -- Heller: individual, held by each person
++    (BurdenedByBan : Person → Prop)
++    (Justifies : Prop)                         -- "the ban is justified by the right"
++    (owner : Person)
++    (hHeld : SelfProtectRight owner)           -- owners hold the right too
++    (hBurden : BurdenedByBan owner)            -- the ban restricts their self-protection
++    (rightLimitsGov : ∀ p, SelfProtectRight p → BurdenedByBan p → ¬ Justifies)
++    : ¬ Justifies :=
++  rightLimitsGov owner hHeld hBurden
++
++/-- No positive constitutional right to protection (DeShaney): a claimed "right" to be safe
++from other people's arms is not a constitutional interest, so it cannot outweigh one. -/
++theorem no_positive_right_no_trump {Person : Type}
++    (ConstRightToStateProtection : Person → Prop)
++    (deShaney : ∀ p, ¬ ConstRightToStateProtection p)
++    (Trumps : Prop)
++    (onlyARightCanTrumpARight : Trumps → ∃ p, ConstRightToStateProtection p)
++    : ¬ Trumps :=
++  fun hT => match onlyARightCanTrumpARight hT with
++    | ⟨p, hp⟩ => deShaney p hp
++
++end Fallacies
+diff --git a/formal/README.md b/formal/README.md
+--- a/formal/README.md
++++ b/formal/README.md
+@@ -1,91 +1,91 @@
+-# `formal/` — machine-checked core of *The Original Power*
+-
+-A Lean 4 + Mathlib project that encodes the deductive core of the manuscript and
+-checks it. It exists to catch one specific class of defect: **definitional
+-incoherence**, where two passages assign incompatible meanings to the same
+-symbol, and nobody notices because the contradiction is four hundred pages wide.
+-
+-## What this verifies
+-
+-That conclusions follow from definitions. Specifically:
+-
+-| File | Encodes | From |
+-|---|---|---|
+-| `Formal/Nodes.lean` | the five tiers and their benefit ordering | Eq. 0.2, `sec:hardware_mapping` |
+-| `Formal/Circuit.lean` | the node-to-circuit-element mapping, in all five of its readings | `sec:hardware_mapping`, tex 1245 |
+-| `Formal/Wage.lean` | `W = ψ_m + jψ_s`, imaginary squaring, solidarity, the phase angle | tex 2883, 2918, 2932 |
+-| `Formal/Intersection.lean` | the quaternion model of intersecting axes | tex 15498, 15510 |
+-| `Formal/Amendment.lean` | the Second Amendment's text, and what follows from it; imported by `SecondAmendment.lean` and `Fallacies.lean` | U.S. Const. amend. II |
+-| `Formal/StateViolence.lean` | no level of private violence justifies disarming a targeted group, given Axiom 18.1 and the disarmament loop; shows both premises are needed | Axiom 18.1 (Eq. 18.3), Ch. 19 Divestment-Plus-Disarmament Loop |
+-
+-## What this does NOT verify
+-
+-Read this part before citing the project anywhere.
+-
+-Lean checks that theorems follow from definitions. It is silent on whether the
+-definitions describe the world. Nothing in this directory bears on:
+-
+-- **Whether the electrodynamic homology is apt.** That an extraction hierarchy
+-  behaves like a power-distribution network is the manuscript's substantive
+-  claim, and it is empirical. A green build here is not evidence for it.
+-- **Whether identity axes multiply like quaternion units.** The manuscript
+-  classifies that theorem as Tier 3, ordinal and structural. This project does
+-  not raise its tier.
+-- **Any claim resting on data.** The GDELT figures, the SCOTUS corpus, and the
+-  spectral results live in `Paper/scripts/` and are validated there.
+-
+-A green build means the formalism is internally consistent. That is a real
+-property and a narrow one. Treating it as validation of the thesis would repeat
+-a mistake this project has made before: trusting a check that measures
+-something other than what is being claimed.
+-
+-## Findings
+-
+-Formalizing surfaced two defects that prose review had not settled.
+-
+-**1. The five-node circuit mapping is incoherent.** Five passages assign circuit
+-elements to the five tiers and they disagree. The table contradicts itself
+-inside a single row: the Enforcement Class is listed as a Current Source while
+-the role description in the same row calls it the conductive path. A source is
+-active, a conductor is passive. `Formal/Circuit.lean` proves the disagreement
+-from the electrical behaviour of the elements rather than from their names.
+-
+-The repair proposed in
+-`Architecting_the_operation/notes/MAPPING_contradiction_proposal.md` is **not
+-applied**. `Circuit.contradiction_still_present` is a deliberate tripwire: when
+-the repair lands, that theorem stops compiling and this directory has to be
+-updated to state the repaired mapping.
+-
+-**2. `k` carries two meanings in the quaternion section.** The component table
+-assigns `d k` to the cisnormative/sexuality status wage. The Misogynoir theorem
+-then derives `i * j = k` and reads the result as the Black woman's distinct
+-plane of extraction. In the quaternions `k` is one basis element, so it cannot
+-be both. `Intersection.misogynoir_collides_with_sexuality_axis` states the
+-collision. The manuscript's own bivector section one page later is the repair:
+-in geometric algebra the product of two basis vectors is a bivector, a different
+-grade, which never collides with a third axis.
+-
+-## Building
+-
+-```bash
+-make formal
+-```
+-
+-First run downloads a Mathlib build cache of roughly 7 GB into `formal/.lake/`,
+-which is gitignored. Afterwards a full check takes under a minute.
+-
+-Direct equivalent:
+-
+-```bash
+-cd formal && lake exe cache get && lake build
+-```
+-
+-## Conventions
+-
+-Every file opens with a `WHAT THIS FILE CHECKS` / `WHAT IT DOES NOT CHECK`
+-header naming the tex lines it encodes. Keep that. The headers are what stop a
+-reader from mistaking scope for significance.
+-
+-Theorem names track the manuscript's own names where the manuscript has one.
+-Where this project states something the manuscript does not, the docstring says
+-so explicitly.
++# `formal/` — machine-checked core of *The Original Power*
++
++A Lean 4 + Mathlib project that encodes the deductive core of the manuscript and
++checks it. It exists to catch one specific class of defect: **definitional
++incoherence**, where two passages assign incompatible meanings to the same
++symbol, and nobody notices because the contradiction is four hundred pages wide.
++
++## What this verifies
++
++That conclusions follow from definitions. Specifically:
++
++| File | Encodes | From |
++|---|---|---|
++| `Formal/Nodes.lean` | the five tiers and their benefit ordering | Eq. 0.2, `sec:hardware_mapping` |
++| `Formal/Circuit.lean` | the node-to-circuit-element mapping, in all five of its readings | `sec:hardware_mapping`, tex 1245 |
++| `Formal/Wage.lean` | `W = ψ_m + jψ_s`, imaginary squaring, solidarity, the phase angle | tex 2883, 2918, 2932 |
++| `Formal/Intersection.lean` | the quaternion model of intersecting axes | tex 15498, 15510 |
++| `Formal/SecondAmendment.lean` | the Second Amendment's text, and what follows from it; imported by `ARBanTests.lean` and `Fallacies.lean` | U.S. Const. amend. II |
++| `Formal/StateViolence.lean` | no level of private violence justifies disarming a targeted group, given Axiom 18.1 and the disarmament loop; shows both premises are needed | Axiom 18.1 (Eq. 18.3), Ch. 19 Divestment-Plus-Disarmament Loop |
++
++## What this does NOT verify
++
++Read this part before citing the project anywhere.
++
++Lean checks that theorems follow from definitions. It is silent on whether the
++definitions describe the world. Nothing in this directory bears on:
++
++- **Whether the electrodynamic homology is apt.** That an extraction hierarchy
++  behaves like a power-distribution network is the manuscript's substantive
++  claim, and it is empirical. A green build here is not evidence for it.
++- **Whether identity axes multiply like quaternion units.** The manuscript
++  classifies that theorem as Tier 3, ordinal and structural. This project does
++  not raise its tier.
++- **Any claim resting on data.** The GDELT figures, the SCOTUS corpus, and the
++  spectral results live in `Paper/scripts/` and are validated there.
++
++A green build means the formalism is internally consistent. That is a real
++property and a narrow one. Treating it as validation of the thesis would repeat
++a mistake this project has made before: trusting a check that measures
++something other than what is being claimed.
++
++## Findings
++
++Formalizing surfaced two defects that prose review had not settled.
++
++**1. The five-node circuit mapping is incoherent.** Five passages assign circuit
++elements to the five tiers and they disagree. The table contradicts itself
++inside a single row: the Enforcement Class is listed as a Current Source while
++the role description in the same row calls it the conductive path. A source is
++active, a conductor is passive. `Formal/Circuit.lean` proves the disagreement
++from the electrical behaviour of the elements rather than from their names.
++
++The repair proposed in
++`Architecting_the_operation/notes/MAPPING_contradiction_proposal.md` is **not
++applied**. `Circuit.contradiction_still_present` is a deliberate tripwire: when
++the repair lands, that theorem stops compiling and this directory has to be
++updated to state the repaired mapping.
++
++**2. `k` carries two meanings in the quaternion section.** The component table
++assigns `d k` to the cisnormative/sexuality status wage. The Misogynoir theorem
++then derives `i * j = k` and reads the result as the Black woman's distinct
++plane of extraction. In the quaternions `k` is one basis element, so it cannot
++be both. `Intersection.misogynoir_collides_with_sexuality_axis` states the
++collision. The manuscript's own bivector section one page later is the repair:
++in geometric algebra the product of two basis vectors is a bivector, a different
++grade, which never collides with a third axis.
++
++## Building
++
++```bash
++make formal
++```
++
++First run downloads a Mathlib build cache of roughly 7 GB into `formal/.lake/`,
++which is gitignored. Afterwards a full check takes under a minute.
++
++Direct equivalent:
++
++```bash
++cd formal && lake exe cache get && lake build
++```
++
++## Conventions
++
++Every file opens with a `WHAT THIS FILE CHECKS` / `WHAT IT DOES NOT CHECK`
++header naming the tex lines it encodes. Keep that. The headers are what stop a
++reader from mistaking scope for significance.
++
++Theorem names track the manuscript's own names where the manuscript has one.
++Where this project states something the manuscript does not, the docstring says
++so explicitly.
+diff --git a/SCOTUS_AR15_Ban_2026/stage-os/src/scenesLean.tsx b/SCOTUS_AR15_Ban_2026/stage-os/src/scenesLean.tsx
+--- a/SCOTUS_AR15_Ban_2026/stage-os/src/scenesLean.tsx
++++ b/SCOTUS_AR15_Ban_2026/stage-os/src/scenesLean.tsx
+@@ -1,185 +1,185 @@
+-import React from 'react';
+-import {sourceById} from './config';
+-import {fitText} from './fit';
+-import {ColoredSpansView, leanSpans} from './leanHighlight';
+-import {ArrowCell, Cell, Column, Desktop, Row, Window, WindowStack} from './primitives';
+-import {ease, phraseAt} from './scenesFeatures';
+-import type {Interjection, WordInterval} from './types';
+-import {firstUses, keyAt} from './leanGlossary';
+-import {proofLines} from './proofLines';
+-
+-// `say` is the spoken phrase that lights the row. `code` is copied from the Lean files (tests check that).
+-type LeanRow = {say: string; text: string; code?: string; plain?: string};
+-export type LeanDeck = {
+-  match: string;
+-  from?: string;
+-  to?: string;
+-  file: string;
+-  textFirst?: boolean;
+-  /** Folder of `file`, from the TheOriginalPower root, when it is not formal/Formal/ (an outside repo). */
+-  root?: string;
+-  /** Status shown when every row is up, in place of "0 errors". */
+-  doneStatus?: string;
+-  /** Source cards, in place of the Second Amendment card. */
+-  sources?: string[];
+-  rows: LeanRow[];
+-};
+-
+-const IMPORT: LeanRow = {say: '', code: 'import Formal.Amendment', text: 'Start from the amendment.'};
+-
+-export const LEAN_DECKS: LeanDeck[] = [
+-  {
+-    match: 'We wrote the Second Amendment in Lean',
+-    file: 'Amendment.lean',
+-    rows: [
+-      {say: '', code: 'def SecondAmendment (w : World) : Prop :=', text: 'The sentence, as code.'},
+-      {say: 'a law that infringes is void', code: 'theorem infringing_law_is_void', text: 'A law that infringes is void.'},
+-      {say: 'the militia clause', code: 'theorem preface_does_not_change_command', text: 'Reason or condition, same command.'},
+-      {say: 'undefined', code: 'Infringes : Law → Person → Act → Thing → Prop', text: 'Undefined. Your opinions fill it in.'},
+-      {say: 'Downstream, our proofs', code: 'import Formal.Amendment', text: 'Proofs about the right start here.'},
+-    ],
+-  },
+-  {
+-    match: 'Our Lean proof shows that local',
+-    file: 'SecondAmendment.lean',
+-    rows: [
+-      IMPORT,
+-      {say: 'lets every ban', code: 'theorem local_count_switches_off_the_text', text: 'Count locally: every ban escapes it.'},
+-      {say: 'Our companion proof', code: 'theorem common_arm_ban_is_void', text: 'Count nationally: the ban is void.'},
+-    ],
+-  },
+-  {
+-    match: "Kagan's machine-gun comparison",
+-    from: 'Given the premises that handguns',
+-    to: 'As a first step',
+-    file: 'SecondAmendment.lean',
+-    rows: [
+-      IMPORT,
+-      {say: 'making convertibility', code: '(rule : ∀ a, Convertible a → Bannable h a)', text: '“It can be converted” bans an arm.'},
+-      {say: 'contradicting Heller', code: 'theorem convertibility_contradicts_the_text', text: 'That would ban handguns too.'},
+-    ],
+-  },
+-  {
+-    match: 'Sentence one brings back',
+-    from: 'Our proof shows that turning',
+-    to: 'Unusually dangerous deletes',
+-    file: 'SecondAmendment.lean',
+-    rows: [
+-      {say: '', code: 'theorem or_rewrite_contradicts_heller', text: 'OR breaks the handgun holding.'},
+-      {say: 'an OR rule', code: 'theorem or_rewrite_empties_right', text: 'OR protects zero firearms.'},
+-    ],
+-  },
+-  {
+-    match: "Now let's import the amendment",
+-    file: 'SecondAmendment.lean',
+-    rows: [
+-      IMPORT,
+-      {say: '', code: 'theorem or_rule_permits_total_ban', text: 'Change AND to OR.'},
+-      {say: 'the amendment still holds', code: 'SecondAmendment w ∧', text: 'The amendment still holds.'},
+-      {say: 'one valid law bans every arm', code: '∃ law, w.Valid law ∧ ∀ a, h.Bans law a', text: 'One valid law bans every arm.'},
+-      {say: "Let's restore the AND", code: 'theorem common_arm_ban_is_void', text: 'With AND, that ban is void.'},
+-    ],
+-  },
+-  {
+-    match: 'Justice Kagan asked whether an arm would stay protected',
+-    from: 'The Original Power turns',
+-    to: 'Bruen gives the same answer',
+-    file: 'StateViolence.lean',
+-    sources: ['mason_va_1788', 'va_1680', 'cruikshank553'],
+-    rows: [
+-      {say: 'First, a working system', code: 'w.directed > w.baseline', text: 'The system beats scattered violence.'},
+-      {say: 'Second, arms check', code: 'w.stateArmed + w.directed ≤ w.stateDisarmed', text: 'Arms check the system.'},
+-      {say: 'Lean proves that a ban', code: 'theorem no_threshold_justifies_a_ban', text: 'No amount of violence justifies it.'},
+-      {say: 'dropping either premise', code: 'theorem needs_arms_check', text: 'Drop a premise: the proof fails.'},
+-    ],
+-  },
+-  {
+-    match: "We aren't the only ones compiling law",
+-    file: 'Constitution.lean',
+-    root: 'tools/lean-us-law/Godel/Readings/',
+-    doneStatus: 'errors found',
+-    sources: ['lexifina_repo', 'lexifina_blog', 'usc922s', 'rcw941390'],
+-    rows: [
+-      {say: '', code: 'def «amdt2» : Rules := [', text: 'Lexifina: the Second Amendment.'},
+-      {say: 'a right held by the people', code: '.right .people .infringeArms', text: 'A right of the people.'},
+-      {say: 'The militia clause produced', code: '-- A well regulated Militia', text: 'Militia clause: a comment, no rule.'},
+-      {say: 'more than two thousand', plain: '2,365 logic errors', text: 'in federal law, they report.'},
+-      {say: "The Brady Act's", plain: '18 U.S.C. 922(s)', text: 'Expired 1998. Still written as live.'},
+-      {say: "Washington's twenty twenty-three", plain: 'RCW 9.41.390(2)(d)', text: 'Expired July 2023. Still there.'},
+-    ],
+-  },
+-];
+-
+-/** Where each symbol is first explained. The decks come first. The reason-test proof (ProofScene) is off stage: no Lean before "We wrote the Second Amendment in Lean". */
+-export const LEAN_KEYS = firstUses([
+-  ...LEAN_DECKS.map((d) => ({key: d.match, lines: d.rows.map((r) => r.code ?? '')})),
+-  {key: 'proof', lines: proofLines.map(([code]) => code)},
+-]);
+-
+-/** The proof that is on stage now, or null. */
+-export function leanDeckAt(interjection: Interjection, tokens: string[], words: WordInterval[], ms: number): LeanDeck | null {
+-  // The spoken text writes "sentence one" and similar openings; match on any part, as scenes.json does.
+-  const deck = LEAN_DECKS.find((d) => interjection.text.includes(d.match));
+-  if (!deck) return null;
+-  const from = deck.from ? phraseAt(tokens, words, deck.from) : 0;
+-  const to = deck.to ? phraseAt(tokens, words, deck.to) : Infinity;
+-  return ms >= from && ms < to ? deck : null;
+-}
+-
+-type Props = {deck: LeanDeck; ms: number; words: WordInterval[]; tokens: string[]};
+-
+-export function LeanScene({deck, ms, words, tokens}: Props) {
+-  const start = deck.from ? phraseAt(tokens, words, deck.from) : 0;
+-  let opening = 0;
+-  const rows = deck.rows.map((r) => ({...r, at: r.say ? phraseAt(tokens, words, r.say) : start + 500 + 1600 * opening++}));
+-  const current = rows.reduce((best, r, i) => (ms >= r.at && (best < 0 || r.at >= rows[best].at) ? i : best), -1);
+-  const done = rows.every((r) => ms >= r.at);
+-  const legend = keyAt(LEAN_KEYS.get(deck.match), current);
+-  const columns = deck.textFirst ? '700px 84px 1fr' : '920px 84px 1fr';
+-  const size = (text: string, mono: boolean, maxWidth: number) =>
+-    fitText({scene: 'lean', text, maxWidth, maxHeight: 76, size: 38, family: mono ? 'mono' : 'sans', weight: 500, lineHeight: 1.15, maxLines: 1}).size;
+-
+-  return (
+-    <Desktop
+-      workspace="proofs"
+-      status={done ? deck.doneStatus ?? '0 errors' : 'checking'}
+-      source={deck.sources ? deck.sources.map(sourceById).filter((x): x is NonNullable<typeof x> => Boolean(x)) : sourceById('second_amendment')}
+-      footerMeta={legend.length
+-        ? {eyebrow: 'KEY · WHAT THE SYMBOLS MEAN', title: legend.slice(0, legend.length > 2 ? 2 : 1).map((t) => t.means).join('   '), detail: legend.slice(legend.length > 2 ? 2 : 1).map((t) => t.means).join('   ')}
+-        : {eyebrow: 'LEAN 4 · MACHINE-CHECKED', title: (deck.root ?? 'formal/Formal/') + deck.file, detail: deck.root ? 'An outside team\'s model of US law.' : 'Checks the logic. The premises stay open to dispute.'}}
+-    >
+-      <WindowStack ms={ms}>
+-        <Window slot="full" title={deck.file} enterAt={0} enterMode="scan" active>
+-          <Column gap={10} grow rows={`repeat(${rows.length}, minmax(0, 1fr))`}>
+-            {rows.map((r, i) => {
+-              const tone = i === current ? ' active' : ms >= r.at ? ' cyan' : '';
+-              const english = (
+-                <Cell id={`lean-text-${i}`} key="text" revealAt={deck.textFirst ? 0 : r.at + 250} ms={ms}>
+-                  <div className={'proof-note' + tone} style={{fontSize: size(r.text, false, deck.textFirst ? 650 : 540), lineHeight: 1.15}}>{r.text}</div>
+-                </Cell>
+-              );
+-              const code = r.code ?? r.plain ?? '';
+-              const lean = (
+-                <Cell id={`lean-code-${i}`} key="code" revealAt={r.at} revealMode="wipe" fadeDuration={600} ms={ms}>
+-                  <div className={'proof-code' + tone} style={{fontSize: size(code, true, deck.textFirst ? 770 : 860), lineHeight: 1.15}}>
+-                    <ColoredSpansView spans={r.code ? leanSpans(code) : [{text: code, role: 'default'}]} />
+-                  </div>
+-                </Cell>
+-              );
+-              const arrow = (
+-                <Cell id={`lean-arrow-${i}`} key="arrow" revealAt={r.at} ms={ms} justify="center">
+-                  <ArrowCell progress={ease((ms - r.at) / 340)} tone={i === current ? 'gold' : 'cyan'} />
+-                </Cell>
+-              );
+-              return (
+-                <Row key={r.text} columns={columns} gap={14} align="stretch">
+-                  {deck.textFirst ? [english, arrow, lean] : [lean, arrow, english]}
+-                </Row>
+-              );
+-            })}
+-          </Column>
+-        </Window>
+-      </WindowStack>
+-    </Desktop>
+-  );
+-}
++import React from 'react';
++import {sourceById} from './config';
++import {fitText} from './fit';
++import {ColoredSpansView, leanSpans} from './leanHighlight';
++import {ArrowCell, Cell, Column, Desktop, Row, Window, WindowStack} from './primitives';
++import {ease, phraseAt} from './scenesFeatures';
++import type {Interjection, WordInterval} from './types';
++import {firstUses, keyAt} from './leanGlossary';
++import {proofLines} from './proofLines';
++
++// `say` is the spoken phrase that lights the row. `code` is copied from the Lean files (tests check that).
++type LeanRow = {say: string; text: string; code?: string; plain?: string};
++export type LeanDeck = {
++  match: string;
++  from?: string;
++  to?: string;
++  file: string;
++  textFirst?: boolean;
++  /** Folder of `file`, from the TheOriginalPower root, when it is not formal/Formal/ (an outside repo). */
++  root?: string;
++  /** Status shown when every row is up, in place of "0 errors". */
++  doneStatus?: string;
++  /** Source cards, in place of the Second Amendment card. */
++  sources?: string[];
++  rows: LeanRow[];
++};
++
++const IMPORT: LeanRow = {say: '', code: 'import Formal.SecondAmendment', text: 'Start from the amendment.'};
++
++export const LEAN_DECKS: LeanDeck[] = [
++  {
++    match: 'We wrote the Second Amendment in Lean',
++    file: 'SecondAmendment.lean',
++    rows: [
++      {say: '', code: 'def SecondAmendment (w : World) : Prop :=', text: 'The sentence, as code.'},
++      {say: 'a law that infringes is void', code: 'theorem infringing_law_is_void', text: 'A law that infringes is void.'},
++      {say: 'the militia clause', code: 'theorem preface_does_not_change_command', text: 'Reason or condition, same command.'},
++      {say: 'undefined', code: 'Infringes : Law → Person → Act → Thing → Prop', text: 'Undefined. Your opinions fill it in.'},
++      {say: 'Downstream, our proofs', code: 'import Formal.SecondAmendment', text: 'Proofs about the right start here.'},
++    ],
++  },
++  {
++    match: 'Our Lean proof shows that local',
++    file: 'ARBanTests.lean',
++    rows: [
++      IMPORT,
++      {say: 'lets every ban', code: 'theorem local_count_switches_off_the_text', text: 'Count locally: every ban escapes it.'},
++      {say: 'Our companion proof', code: 'theorem common_arm_ban_is_void', text: 'Count nationally: the ban is void.'},
++    ],
++  },
++  {
++    match: "Kagan's machine-gun comparison",
++    from: 'Given the premises that handguns',
++    to: 'As a first step',
++    file: 'ARBanTests.lean',
++    rows: [
++      IMPORT,
++      {say: 'making convertibility', code: '(rule : ∀ a, Convertible a → Bannable h a)', text: '“It can be converted” bans an arm.'},
++      {say: 'contradicting Heller', code: 'theorem convertibility_contradicts_the_text', text: 'That would ban handguns too.'},
++    ],
++  },
++  {
++    match: 'Sentence one brings back',
++    from: 'Our proof shows that turning',
++    to: 'Unusually dangerous deletes',
++    file: 'ARBanTests.lean',
++    rows: [
++      {say: '', code: 'theorem or_rewrite_contradicts_heller', text: 'OR breaks the handgun holding.'},
++      {say: 'an OR rule', code: 'theorem or_rewrite_empties_right', text: 'OR protects zero firearms.'},
++    ],
++  },
++  {
++    match: "Now let's import the amendment",
++    file: 'ARBanTests.lean',
++    rows: [
++      IMPORT,
++      {say: '', code: 'theorem or_rule_permits_total_ban', text: 'Change AND to OR.'},
++      {say: 'the amendment still holds', code: 'SecondAmendment w ∧', text: 'The amendment still holds.'},
++      {say: 'one valid law bans every arm', code: '∃ law, w.Valid law ∧ ∀ a, h.Bans law a', text: 'One valid law bans every arm.'},
++      {say: "Let's restore the AND", code: 'theorem common_arm_ban_is_void', text: 'With AND, that ban is void.'},
++    ],
++  },
++  {
++    match: 'Justice Kagan asked whether an arm would stay protected',
++    from: 'The Original Power turns',
++    to: 'Bruen gives the same answer',
++    file: 'StateViolence.lean',
++    sources: ['mason_va_1788', 'va_1680', 'cruikshank553'],
++    rows: [
++      {say: 'First, a working system', code: 'w.directed > w.baseline', text: 'The system beats scattered violence.'},
++      {say: 'Second, arms check', code: 'w.stateArmed + w.directed ≤ w.stateDisarmed', text: 'Arms check the system.'},
++      {say: 'Lean proves that a ban', code: 'theorem no_threshold_justifies_a_ban', text: 'No amount of violence justifies it.'},
++      {say: 'dropping either premise', code: 'theorem needs_arms_check', text: 'Drop a premise: the proof fails.'},
++    ],
++  },
++  {
++    match: "We aren't the only ones compiling law",
++    file: 'Constitution.lean',
++    root: 'tools/lean-us-law/Godel/Readings/',
++    doneStatus: 'errors found',
++    sources: ['lexifina_repo', 'lexifina_blog', 'usc922s', 'rcw941390'],
++    rows: [
++      {say: '', code: 'def «amdt2» : Rules := [', text: 'Lexifina: the Second Amendment.'},
++      {say: 'a right held by the people', code: '.right .people .infringeArms', text: 'A right of the people.'},
++      {say: 'The militia clause produced', code: '-- A well regulated Militia', text: 'Militia clause: a comment, no rule.'},
++      {say: 'more than two thousand', plain: '2,365 logic errors', text: 'in federal law, they report.'},
++      {say: "The Brady Act's", plain: '18 U.S.C. 922(s)', text: 'Expired 1998. Still written as live.'},
++      {say: "Washington's twenty twenty-three", plain: 'RCW 9.41.390(2)(d)', text: 'Expired July 2023. Still there.'},
++    ],
++  },
++];
++
++/** Where each symbol is first explained. The decks come first. The reason-test proof (ProofScene) is off stage: no Lean before "We wrote the Second Amendment in Lean". */
++export const LEAN_KEYS = firstUses([
++  ...LEAN_DECKS.map((d) => ({key: d.match, lines: d.rows.map((r) => r.code ?? '')})),
++  {key: 'proof', lines: proofLines.map(([code]) => code)},
++]);
++
++/** The proof that is on stage now, or null. */
++export function leanDeckAt(interjection: Interjection, tokens: string[], words: WordInterval[], ms: number): LeanDeck | null {
++  // The spoken text writes "sentence one" and similar openings; match on any part, as scenes.json does.
++  const deck = LEAN_DECKS.find((d) => interjection.text.includes(d.match));
++  if (!deck) return null;
++  const from = deck.from ? phraseAt(tokens, words, deck.from) : 0;
++  const to = deck.to ? phraseAt(tokens, words, deck.to) : Infinity;
++  return ms >= from && ms < to ? deck : null;
++}
++
++type Props = {deck: LeanDeck; ms: number; words: WordInterval[]; tokens: string[]};
++
++export function LeanScene({deck, ms, words, tokens}: Props) {
++  const start = deck.from ? phraseAt(tokens, words, deck.from) : 0;
++  let opening = 0;
++  const rows = deck.rows.map((r) => ({...r, at: r.say ? phraseAt(tokens, words, r.say) : start + 500 + 1600 * opening++}));
++  const current = rows.reduce((best, r, i) => (ms >= r.at && (best < 0 || r.at >= rows[best].at) ? i : best), -1);
++  const done = rows.every((r) => ms >= r.at);
++  const legend = keyAt(LEAN_KEYS.get(deck.match), current);
++  const columns = deck.textFirst ? '700px 84px 1fr' : '920px 84px 1fr';
++  const size = (text: string, mono: boolean, maxWidth: number) =>
++    fitText({scene: 'lean', text, maxWidth, maxHeight: 76, size: 38, family: mono ? 'mono' : 'sans', weight: 500, lineHeight: 1.15, maxLines: 1}).size;
++
++  return (
++    <Desktop
++      workspace="proofs"
++      status={done ? deck.doneStatus ?? '0 errors' : 'checking'}
++      source={deck.sources ? deck.sources.map(sourceById).filter((x): x is NonNullable<typeof x> => Boolean(x)) : sourceById('second_amendment')}
++      footerMeta={legend.length
++        ? {eyebrow: 'KEY · WHAT THE SYMBOLS MEAN', title: legend.slice(0, legend.length > 2 ? 2 : 1).map((t) => t.means).join('   '), detail: legend.slice(legend.length > 2 ? 2 : 1).map((t) => t.means).join('   ')}
++        : {eyebrow: 'LEAN 4 · MACHINE-CHECKED', title: (deck.root ?? 'formal/Formal/') + deck.file, detail: deck.root ? 'An outside team\'s model of US law.' : 'Checks the logic. The premises stay open to dispute.'}}
++    >
++      <WindowStack ms={ms}>
++        <Window slot="full" title={deck.file} enterAt={0} enterMode="scan" active>
++          <Column gap={10} grow rows={`repeat(${rows.length}, minmax(0, 1fr))`}>
++            {rows.map((r, i) => {
++              const tone = i === current ? ' active' : ms >= r.at ? ' cyan' : '';
++              const english = (
++                <Cell id={`lean-text-${i}`} key="text" revealAt={deck.textFirst ? 0 : r.at + 250} ms={ms}>
++                  <div className={'proof-note' + tone} style={{fontSize: size(r.text, false, deck.textFirst ? 650 : 540), lineHeight: 1.15}}>{r.text}</div>
++                </Cell>
++              );
++              const code = r.code ?? r.plain ?? '';
++              const lean = (
++                <Cell id={`lean-code-${i}`} key="code" revealAt={r.at} revealMode="wipe" fadeDuration={600} ms={ms}>
++                  <div className={'proof-code' + tone} style={{fontSize: size(code, true, deck.textFirst ? 770 : 860), lineHeight: 1.15}}>
++                    <ColoredSpansView spans={r.code ? leanSpans(code) : [{text: code, role: 'default'}]} />
++                  </div>
++                </Cell>
++              );
++              const arrow = (
++                <Cell id={`lean-arrow-${i}`} key="arrow" revealAt={r.at} ms={ms} justify="center">
++                  <ArrowCell progress={ease((ms - r.at) / 340)} tone={i === current ? 'gold' : 'cyan'} />
++                </Cell>
++              );
++              return (
++                <Row key={r.text} columns={columns} gap={14} align="stretch">
++                  {deck.textFirst ? [english, arrow, lean] : [lean, arrow, english]}
++                </Row>
++              );
++            })}
++          </Column>
++        </Window>
++      </WindowStack>
++    </Desktop>
++  );
++}
+diff --git a/SCOTUS_AR15_Ban_2026/stage-os/tests/runner.tsx b/SCOTUS_AR15_Ban_2026/stage-os/tests/runner.tsx
+--- a/SCOTUS_AR15_Ban_2026/stage-os/tests/runner.tsx
++++ b/SCOTUS_AR15_Ban_2026/stage-os/tests/runner.tsx
+@@ -1,203 +1,203 @@
+-import assert from 'node:assert/strict';
+-import fs from 'node:fs';
+-import qrcode from 'qrcode-generator';
+-import React from 'react';
+-import {renderToStaticMarkup} from 'react-dom/server';
+-import {QRCode} from '@scriptcast-stage';
+-import {StageOS} from '../src/StageOS';
+-import {sceneRules, selectScene, sources} from '../src/config';
+-import {fitText, MIN_FONT_PX} from '../src/fit';
+-import {gallerySamples} from '../src/gallery';
+-import {layoutErrors} from '../src/layout';
+-import {Layer} from '../src/primitives';
+-import {LEAN_DECKS} from '../src/scenesLean';
+-import {normalizedWords} from '../src/timing';
+-import './sources2A.test';
+-import './policeScar.test';
+-import './armoryRules.test';
+-import './armoryScene.test';
+-import './framersQuotes.test';
+-import './dc-heller597.test';
+-
+-// 1. Named window slots stay inside workspace and SAFE area
+-assert.deepEqual(layoutErrors(), [], 'all WindowStack named slots remain inside safe bounds');
+-
+-// 2. FitText enforces minimum 28px and throws naming scene and text when overflow occurs
+-assert.equal(MIN_FONT_PX, 28, 'minimum text size is 28px');
+-assert.throws(
+-  () =>
+-    fitText({
+-      scene: 'test-overflow-scene',
+-      text: 'This deliberately long sentence cannot fit inside a tiny 120x30 cell at 28px.',
+-      maxWidth: 120,
+-      maxHeight: 30,
+-      size: 36,
+-    }),
+-  /test-overflow-scene.*This deliberately long sentence/,
+-  'fitText throws naming scene and text when text cannot fit at 28px',
+-);
+-
+-// 3. Layer rejects any text children
+-assert.throws(
+-  () => renderToStaticMarkup(<Layer kind="highlighter">illegal text</Layer>),
+-  /may not contain text/,
+-  'Layer forbids text content',
+-);
+-
+-// 4. Scene selection rules
+-const expected = ['stop-tape', 'real-ruling', 'test-reason', 'proof-lines', 'bug-patch', 'default', 'default', 'default', 'default'];
+-assert.deepEqual(
+-  gallerySamples.map((sample) => selectScene(sample.interjection).scene),
+-  expected,
+-  'every gallery interjection selects its intended scene',
+-);
+-
+-for (const rule of sceneRules) {
+-  assert.equal(
+-    selectScene({id: 're-recorded-id', text: `${rule.match}. Updated recording copy.`, duration: 4}).scene,
+-    rule.scene,
+-    `${rule.match} selects by stable phrase instead of id`,
+-  );
+-}
+-
+-// 5. Render every scene across all sampled percentages (also verifies FitText >= 28px everywhere)
+-const pcts = [0.1, 0.25, 0.45, 0.6, 0.8, 0.95];
+-
+-for (const sample of gallerySamples) {
+-  const words = normalizedWords(sample.interjection);
+-  for (const pct of pcts) {
+-    const ms = sample.interjection.duration * 1000 * pct;
+-    const props = {interjection: sample.interjection, ms, words};
+-    const first = renderToStaticMarkup(<StageOS {...props} />);
+-    const second = renderToStaticMarkup(<StageOS {...props} />);
+-    assert.equal(first, second, `${sample.label} @ ${pct} produces identical DOM at the same millisecond`);
+-    assert.match(first, /data-scene=/, `${sample.label} renders a scene root`);
+-    assert.match(first, /data-desktop-grid="1"/, `${sample.label} renders Desktop grid`);
+-    assert.match(first, /data-window-stack="1"/, `${sample.label} renders WindowStack`);
+-    assert.doesNotMatch(first, /BOOT::/, `${sample.label} @ ${pct} must not show BOOT:: badges`);
+-  }
+-
+-  // Verify motion/change at least every 3 seconds after the opening
+-  const durationMs = sample.interjection.duration * 1000;
+-  for (let t = 1000; t + 3000 <= durationMs; t += 1500) {
+-    const a = renderToStaticMarkup(<StageOS interjection={sample.interjection} ms={t} words={words} />).replace(/data-ms="\d+"/, '');
+-    const b = renderToStaticMarkup(<StageOS interjection={sample.interjection} ms={t + 3000} words={words} />).replace(/data-ms="\d+"/, '');
+-    assert.notEqual(a, b, `${sample.label} must change within 3s window [${t}ms, ${t + 3000}ms]`);
+-  }
+-}
+-
+-// 6. Accuracy & wording checks
+-const stopHtml = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[0].interjection} ms={gallerySamples[0].interjection.duration * 1000 * 0.78} />,
+-);
+-assert.match(stopHtml, /potentially/i, 'StopTape keeps Prelogar hedging word "potentially"');
+-
+-const bugHtml = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[4].interjection} ms={gallerySamples[4].interjection.duration * 1000 * 0.9} />,
+-);
+-assert.match(
+-  bugHtml,
+-  /Weapons most useful in military service may be banned \(passing remark\)/,
+-  'BugPatch uses accurate Heller passing remark wording',
+-);
+-assert.doesNotMatch(bugHtml, /Military utility may support a ban/, 'BugPatch omits inaccurate Heller summary');
+-assert.match(bugHtml, /data-stacked-over="1"/, 'BugPatch exercises stacked window mode when patch.diff opens');
+-
+-const proofHtml = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[3].interjection} ms={gallerySamples[3].interjection.duration * 1000 * 0.55} />,
+-);
+-assert.match(proofHtml, /reason_does_not_cover_ban/, 'Proof scene names reason_does_not_cover_ban');
+-assert.match(proofHtml, /ar15_5rd/, 'Proof scene shows ar15_5rd counterexample');
+-assert.match(proofHtml, /#f2ba54/, 'Proof Lean row includes keyword gold');
+-assert.match(proofHtml, /#66d3f4/, 'Proof Lean row includes theorem cyan');
+-
+-const stopHtmlRing = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[0].interjection} ms={gallerySamples[0].interjection.duration * 1000 * 0.35} />,
+-);
+-assert.match(stopHtmlRing, /data-voice-ring="1"/, 'StopTape renders VoiceRing');
+-assert.match(stopHtmlRing, /data-stacked-over="1"/, 'StopTape stacks Emmanuel window over Prelogar window');
+-assert.match(stopHtmlRing, /data-ring-size="420"/, 'Prelogar VoiceRing is >= 420px');
+-assert.match(stopHtmlRing, /data-ring-size="456"/, 'Emmanuel VoiceRing is >= 420px and largest');
+-assert.match(stopHtmlRing, /data-pause-mark="1"/, 'Frozen Prelogar ring shows clear pause mark');
+-
+-// Verify VoiceRing motion across 10..95% at 0.5s steps and frozen ring stillness
+-const stopDur = gallerySamples[0].interjection.duration * 1000;
+-const stopWords = normalizedWords(gallerySamples[0].interjection);
+-const extractRings = (html: string) =>
+-  [...html.matchAll(/<div class="voice-ring"[^>]*>[\s\S]*?<\/svg>/g)].map((m) => m[0]);
+-
+-const preAt4 = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={4000} words={stopWords} />))[0];
+-const preAt7 = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={7000} words={stopWords} />))[0];
+-assert.ok(preAt4 && preAt7, 'Prelogar ring renders in both frames');
+-assert.equal(preAt4, preAt7, 'Frozen Prelogar ring holds completely still');
+-
+-for (let t = Math.round(stopDur * 0.1); t + 500 <= Math.round(stopDur * 0.95); t += 500) {
+-  const ringsA = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={t} words={stopWords} />));
+-  const ringsB = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={t + 500} words={stopWords} />));
+-  assert.equal(ringsA.length, 2, `StopTape renders both rings at ${t}ms`);
+-  assert.notEqual(ringsA[1], ringsB[1], `Emmanuel VoiceRing must visibly differ between ${t}ms and ${t + 500}ms`);
+-}
+-
+-const sourceHtml = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[1].interjection} ms={gallerySamples[1].interjection.duration * 1000 * 0.5} />,
+-);
+-assert.match(sourceHtml, /data-qr-size="190"/, 'Source footer uses 190px QR tiles');
+-
+-// 7. Default scene: bugs tab lit only when talking about a bug
+-const defEarly = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[5].interjection} ms={gallerySamples[5].interjection.duration * 1000 * 0.2} />,
+-);
+-assert.match(defEarly, /data-workspace="bugs" class="active"/, 'Default scene lights bugs tab during bug sentence');
+-const defLate = renderToStaticMarkup(
+-  <StageOS interjection={gallerySamples[5].interjection} ms={gallerySamples[5].interjection.duration * 1000 * 0.6} />,
+-);
+-assert.doesNotMatch(defLate, /data-workspace="bugs" class="active"/, 'Default scene clears bugs tab once sentence shifts to ruling');
+-assert.match(defLate, /data-workspace="rulings" class="active"/, 'Default scene lights rulings tab during ruling sentence');
+-assert.match(defLate, /heller627_page\.png/, 'Default scene shows the full ruling page when a ruling is named');
+-
+-// 8. Fallback word timings
+-const withoutWords = gallerySamples[0].interjection;
+-const fallback = normalizedWords(withoutWords);
+-assert.equal(fallback.length, withoutWords.text.match(/\S+/g)?.length, 'missing word timings are spread across every word');
+-assert.doesNotThrow(() => renderToStaticMarkup(<StageOS interjection={withoutWords} ms={4000} />), 'missing words render');
+-
+-
+-// 9. Source QRs
+-const sourcedScenes = gallerySamples.slice(0, 3).concat(gallerySamples[4]);
+-const expectedSourceCounts = [1, 1, 2, 2];
+-for (const [index, sample] of sourcedScenes.entries()) {
+-  const html = renderToStaticMarkup(
+-    <StageOS interjection={sample.interjection} ms={sample.interjection.duration * 1000 * 0.6} />,
+-  );
+-  assert.match(html, /aria-label="QR code for https:\/\//, `${sample.label} carries a source QR`);
+-  assert.equal(
+-    (html.match(/aria-label="QR code for https:\/\//g) ?? []).length,
+-    expectedSourceCounts[index],
+-    `${sample.label} carries every required source`,
+-  );
+-}
+-
+-for (const source of sources) {
+-  const html = renderToStaticMarkup(<QRCode url={source.url} size={190} />);
+-  const matrix = qrcode(0, 'M');
+-  matrix.addData(source.url);
+-  matrix.make();
+-  const expectedDark = Array.from({length: matrix.getModuleCount()}, (_, y) =>
+-    Array.from({length: matrix.getModuleCount()}, (_, x) => matrix.isDark(y, x)).filter(Boolean).length,
+-  ).reduce((a, b) => a + b, 0);
+-  const runMatches = [...html.matchAll(/<rect x="(\d+)" y="(\d+)" width="(\d+)" height="1"><\/rect>/g)];
+-  const renderedDark = runMatches.reduce((total, match) => total + Number(match[3]), 0);
+-  assert.equal(renderedDark, expectedDark, `${source.id} QR matrix matches the encoder`);
+-  assert.ok(html.includes(`QR code for ${source.url}`), `${source.id} preserves its URL`);
+-}
+-
+-// 10. Every Lean line on stage is in the real file
+-for (const deck of LEAN_DECKS) {
+-  const lean = fs.readFileSync('../../' + (deck.root ?? 'formal/Formal/') + deck.file, 'utf8');
+-  for (const row of deck.rows) {
+-    const where = row.code?.startsWith('import') ? fs.readFileSync('../../formal/Formal/SecondAmendment.lean', 'utf8') : lean;
+-    if (row.code) assert.ok(where.includes(row.code), `${deck.file} contains: ${row.code}`);
+-  }
+-}
+-
+-console.log(`stage-os tests passed: ${gallerySamples.length} scenes, ${sources.length} QR sources, FitText >=28px, WindowStack & 3s motion verified`);
++import assert from 'node:assert/strict';
++import fs from 'node:fs';
++import qrcode from 'qrcode-generator';
++import React from 'react';
++import {renderToStaticMarkup} from 'react-dom/server';
++import {QRCode} from '@scriptcast-stage';
++import {StageOS} from '../src/StageOS';
++import {sceneRules, selectScene, sources} from '../src/config';
++import {fitText, MIN_FONT_PX} from '../src/fit';
++import {gallerySamples} from '../src/gallery';
++import {layoutErrors} from '../src/layout';
++import {Layer} from '../src/primitives';
++import {LEAN_DECKS} from '../src/scenesLean';
++import {normalizedWords} from '../src/timing';
++import './sources2A.test';
++import './policeScar.test';
++import './armoryRules.test';
++import './armoryScene.test';
++import './framersQuotes.test';
++import './dc-heller597.test';
++
++// 1. Named window slots stay inside workspace and SAFE area
++assert.deepEqual(layoutErrors(), [], 'all WindowStack named slots remain inside safe bounds');
++
++// 2. FitText enforces minimum 28px and throws naming scene and text when overflow occurs
++assert.equal(MIN_FONT_PX, 28, 'minimum text size is 28px');
++assert.throws(
++  () =>
++    fitText({
++      scene: 'test-overflow-scene',
++      text: 'This deliberately long sentence cannot fit inside a tiny 120x30 cell at 28px.',
++      maxWidth: 120,
++      maxHeight: 30,
++      size: 36,
++    }),
++  /test-overflow-scene.*This deliberately long sentence/,
++  'fitText throws naming scene and text when text cannot fit at 28px',
++);
++
++// 3. Layer rejects any text children
++assert.throws(
++  () => renderToStaticMarkup(<Layer kind="highlighter">illegal text</Layer>),
++  /may not contain text/,
++  'Layer forbids text content',
++);
++
++// 4. Scene selection rules
++const expected = ['stop-tape', 'real-ruling', 'test-reason', 'proof-lines', 'bug-patch', 'default', 'default', 'default', 'default'];
++assert.deepEqual(
++  gallerySamples.map((sample) => selectScene(sample.interjection).scene),
++  expected,
++  'every gallery interjection selects its intended scene',
++);
++
++for (const rule of sceneRules) {
++  assert.equal(
++    selectScene({id: 're-recorded-id', text: `${rule.match}. Updated recording copy.`, duration: 4}).scene,
++    rule.scene,
++    `${rule.match} selects by stable phrase instead of id`,
++  );
++}
++
++// 5. Render every scene across all sampled percentages (also verifies FitText >= 28px everywhere)
++const pcts = [0.1, 0.25, 0.45, 0.6, 0.8, 0.95];
++
++for (const sample of gallerySamples) {
++  const words = normalizedWords(sample.interjection);
++  for (const pct of pcts) {
++    const ms = sample.interjection.duration * 1000 * pct;
++    const props = {interjection: sample.interjection, ms, words};
++    const first = renderToStaticMarkup(<StageOS {...props} />);
++    const second = renderToStaticMarkup(<StageOS {...props} />);
++    assert.equal(first, second, `${sample.label} @ ${pct} produces identical DOM at the same millisecond`);
++    assert.match(first, /data-scene=/, `${sample.label} renders a scene root`);
++    assert.match(first, /data-desktop-grid="1"/, `${sample.label} renders Desktop grid`);
++    assert.match(first, /data-window-stack="1"/, `${sample.label} renders WindowStack`);
++    assert.doesNotMatch(first, /BOOT::/, `${sample.label} @ ${pct} must not show BOOT:: badges`);
++  }
++
++  // Verify motion/change at least every 3 seconds after the opening
++  const durationMs = sample.interjection.duration * 1000;
++  for (let t = 1000; t + 3000 <= durationMs; t += 1500) {
++    const a = renderToStaticMarkup(<StageOS interjection={sample.interjection} ms={t} words={words} />).replace(/data-ms="\d+"/, '');
++    const b = renderToStaticMarkup(<StageOS interjection={sample.interjection} ms={t + 3000} words={words} />).replace(/data-ms="\d+"/, '');
++    assert.notEqual(a, b, `${sample.label} must change within 3s window [${t}ms, ${t + 3000}ms]`);
++  }
++}
++
++// 6. Accuracy & wording checks
++const stopHtml = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[0].interjection} ms={gallerySamples[0].interjection.duration * 1000 * 0.78} />,
++);
++assert.match(stopHtml, /potentially/i, 'StopTape keeps Prelogar hedging word "potentially"');
++
++const bugHtml = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[4].interjection} ms={gallerySamples[4].interjection.duration * 1000 * 0.9} />,
++);
++assert.match(
++  bugHtml,
++  /Weapons most useful in military service may be banned \(passing remark\)/,
++  'BugPatch uses accurate Heller passing remark wording',
++);
++assert.doesNotMatch(bugHtml, /Military utility may support a ban/, 'BugPatch omits inaccurate Heller summary');
++assert.match(bugHtml, /data-stacked-over="1"/, 'BugPatch exercises stacked window mode when patch.diff opens');
++
++const proofHtml = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[3].interjection} ms={gallerySamples[3].interjection.duration * 1000 * 0.55} />,
++);
++assert.match(proofHtml, /reason_does_not_cover_ban/, 'Proof scene names reason_does_not_cover_ban');
++assert.match(proofHtml, /ar15_5rd/, 'Proof scene shows ar15_5rd counterexample');
++assert.match(proofHtml, /#f2ba54/, 'Proof Lean row includes keyword gold');
++assert.match(proofHtml, /#66d3f4/, 'Proof Lean row includes theorem cyan');
++
++const stopHtmlRing = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[0].interjection} ms={gallerySamples[0].interjection.duration * 1000 * 0.35} />,
++);
++assert.match(stopHtmlRing, /data-voice-ring="1"/, 'StopTape renders VoiceRing');
++assert.match(stopHtmlRing, /data-stacked-over="1"/, 'StopTape stacks Emmanuel window over Prelogar window');
++assert.match(stopHtmlRing, /data-ring-size="420"/, 'Prelogar VoiceRing is >= 420px');
++assert.match(stopHtmlRing, /data-ring-size="456"/, 'Emmanuel VoiceRing is >= 420px and largest');
++assert.match(stopHtmlRing, /data-pause-mark="1"/, 'Frozen Prelogar ring shows clear pause mark');
++
++// Verify VoiceRing motion across 10..95% at 0.5s steps and frozen ring stillness
++const stopDur = gallerySamples[0].interjection.duration * 1000;
++const stopWords = normalizedWords(gallerySamples[0].interjection);
++const extractRings = (html: string) =>
++  [...html.matchAll(/<div class="voice-ring"[^>]*>[\s\S]*?<\/svg>/g)].map((m) => m[0]);
++
++const preAt4 = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={4000} words={stopWords} />))[0];
++const preAt7 = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={7000} words={stopWords} />))[0];
++assert.ok(preAt4 && preAt7, 'Prelogar ring renders in both frames');
++assert.equal(preAt4, preAt7, 'Frozen Prelogar ring holds completely still');
++
++for (let t = Math.round(stopDur * 0.1); t + 500 <= Math.round(stopDur * 0.95); t += 500) {
++  const ringsA = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={t} words={stopWords} />));
++  const ringsB = extractRings(renderToStaticMarkup(<StageOS interjection={gallerySamples[0].interjection} ms={t + 500} words={stopWords} />));
++  assert.equal(ringsA.length, 2, `StopTape renders both rings at ${t}ms`);
++  assert.notEqual(ringsA[1], ringsB[1], `Emmanuel VoiceRing must visibly differ between ${t}ms and ${t + 500}ms`);
++}
++
++const sourceHtml = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[1].interjection} ms={gallerySamples[1].interjection.duration * 1000 * 0.5} />,
++);
++assert.match(sourceHtml, /data-qr-size="190"/, 'Source footer uses 190px QR tiles');
++
++// 7. Default scene: bugs tab lit only when talking about a bug
++const defEarly = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[5].interjection} ms={gallerySamples[5].interjection.duration * 1000 * 0.2} />,
++);
++assert.match(defEarly, /data-workspace="bugs" class="active"/, 'Default scene lights bugs tab during bug sentence');
++const defLate = renderToStaticMarkup(
++  <StageOS interjection={gallerySamples[5].interjection} ms={gallerySamples[5].interjection.duration * 1000 * 0.6} />,
++);
++assert.doesNotMatch(defLate, /data-workspace="bugs" class="active"/, 'Default scene clears bugs tab once sentence shifts to ruling');
++assert.match(defLate, /data-workspace="rulings" class="active"/, 'Default scene lights rulings tab during ruling sentence');
++assert.match(defLate, /heller627_page\.png/, 'Default scene shows the full ruling page when a ruling is named');
++
++// 8. Fallback word timings
++const withoutWords = gallerySamples[0].interjection;
++const fallback = normalizedWords(withoutWords);
++assert.equal(fallback.length, withoutWords.text.match(/\S+/g)?.length, 'missing word timings are spread across every word');
++assert.doesNotThrow(() => renderToStaticMarkup(<StageOS interjection={withoutWords} ms={4000} />), 'missing words render');
++
++
++// 9. Source QRs
++const sourcedScenes = gallerySamples.slice(0, 3).concat(gallerySamples[4]);
++const expectedSourceCounts = [1, 1, 2, 2];
++for (const [index, sample] of sourcedScenes.entries()) {
++  const html = renderToStaticMarkup(
++    <StageOS interjection={sample.interjection} ms={sample.interjection.duration * 1000 * 0.6} />,
++  );
++  assert.match(html, /aria-label="QR code for https:\/\//, `${sample.label} carries a source QR`);
++  assert.equal(
++    (html.match(/aria-label="QR code for https:\/\//g) ?? []).length,
++    expectedSourceCounts[index],
++    `${sample.label} carries every required source`,
++  );
++}
++
++for (const source of sources) {
++  const html = renderToStaticMarkup(<QRCode url={source.url} size={190} />);
++  const matrix = qrcode(0, 'M');
++  matrix.addData(source.url);
++  matrix.make();
++  const expectedDark = Array.from({length: matrix.getModuleCount()}, (_, y) =>
++    Array.from({length: matrix.getModuleCount()}, (_, x) => matrix.isDark(y, x)).filter(Boolean).length,
++  ).reduce((a, b) => a + b, 0);
++  const runMatches = [...html.matchAll(/<rect x="(\d+)" y="(\d+)" width="(\d+)" height="1"><\/rect>/g)];
++  const renderedDark = runMatches.reduce((total, match) => total + Number(match[3]), 0);
++  assert.equal(renderedDark, expectedDark, `${source.id} QR matrix matches the encoder`);
++  assert.ok(html.includes(`QR code for ${source.url}`), `${source.id} preserves its URL`);
++}
++
++// 10. Every Lean line on stage is in the real file
++for (const deck of LEAN_DECKS) {
++  const lean = fs.readFileSync('../../' + (deck.root ?? 'formal/Formal/') + deck.file, 'utf8');
++  for (const row of deck.rows) {
++    const where = row.code?.startsWith('import') ? fs.readFileSync('../../formal/Formal/ARBanTests.lean', 'utf8') : lean;
++    if (row.code) assert.ok(where.includes(row.code), `${deck.file} contains: ${row.code}`);
++  }
++}
++
++console.log(`stage-os tests passed: ${gallerySamples.length} scenes, ${sources.length} QR sources, FitText >=28px, WindowStack & 3s motion verified`);

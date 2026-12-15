@@ -1,0 +1,87 @@
+{
+  "title": "Modern sporting rifles entering the U.S. market",
+  "unit": "annual total (production less exports + imports less exports)",
+  "label": "NSSF estimated annual MSR totals",
+  "access_date": "2026-12-05",
+  "newest_cumulative": {
+    "value": 32091000,
+    "through_year": 2023,
+    "label": "32,091,000 MSRs in circulation since 1990",
+    "source_url": "https://www.nssf.org/articles/nssf-releases-most-recent-firearm-production-figures-3/",
+    "published": "2026-01-15",
+    "note": "NSSF public release dated 15 Jan 2026 for the 2025 edition report (AFMER through 2023)."
+  },
+  "cumulative_milestones": [
+    {
+      "through_year": 2020,
+      "value": 24446000,
+      "source_url": "https://www.nssf.org/wp-content/uploads/2022/07/EstMSR1990_2020.pdf",
+      "note": "Sum of published annual totals in NSSF EstMSR1990_2020 table."
+    },
+    {
+      "through_year": 2021,
+      "value": 28144000,
+      "source_url": "https://www.nssf.org/articles/nssf-releases-most-recent-firearm-production-figures-2024/",
+      "published": "2024-01-11",
+      "note": "NSSF published the cumulative total only for this year in the public release."
+    },
+    {
+      "through_year": 2022,
+      "value": 30711000,
+      "source_url": "https://www.nssf.org/articles/nssf-releases-most-recent-firearm-production-figures-2/",
+      "published": "2025-01-15",
+      "note": "NSSF published the cumulative total only for this year in the public release."
+    },
+    {
+      "through_year": 2023,
+      "value": 32091000,
+      "source_url": "https://www.nssf.org/articles/nssf-releases-most-recent-firearm-production-figures-3/",
+      "published": "2026-01-15",
+      "note": "Newest NSSF cumulative total in the public release."
+    }
+  ],
+  "annual": [
+    {"year": 1990, "total": 74000},
+    {"year": 1991, "total": 115000},
+    {"year": 1992, "total": 105000},
+    {"year": 1993, "total": 288000},
+    {"year": 1994, "total": 274000},
+    {"year": 1995, "total": 131000},
+    {"year": 1996, "total": 70000},
+    {"year": 1997, "total": 125000},
+    {"year": 1998, "total": 145000},
+    {"year": 1999, "total": 232000},
+    {"year": 2000, "total": 216000},
+    {"year": 2001, "total": 179000},
+    {"year": 2002, "total": 242000},
+    {"year": 2003, "total": 380000},
+    {"year": 2004, "total": 314000},
+    {"year": 2005, "total": 311000},
+    {"year": 2006, "total": 398000},
+    {"year": 2007, "total": 498000},
+    {"year": 2008, "total": 633000},
+    {"year": 2009, "total": 1006000},
+    {"year": 2010, "total": 584000},
+    {"year": 2011, "total": 816000},
+    {"year": 2012, "total": 1630000},
+    {"year": 2013, "total": 2275000},
+    {"year": 2014, "total": 1187000},
+    {"year": 2015, "total": 1605000},
+    {"year": 2016, "total": 2447000},
+    {"year": 2017, "total": 1564000},
+    {"year": 2018, "total": 1956000},
+    {"year": 2019, "total": 1848000},
+    {"year": 2020, "total": 2798000}
+  ],
+  "annual_source": {
+    "label": "NSSF, Estimated Modern Sporting Rifles in the United States 1990 – 2020",
+    "url": "https://www.nssf.org/wp-content/uploads/2022/07/EstMSR1990_2020.pdf",
+    "access_date": "2026-12-05",
+    "method": "Annual TOTAL column read from the NSSF table (ATF AFMER, US ITC, industry estimates)."
+  },
+  "notes": [
+    "Chart bars use only the published annual totals (1990–2020).",
+    "For 2021–2023 NSSF public releases state cumulative circulation figures, not a full annual table; those years appear only as cumulative milestones.",
+    "MSR includes AR-pattern and other modern sporting rifles (including AK-pattern imports in the NSSF import column)."
+  ]
+}

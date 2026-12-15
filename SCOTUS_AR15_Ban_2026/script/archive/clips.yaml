@@ -1,0 +1,302 @@
+clips:
+  c00_cold_open_kevlar:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6132.89
+    end: 6165.19
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Prelogar"
+  c01_patterson_opening_thomas_order:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 0.00
+    end: 145.25
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Roberts, Patterson, Thomas"
+  c02_thomas_possession_in_home:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 147.59
+    end: 207.81
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Thomas, Patterson"
+  c03_sotomayor_carry_mobs:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 218.73
+    end: 308.99
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Patterson"
+  c04_roberts_common_use_1990:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 330.35
+    end: 468.49
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Roberts, Patterson"
+  c05_kagan_day_one:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 497.93
+    end: 618.07
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kagan, Patterson"
+  c06_sotomayor_hunting_underpowered:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 895.47
+    end: 942.69
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Patterson"
+  c07_sotomayor_m16_heller:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 947.27
+    end: 1052.51
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Patterson, Sotomayor"
+  c08_alito_garand_m14:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1059.49
+    end: 1125.84
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Patterson"
+  c09_sotomayor_not_hunting_not_sd:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1126.21
+    end: 1234.45
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Patterson"
+  c10_sotomayor_minority_trumping:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1345.59
+    end: 1404.47
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Patterson"
+  c11_kagan_ar15_vs_mg_day_one:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1405.71
+    end: 1539.03
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kagan, Patterson"
+  c12_kagan_empirical_evidence:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1637.93
+    end: 1735.85
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kagan, Patterson"
+  c13_gorsuch_linear_descendant:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1738.21
+    end: 1871.91
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Gorsuch, Patterson"
+  c14_kavanaugh_handguns_magazines:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 1943.91
+    end: 2074.25
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kavanaugh, Patterson"
+  c15_barrett_schools_sensitive:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 2236.69
+    end: 2325.25
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Barrett, Patterson"
+  c16_jackson_descended_from:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 2516.43
+    end: 2625.05
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Patterson, Jackson"
+  c17_thomas_sauer_burden:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 2969.85
+    end: 3114.99
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Thomas, Sauer"
+  c18_kagan_sauer_too_dangerous:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 3223.79
+    end: 3336.17
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kagan, Sauer"
+  c19_roberts_sauer_colfax_boston:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 3531.37
+    end: 3636.95
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Roberts, Sauer"
+  c20_sotomayor_sauer_conversion:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 3817.87
+    end: 3964.36
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Sauer"
+  c21_gorsuch_sauer_mg_uptake:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 4068.29
+    end: 4182.95
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Gorsuch, Sauer"
+  c22_barrett_sauer_how_why:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 4735.51
+    end: 4862.73
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Barrett, Sauer"
+  c23_jackson_sauer_armor_why_here:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 4967.41
+    end: 5110.60
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Jackson, Sauer"
+  c24_jackson_sauer_which_bucket:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5129.39
+    end: 5207.87
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Jackson, Sauer"
+  c25_prelogar_opening:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5217.23
+    end: 5365.41
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Prelogar"
+  c26_thomas_prelogar_home_ban:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5365.01
+    end: 5530.09
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Thomas, Prelogar"
+  c27_barrett_prelogar_handguns_q:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5722.39
+    end: 5777.19
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Barrett"
+  c28_prelogar_handguns_answer:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5777.05
+    end: 5967.33
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Prelogar"
+  c29_alito_prelogar_studies:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 5980.33
+    end: 6086.31
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Prelogar"
+  c30_alito_prelogar_glock_capacity:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6264.63
+    end: 6296.66
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Prelogar"
+  c31_alito_prelogar_speed_energy:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6343.81
+    end: 6456.31
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Prelogar, Kagan"
+  c32_alito_jackson_unusual_design:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6543.41
+    end: 6655.21
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Alito, Prelogar, Jackson"
+  c33_gorsuch_prelogar_tech_changes:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6662.19
+    end: 6735.45
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Gorsuch, Prelogar"
+  c34_gorsuch_prelogar_colt:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 6775.51
+    end: 6875.63
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Gorsuch, Prelogar"
+  c35_roberts_prelogar_20_million:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7141.09
+    end: 7207.39
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Roberts, Prelogar"
+  c36_thomas_prelogar_florida_1893:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7209.57
+    end: 7245.55
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Thomas, Prelogar"
+  c37_sotomayor_prelogar_mg_count:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7251.15
+    end: 7303.23
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Sotomayor, Prelogar"
+  c38_kagan_prelogar_regulate_wazoo:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7305.85
+    end: 7448.53
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kagan, Prelogar"
+  c39_kavanaugh_prelogar_40_states:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7709.49
+    end: 7815.49
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Kavanaugh, Prelogar"
+  c40_jackson_prelogar_m16_button:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7818.47
+    end: 7926.49
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Jackson, Prelogar"
+  c41_jackson_prelogar_duly_enacted:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 7943.41
+    end: 8048.33
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Jackson, Prelogar"
+  c42_patterson_rebuttal:
+    source: "SCOTUS_AR15_Ban_2026/audio/raw/25-238.mp3"
+    start: 8053.61
+    end: 8195.57
+    citation: "Oral argument, Khaya v. Cook County, No. 25-238 (U.S. Dec. 2, 2026), official audio, supremecourt.gov"
+    origin_url: "https://www.supremecourt.gov/oral_arguments/audio/2026/25-238"
+    content_note: "Patterson"

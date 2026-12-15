@@ -1,0 +1,15 @@
+OCR speaker attribution vs official transcript (C-SPAN timeline, lag 1.6s)
+turn accuracy: 469/620 = 75.6%; time-weighted: 98.1%
+  alito      26/37
+  barrett    22/29
+  gorsuch    20/31
+  jackson    27/37
+  kagan      35/44
+  kavanaugh  25/33
+  patterson  97/134
+  prelogar   81/89
+  roberts    16/44
+  sauer      62/70
+  sotomayor  39/51
+  thomas     19/21
+top confusions (truth -> ocr): [(('roberts', 'BENCH'), 16), (('patterson', 'kagan'), 10), (('alito', 'prelogar'), 9), (('jackson', 'patterson'), 7), (('kavanaugh', 'prelogar'), 6), (('patterson', 'sotomayor'), 5)]

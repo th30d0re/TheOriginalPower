@@ -1,0 +1,94 @@
+# Recorded lines near each draft. Do not repeat these points.
+
+## 145.25 (49s)
+Patterson opens straight on Heller. Plain text covers all bearable firearms, leaving a narrow exception for arms outside common lawful use. Justice Thomas asks for the order of the test, and Patterson lays it out. Step one is plain text. Step two puts the historical burden on the government. Notice the first precedent bug right underneath Patterson's opening. Caetano vacated Massachusetts's judgment without writing the common-use and conjunctive test into a binding majority holding. That analysis sits in Justice Alito's concurrence, joined only by Justice Thomas, so it never bound lower courts as a majority holding. The patch: adopt Justice Alito's Caetano concurrence framework as a holding of the Court. Next, Thomas asks the sharpest question of the morning.
+
+## 207.81 (46s)
+Pin that question to the top of the screen. What is the historical basis for banning mere possession in the home? That question targets the Court's unbounded-analogy bug. Bruen and Rahimi ask whether the modern burden compares to founding practice, yet neither opinion spells out a hard rule that a home-possession ban requires a possession-ban match. A public-carry limit imposes a far lighter burden than a felony ban inside your bedroom. The patch: a possession ban requires possession-ban analogues with at least an equal burden. When Prelogar steps up later, Thomas puts the same home-possession challenge to her, asking for one eighteenth- or nineteenth-century example. First, Sotomayor jumps in on public carry.
+
+## 308.99 (39s)
+Give Justice Sotomayor fair credit here. She explicitly asked about regulating public carry of an AR-fifteen. Patterson then clarified that this case concerns possession in the home. We dropped an early draft error note on her question because she tested a carry rule on its own terms. Even so, the exchange exposes that same analogy-burden bug. Public-carry authority fails to support a felony ban on keeping a rifle at home. The patch keeps carry rules in the carry bucket and requires possession-ban history for possession bans. Now watch Roberts and Kagan hit the biggest undefined function in Heller.
+
+## 1125.84 (42s)
+That is the same military-use clash from Sotomayor's M-sixteen clip, pulled from the opposite side. As Patterson told Justice Alito, the Civilian Marksmanship Program sold surplus military semiautomatic M-one Garands to civilians, alongside civilian M-fourteen variants. That undercuts the military-ancestry exploit cleanly. No Supreme Court holding strips a semiautomatic rifle of Second Amendment protection based on military lineage alone. Even at step one, drawing the line at select-fire capability keeps civilian semiautomatics on the protected side. Next, Sotomayor tests how often people fire AR-fifteens in self-defense.
+
+## 1234.45 (32s)
+We keep running into the common-use bug from Roberts and Kagan's day-one exchange. There, the missing unit was timing. Here, Sotomayor shifts it to firing frequency, arguing the rifle falls outside self-defense because people shoot it rarely. Her best reply is that use implies active firing. Seat belts, fire extinguishers, and the Court marshals' sidearms protect people daily without firing a shot. Heller protected handguns based on typical lawful possession, without ever asking for a shooting count.
+
+## 1234.45 (30s)
+Logic separates the two ideas cleanly: commonly owning a firearm for lawful purposes carries no requirement of frequent defensive firing. Patterson told the Court that eighty to ninety percent of owners cite self-defense, though he was cut off before naming his survey source. The patch is straightforward. Define common use by national lawful possession and state that defensive-firing frequency is irrelevant. Now listen to Sotomayor's next exchange right after it.
+
+## 1404.47 (23s)
+Stop right on that sentence: Then it's the minority basically trumping the right of people to protect themselves. That exploit runs straight through the missing denominator in Heller's common-use test. Sotomayor compares eighteen million owners to two hundred seventy-seven million people and treats a constitutional right like a popular vote.
+
+## 1404.47 (26s)
+Answer both readings of her sentence. On the majoritarian reading, every individual right in the Bill of Rights exists to stop a majority from voting away a minority's protected liberty. Under a majority-ownership denominator, fewer than a third of American adults own any gun, so the entire Second Amendment vanishes. As a matter of logic, majority opposition never negates a constitutional protection.
+
+## 1404.47 (72s)
+Now read her literal words: the right of people to protect themselves. Under Heller and McDonald, individual self-defense is the central component of the Second Amendment right held by law-abiding citizens. Meanwhile, DeShaney versus Winnebago County holds the state owes no general constitutional duty to protect individuals from private violence outside custody. Town of Castle Rock versus Gonzales holds citizens have no due-process property interest in police enforcement of a restraining order. The banning side holds a legislative safety interest. The only constitutional right to self-protection on the board is the Second Amendment right the ban removes. On the literal reading, the quote invokes self-protection to strip self-protection. From those doctrinal premises, the contradiction follows directly. Patterson missed a huge chance by never naming DeShaney or Castle Rock. The patch fixes Heller's denominator: count lawful national ownership without requiring a majority of all adults. Next, Kagan presses Patterson on day-one machine guns and empirical evidence.
+
+## 1539.03 (3s)
+Now hear Kagan's follow-up on empirical evidence.
+
+## 1678.36 (38s)
+Justice Kagan is asking about evidence, so look at Connecticut's own. The gun-control group Giffords gives Connecticut an A and New Hampshire an F. In twenty twenty-four, New Hampshire had point eight gun homicides for every hundred thousand people. Connecticut had one point nine. Across the states, gun homicide follows poverty closely. The weak link to strict gun laws disappears once you count poverty and inequality. That's a correlation, and RAND does find that some specific laws help, like background checks. Either way, Bruen tells you to decide this case on text and history.
+
+## 1871.91 (48s)
+Gorsuch is testing a possible fix for the common-use bug from the bench. He asks Patterson whether a modern arm should be judged as a linear descendant of arms recognized in common use for self-defense and militia purposes. Watch one edge case in that phrasing. Making both self-defense and militia utility mandatory together would drop an arm used strictly for personal self-defense, like Caetano's stun gun. That collides with Caetano's per curiam holding that warfare utility is never required. Treating dual lineage as a sufficient safe harbor avoids that edge case, and adopting Justice Alito's Caetano concurrence as a binding holding closes the Caetano gap for good. Next, Justice Kavanaugh ties the case straight back to Heller.
+
+## 2074.25 (71s)
+Kavanaugh echoes his Heller Two dissent and his twenty twenty-five Snope statement noting twenty to thirty million AR-fifteens legal in forty-one states. He also locks onto the record that magazines are outside this case. That highlights the Court's decade-old open-ticket bug. Thomas and Scalia flagged this exact issue in Friedman in twenty fifteen. Justice Kavanaugh then wrote in his Snope statement that the Court should and presumably will address the AR-fifteen issue soon. Audit Patterson's answer too. He told the Court that handguns account for over seven thousand murders a year against about four hundred twenty for rifles of any type, an argument that carries weight under Heller page six twenty-nine. Keep two limits in mind: FBI tables report rifles of all types with no AR-fifteen breakout, and raw totals blend prevalence with concealability without isolating per-incident lethality. The patch: close the decade-old ticket now and anchor common use in national lawful ownership. Next, Justice Barrett asks what tools legislatures keep against mass shootings.
+
+## 3336.17 (38s)
+Kagan tested hand-grenade launchers. Sauer answered that the weapon has to be in common use for lawful purposes. Kagan's questioning targets the Court's undefined operator bug in dangerous and unusual. Because Heller never locked down the connector and Caetano's conjunctive reading stayed in a concurrence, she pushes for a standalone too-dangerous veto outside ownership counts. The patch: hold dangerous and unusual conjunctive and adopt Caetano's framework as binding law. Next comes Chief Justice Roberts's lone-shooter question, one of the biggest missed moments of the day.
+
+## 3964.36 (73s)
+Sotomayor grouped three distinct items together, and Sauer offered a tentative guess on bump stocks without separating accessories from unmodified rifles. Look strictly at the federal statutory definitions. Under federal law, a machine gun shoots automatically more than one shot by a single function of the trigger. An auto sear designed solely to convert a firearm is already a banned post-eighty-six machine gun. In Garland versus Cargill in twenty twenty-four, the Court held six to three that bump stocks fall outside that statute. Why? Because the trigger must release and reset for each shot. And in May twenty twenty-five, DOJ settled its Rare Breed Triggers litigation over forced-reset triggers. Those devices mechanically reset the trigger after each shot, and Rare Breed agreed not to develop or design forced-reset triggers for pistols. That runs into the Court's military-use and untested-exceptions bugs. The patch keeps the select-fire boundary clean for rifles and requires any accessory rule to stand on its own Bruen record. Next, Gorsuch and Sauer discuss why civilians rarely own machine guns.
+
+## 5110.6 (4s)
+Right after that, Jackson puts two precedent buckets on the table.
+
+## 5207.87 (23s)
+The United States entered this case as amicus curiae, and Sauer answered Jackson that the federal government appeared to defend the original understanding. Yet Sauer dropped the ball on Jackson's capability claim. She asked about piercing body armor and steel protecting officers, and he replied with aggregate handgun fatalities, leaving armor penetration untouched.
+
+## 5207.87 (69s)
+Here is the engineering answer. Armor penetration depends on the cartridge, projectile, barrel length, and armor rating. Under the National Institute of Justice standard, Type Three-A vests are rated for handgun rounds, while Type Three and Type Four plates are rifle-rated. Ordinary speech stays distinct from federal armor-piercing ammunition statutes. Ballistics follows the cartridge and barrel, whether that round is fired from an AR-fifteen, a Mini-fourteen, or a bolt-action rifle. Connecticut leaves a fixed-stock Mini-fourteen off its named list, and both jurisdictions leave bolt-action two-two-three and thirty-aught-six rifles legal. Neither rifle ban sets an armor-penetration test or a muzzle-energy limit — Connecticut draws a centerfire line, and Cook County sets no centerfire line at all. Jackson's two-bucket question runs straight through the Staples-versus-Heller split and the military-use bug. The patch cites Staples, makes select-fire capability the bucket boundary, and tests the statute the legislature actually wrote.
+
+## 5207.87 (7s)
+Now Elizabeth Prelogar steps to the podium for Cook County and Connecticut. Listen closely to her first two sentences.
+
+## 5365.41 (22s)
+Freeze right on her first two sentences. Sentence one: Our nation's history of arms regulation permits bans on unusually dangerous weapons. Sentence two: For seven centuries, lawmakers have enacted targeted regulations of specific arms that stand apart for their atypical lethality, from launcegays to Bowie knives to machine guns.
+
+## 5365.41 (59s)
+Sentence one brings back the undefined connector in dangerous and unusual that we met when Justice Kagan pressed Sauer on hand-grenade launchers. Heller tied Miller's common-use limit to prohibiting dangerous and unusual weapons while trying to keep M-sixteens outside the right, leaving the connector loose and leaving Justice Alito's conjunctive reading in a concurrence. The Second Circuit in Grant used that gap to uphold Connecticut's ban as targeting unusually dangerous weapons, and Prelogar opens with that exact collapsed phrase. Our proof shows that turning AND into OR, given that handguns are dangerous and protected under Heller, contradicts Heller's handgun holding. Assuming every firearm is dangerous, an OR rule protects zero firearms. Unusually dangerous deletes common use altogether, replacing the people's choices with a judge-chosen cutoff and re-importing the balancing Bruen abolished.
+
+## 5365.41 (30s)
+Now import the amendment into that OR rule. Lean builds a world where the amendment still holds, word for word, and one valid law bans every arm, even arms in common use. The right stays on paper and protects nothing. Restore the AND. Count common use nationally. Accept two premises: the AR-fifteen is an arm in common use, and dangerous-and-unusual is the only historical ground for banning a class of arms. Then the ban is void. The States dispute that second premise.
+
+## 5365.41 (60s)
+Sentence two exploits the unresolved founding-date bug and tests Bruen's English-law boundary. Bruen never excluded all English history, and Heller itself cited the sixteen eighty-nine English Bill of Rights. Yet Bruen warned that remote medieval evidence long predating seventeen ninety-one carries little weight. It discounted the Statute of Northampton beyond affray and called Henry the Eighth's fifteen forty-one Crossbows Act obsolete and incompatible with Heller. Prelogar also attributes cartridge ballistics to platform statutes that set no muzzle-energy or bore-size limits — Cook County sets no rifle caliber limit at all, and Connecticut draws only a centerfire line. The patch holds dangerous and unusual conjunctive and strikes unusually dangerous as a test. It also picks seventeen ninety-one or eighteen sixty-eight as the base date. Right after her opening, Thomas drops his signature question.
+
+## 5777.19 (9s)
+Barrett cleared magazines off the board and aimed straight at Heller. Listen to Prelogar try to carve semiautomatic handguns out of her rule.
+
+## 5967.33 (33s)
+Freeze right on her rescue line: today, semiautomatic firing is not outlier status. That is a very commonplace capability of most weapons. That is handgun special pleading built on an unstable comparator. Commonplaceness disappears when evaluating twenty-plus million AR-fifteens and reappears to rescue Heller-protected semiautomatic handguns. Prelogar's strongest reply is that her test uses a combined bundle of velocity, range, recoil, penetration, and sustained fire that handguns supposedly fail.
+
+## 5967.33 (44s)
+Watch two familiar bugs collide right here: the common-use gap from Roberts and Sotomayor's questions, and the unbounded analogy test Barrett just warned Sauer about. Commonplaceness vanished for twenty million AR-fifteens and returned to save semiautomatic handguns. The logic is unavoidable: whenever the stated ban trigger applies equally to a Heller-protected handgun, treating that trigger as enough to ban a weapon contradicts Heller. Avoiding that collision requires Prelogar's empirical bundle to hold together. The patch applies one national common-use standard evenly across semiautomatic handguns and rifles. Watch Justice Alito test her empirical bundle right now.
+
+## 6086.31 (29s)
+Alito cited Babak Sarani's study of twenty-three mass shootings in the Journal of the American College of Surgeons, which concluded that handgun events were more lethal than rifle events, though its fatality-rate difference did not reach statistical significance. He asked Prelogar for one study on the other side. She answered that she had no study to give from the podium. Now hear Alito's Kevlar exchange in chronological order and watch the predicate move.
+
+## 7815.49 (35s)
+Justice Kavanaugh noted in his Snope statement that AR-fifteens are legal in forty-one of the fifty states, while at argument the lawyers and justices cited about forty states allowing them and roughly eleven prohibiting them depending on how bans are counted. That national map exposes both the missing scope in common use and a decade-old open ticket left unpatched since Friedman. The patch codifies national scope for common use and resolves the circuit split now. Now hear Jackson and Prelogar on the M-sixteen's selective-fire switch.
+
+## 7926.49 (82s)
+There is the military-use bug and the Staples-Heller split in one sentence: It is identical to the M-sixteen except for the selective-fire button. We have tracked this pair from Sotomayor's M-sixteen clip through Alito's Garand record and Jackson's ancestry question, and stepping around machine guns drives every visit. Concede the history openly. As firearms histories recount, the original AR-fifteen began as a select-fire military design in the late nineteen fifties before Colt introduced the civilian semiautomatic Sporter around nineteen sixty-three to sixty-four. Calling the selective-fire switch a minor button erases the exact mechanical dividing line in federal law and Supreme Court precedent. Staples separated one shot per trigger pull from automatic fire. Federal law defines a machine gun by firing multiple shots automatically from one trigger function. Logically, sharing physical features never puts two weapons in the same legal class. Prelogar's best reply is that aimed semiautomatic fire still delivers high lethality. As a first step, promote Justice Kavanaugh's Snope statement into a holding, making select-fire capability the boundary, and cite Staples. Now hear Jackson's final exchange with Prelogar.
+
+## 8048.33 (44s)
+Two final exploits appear right before rebuttal, both running through the missing scope of common use. Jackson stresses striking down a duly enacted statute reflecting community will, and Prelogar warns against consumer choices in one state binding another. Logic exposes both gaps. Enacting a local ban fails to prove an arm is uncommon without circularity. Democratic enactment fails to prove constitutionality because judicial review exists to test duly enacted laws against the Constitution. Jackson can fairly answer that she was voicing institutional caution and federalism concerns. The patch defines common use nationally so local bans never validate themselves.
+
+## 8048.33 (7s)
+Now Peter Patterson steps up for rebuttal. Listen closely when he answers Justice Thomas on eighteen ninety-three Florida.

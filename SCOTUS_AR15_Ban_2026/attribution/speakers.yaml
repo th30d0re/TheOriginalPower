@@ -1,0 +1,57 @@
+# Speaker roster + enrollment anchors.
+# Fill `anchors` with clean, single-speaker spans from the argument audio (HH:MM:SS-HH:MM:SS).
+# 2–3 anchors of 5–20 s each per speaker is enough for a WeSpeaker gallery.
+# Avoid spans with crosstalk; justices interrupt often.
+
+audio_file: audio/raw/argument.mp3   # update to the real filename
+video_file: video/source/cspan-oral-argument-2026-12-02.mp4  # C-SPAN, 2026-12-02, 2:27:30, 640x360. Lower third names the speaker.
+
+justices:
+  - id: roberts
+    name: Chief Justice John G. Roberts, Jr.
+    anchors: []
+  - id: thomas
+    name: Justice Clarence Thomas
+    anchors: []
+  - id: alito
+    name: Justice Samuel A. Alito, Jr.
+    anchors: []
+  - id: sotomayor
+    name: Justice Sonia Sotomayor
+    anchors: []
+  - id: kagan
+    name: Justice Elena Kagan
+    anchors: []
+  - id: gorsuch
+    name: Justice Neil M. Gorsuch
+    anchors: []
+  - id: kavanaugh
+    name: Justice Brett M. Kavanaugh
+    anchors: []
+  - id: barrett
+    name: Justice Amy Coney Barrett
+    anchors: []
+  - id: jackson
+    name: Justice Ketanji Brown Jackson
+    anchors: []
+
+# Counsel: fill names from the official transcript cover page. Do not guess.
+counsel:
+  - id: petitioner_counsel
+    name: Peter Patterson (per live audio + docket)
+    side: petitioners
+    anchors: []
+  - id: us_amicus
+    name: Solicitor General D. John Sauer (U.S. as amicus, per docket)
+    side: petitioners
+    anchors: []
+  - id: respondents_counsel
+    name: Elizabeth Prelogar (C-SPAN lower third: "Attorney for Connecticut & Cook County, IL")
+    side: respondents
+    anchors: []
+
+attribution:
+  diarizer: pyannote-community-1     # or sortformer (non-commercial, research only)
+  embedder: wespeaker-resnet34-lm
+  match_threshold: 0.55              # cosine similarity; tune against the official transcript
+  review_below: 0.65                 # turns under this go to manual review

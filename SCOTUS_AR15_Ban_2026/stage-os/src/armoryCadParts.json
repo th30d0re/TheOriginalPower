@@ -1,0 +1,295 @@
+{
+  "frontSight.lug": {
+    "replaces": "add",
+    "bbox": {
+      "min": [
+        -4.284,
+        -0.2451,
+        -0.083
+      ],
+      "max": [
+        -4.0967,
+        -0.0702,
+        0.083
+      ]
+    },
+    "vertexCount": 577
+  },
+  "barrel.14_5": {
+    "replaces": "barrel",
+    "bbox": {
+      "min": [
+        -5.5477,
+        -0.2412,
+        -0.1575
+      ],
+      "max": [
+        -1.8608,
+        0.6781,
+        0.4209
+      ]
+    },
+    "vertexCount": 33967,
+    "muzzleAttach": [
+      -5.4283,
+      0.0,
+      0.0
+    ]
+  },
+  "barrel.16": {
+    "replaces": "barrel",
+    "bbox": {
+      "min": [
+        -5.9287,
+        -0.2412,
+        -0.1575
+      ],
+      "max": [
+        -1.8608,
+        0.6781,
+        0.4209
+      ]
+    },
+    "vertexCount": 33967,
+    "muzzleAttach": [
+      -5.8093,
+      0.0,
+      0.0
+    ]
+  },
+  "barrel.20": {
+    "replaces": "barrel",
+    "bbox": {
+      "min": [
+        -6.9447,
+        -0.2412,
+        -0.1575
+      ],
+      "max": [
+        -1.8608,
+        0.6781,
+        0.4209
+      ]
+    },
+    "vertexCount": 33967,
+    "muzzleAttach": [
+      -6.8253,
+      0.0,
+      0.0
+    ]
+  },
+  "shroud.rifle": {
+    "replaces": "shroud",
+    "bbox": {
+      "min": [
+        -5.0015,
+        -0.3334,
+        -0.3341
+      ],
+      "max": [
+        -1.9103,
+        0.3678,
+        0.3341
+      ]
+    },
+    "vertexCount": 42128
+  },
+  "frontSight.lug_rifle": {
+    "replaces": "add",
+    "bbox": {
+      "min": [
+        -5.554,
+        -0.2451,
+        -0.083
+      ],
+      "max": [
+        -5.3667,
+        -0.0702,
+        0.083
+      ]
+    },
+    "vertexCount": 577
+  },
+  "magazine.10": {
+    "replaces": "magazine",
+    "bbox": {
+      "min": [
+        -1.7973,
+        -1.1695,
+        -0.1415
+      ],
+      "max": [
+        -1.0271,
+        -0.053,
+        0.1536
+      ]
+    },
+    "vertexCount": 19999
+  },
+  "stock.fixedA2": {
+    "replaces": "stock",
+    "bbox": {
+      "min": [
+        0.06,
+        -1.0198,
+        -0.205
+      ],
+      "max": [
+        2.7095,
+        0.2,
+        0.205
+      ]
+    },
+    "vertexCount": 4447,
+    "hides": [
+      "tube"
+    ]
+  },
+  "stock.featureless": {
+    "replaces": "stock",
+    "bbox": {
+      "min": [
+        0.2432,
+        -1.1399,
+        -0.2156
+      ],
+      "max": [
+        1.8883,
+        0.2029,
+        0.2157
+      ]
+    },
+    "vertexCount": 34614
+  },
+  "carryHandle.a2": {
+    "replaces": "add",
+    "bbox": {
+      "min": [
+        -1.952,
+        0.2465,
+        -0.1593
+      ],
+      "max": [
+        -0.1742,
+        0.7139,
+        0.1448
+      ]
+    },
+    "vertexCount": 108122
+  },
+  "stock.fin": {
+    "replaces": "stock",
+    "bbox": {
+      "min": [
+        0.06,
+        -1.1861,
+        -0.205
+      ],
+      "max": [
+        2.7095,
+        0.2,
+        0.205
+      ]
+    },
+    "vertexCount": 6097,
+    "hides": [
+      "tube"
+    ]
+  },
+  "upper.a2": {
+    "replaces": "upper",
+    "bbox": {
+      "min": [
+        -1.9835,
+        -0.2802,
+        -0.3731
+      ],
+      "max": [
+        0.0634,
+        0.3444,
+        0.2669
+      ]
+    },
+    "vertexCount": 30845
+  },
+  "muzzle.brake": {
+    "replaces": "muzzle",
+    "bbox": {
+      "min": [
+        -5.9998,
+        -0.1111,
+        -0.1111
+      ],
+      "max": [
+        -5.4283,
+        0.1111,
+        0.1111
+      ]
+    },
+    "vertexCount": 1682
+  },
+  "muzzle.threadProtector": {
+    "replaces": "muzzle",
+    "bbox": {
+      "min": [
+        -5.595,
+        -0.1223,
+        -0.1223
+      ],
+      "max": [
+        -5.4283,
+        0.1223,
+        0.1223
+      ]
+    },
+    "vertexCount": 288
+  },
+  "muzzle.brakePinned": {
+    "replaces": "muzzle",
+    "bbox": {
+      "min": [
+        -5.9998,
+        -0.1111,
+        -0.1111
+      ],
+      "max": [
+        -5.4283,
+        0.1111,
+        0.1111
+      ]
+    },
+    "vertexCount": 2164
+  },
+  "magLock.block": {
+    "replaces": "add",
+    "bbox": {
+      "min": [
+        -1.11,
+        -0.465,
+        -0.235
+      ],
+      "max": [
+        -0.95,
+        -0.265,
+        -0.175
+      ]
+    },
+    "vertexCount": 8
+  },
+  "grip.fin": {
+    "replaces": "grip",
+    "bbox": {
+      "min": [
+        -0.4818,
+        -1.5155,
+        -0.2055
+      ],
+      "max": [
+        0.9249,
+        -0.3191,
+        0.2055
+      ]
+    },
+    "vertexCount": 16606
+  }
+}

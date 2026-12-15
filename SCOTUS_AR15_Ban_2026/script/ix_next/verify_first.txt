@@ -1,0 +1,13 @@
+108 of 108 rendered, 4 to check
+CHECK turn 25 match=0.80 file=f77659fadd5ee90e.wav
+  script: The engineering reality goes deeper than caliber. The AR-fifteen is a modular platform. Under federal regulations, the serialized lower receiver is the legal firearm. One lower receiver accepts uppers, bolts, and magazines in twenty-two long rifle, five-five-six, three hundred Blackout, and nine-mil
+  heard:  The engineering reality goes deeper than caliber. The AR-15 is a modular platform. Under federal regulations, the serialized lower receiver is the legal firearm. One lower receiver accepts uppers, bolts, and magazines and .22 long rifle, .556, .300 blackout, and 9mm. It also takes 6.5 Grendel, .350 
+CHECK turn 59 match=0.48 file=13e4f9d798fca327.wav
+  script: Sentence two exploits the unresolved founding-date bug and tests Bruen's English-law boundary. Bruen never excluded all English history, and Heller itself cited the sixteen eighty-nine English Bill of Rights. Yet Bruen warned that remote medieval evidence long predating seventeen ninety-one carries 
+  heard:  Sentence 2 exploits the unresolved founding date bug and tests Bruin's English law boundary. Bruin never excluded all English history, and Heller itself cited the 1689 English Bill of Rights. Yet Bruin warned that remote medieval evidence long predating 1791 carries little weight. It discounted the 
+CHECK turn 62 match=0.73 file=a217c1736ad325b8.wav
+  script: Run the three filters. First, regulates possession, even counting intent-limited rules: forty-five out of ninety-one. Most remaining entries are public-carry laws, transfer taxes, or misuse enhancements. Others are trap-gun rules like sixteen seventy New Plymouth and seventeen seventy-one New Jersey
+  heard:  Run the three filters. First, regulates possession, even counting intent-limited rules. 45 out of 91. Most remaining entries are public carry laws, transfer taxes, or misuse enhancements. Others are trap gun rules like 1670 New Plymouth and 1771 New Jersey that banned setting string-rigged guns whil
+CHECK turn 68 match=0.55 file=294cf86d5f4ea647.wav
+  script: There is moving the predicate in full view. Armor penetration was offered to separate AR-fifteens from ordinary arms. Alito showed hunting rifles potentially penetrate Kevlar too. Prelogar shifted the predicate to fixed three- to five-round magazines. Yet both Cook County and Connecticut ban an AR-f
+  heard:  There is moving the predicate in full view. Armor penetration was offered to separate AR-15s from ordinary arms. Alito showed hunting rifles potentially penetrate Kevlar, too. Prelegars shifted the predicate to fixed three to five-round magazines. Yet both Cook County and Connecticut ban an AR-15 ca

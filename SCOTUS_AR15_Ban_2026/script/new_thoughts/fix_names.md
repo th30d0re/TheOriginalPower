@@ -1,0 +1,5 @@
+# Re-record: names respelled for the voice only
+
+<!-- NEW at=6959.40 action=rerecord -->
+Emmanuel Theodore (115:59)
+Why did homicide surge in both eras? Start with Prohibition. When the law bans a high-demand market, people lose the courts and settle disputes with violence. Azbridge and Weera Sing Ha in two thousand nine studied over eleven thousand Chicago homicides and found total killings rose twenty-one percent during alcohol Prohibition. <!-- STUDY: asbridge2009 --> My framework draws a direct parallel to the drug war. Outlawing drugs created a vast underground market enforced the same way. Werb and colleagues in twenty eleven reviewed fifteen studies and found fourteen reported that drug law enforcement worsened violence. <!-- STUDY: werb2011 --> <!-- SOURCE: https://doi.org/10.1111/j.1360-0443.2008.02466.x --> <!-- SOURCE: https://doi.org/10.1016/j.drugpo.2011.02.002 --> <!-- SOURCE: research/framework_crosswalk.md#17-the-prohibition-algorithm-the-core-manufactured-violence--disarmament-mechanism -->
