@@ -1,0 +1,545 @@
+{
+  "version": 1,
+  "notes": {
+    "7c0ac1ee-20cb-4a3c-8bfe-131c0f6971d0": {
+      "status": "done",
+      "by": "Recorded: line 8bf3a5 at 280.66 compares the AR-15 to the Mini-14 (batch 12, tone pass)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "65f3a046"
+    },
+    "a525b5fb-f917-473a-8251-4bd37b7ed273": {
+      "status": "done",
+      "by": "Recorded: line 8bf3a5 at 280.66 compares to another semiautomatic rifle, the Mini-14",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "3ee7a6e7"
+    },
+    "7517ff5e-b193-42a1-b065-b7c346f709ce": {
+      "status": "done",
+      "by": "Recorded: line bad942 at 1226.98, who these rifles help (batch 12, fix 12)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "1c92f40e"
+    },
+    "02713120-3b6d-4524-b329-770b30425918": {
+      "status": "done",
+      "by": "Recorded: batch 12 turns at 1373.40 and 5465.56 (lawful-use percentages)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "c5a7f650"
+    },
+    "bbcef6b7-076b-48d5-bd1a-1a75bbc74a94": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 1516.82 (Kagan features)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "08d66b41"
+    },
+    "3a94b97a-c1c5-4ad2-84dd-e84e8f7aaa97": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 1943.74 (handguns, Heller p. 629)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "932f9ed5"
+    },
+    "85c61924-b88a-4c6c-8b8c-df78a0d734bb": {
+      "status": "done",
+      "by": "Recorded: line cba130 at 3318.30, hardware list vs super-dangerous",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "3902fe5a"
+    },
+    "2239f7fb-46d0-439e-804b-ecbca2baf168": {
+      "status": "done",
+      "by": "Recorded: line aaa426 at 3814.84 explains the Massachusetts Caetano case",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "acad723d"
+    },
+    "2a6f4f0b-3067-45fe-999c-cba42da3de14": {
+      "status": "done",
+      "by": "Recorded: line 061c4f at 3868.66 comments on Sotomayor's or/and point",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "c7da7730"
+    },
+    "488aa6ad-e305-439d-b00d-570c550785e4": {
+      "status": "done",
+      "by": "Recorded: batch 12 Glock-switch turn at 5100.84",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "83fc1ab5"
+    },
+    "724120d2-d9bf-4a99-a5b6-cb2e1551ae60": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 5207.87 (left off the named lists)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "efd542d8"
+    },
+    "07a1f33a-030d-4a9f-9e62-9110005ab71f": {
+      "status": "done",
+      "by": "Recorded: line bc670e at 5819.76, her variety/features words fit the AR-15",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "21656715"
+    },
+    "189aaa83-856f-4fc7-bf92-03bc3a1eb791": {
+      "status": "done",
+      "by": "Recorded: line bc670e at 5819.76, Glock 19 vs 9mm AR",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "8a47530b"
+    },
+    "39dde3d3-f181-48d5-89e3-b297ff027548": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 5955.36 uses the Glock 19 magazine; SIG P365 left out (spec page Cloudflare-gated)",
+      "at": "2026-12-15T01:22:33-05:00",
+      "textHash": "a37e5931"
+    },
+    "caaae335-c4f2-4b3b-9929-8ca1c5495980": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 5955.36 (FN Five-seven)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "e2f38354"
+    },
+    "2a6414c3-8b01-4a42-bf10-143abea8879e": {
+      "status": "done",
+      "by": "Recorded: batch 12 turn at 5955.36 (same magazine as the Mini-14)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "1c768d9b"
+    },
+    "ad701275-c71c-46c6-ac30-e6be471fe4e6": {
+      "status": "done",
+      "by": "Recorded: line 64126b at 7943.48 (bump stocks, accuracy, Cargill)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "fa36cf35"
+    },
+    "845f7436-0079-40b5-9717-37d0309580cd": {
+      "status": "done",
+      "by": "Recorded: line 64126b at 7943.48 (Mini-14 not banned)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "e2da0264"
+    },
+    "a7b881b7-33b1-4194-aa6e-758141461602": {
+      "status": "done",
+      "by": "Recorded: batch 11 turns at 1052.51 (parity is the full fix)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "fb1aa03a"
+    },
+    "eae57544-46e2-4961-8b22-5d4c20f3170c": {
+      "status": "done",
+      "by": "Recorded: batch 11 turn at 4182.95 (1934 tax / 1986 freeze loophole)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "1a308067"
+    },
+    "a8f6ab3e-b104-497a-82cd-c0df983bb7a1": {
+      "status": "done",
+      "by": "Recorded: batch 11 turn at 4182.95 (machine-gun freeze)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "8eeffff8"
+    },
+    "824f03ae-ad42-46c7-9268-99cf56901144": {
+      "status": "done",
+      "by": "Recorded: crime lines at 6959.40 (street markets, lead, both homicide eras)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "bf7b8950"
+    },
+    "ea2eb3b0-2071-4610-ab20-31635882b5be": {
+      "status": "done",
+      "by": "Recorded: batch 10 at 6959.40",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "433adb45"
+    },
+    "2f8897d8-843f-4fdc-8a5d-d61433a9403e": {
+      "status": "done",
+      "by": "Recorded: batches 26 and 27 (lead R scores, national lead)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "ca0ba22e"
+    },
+    "37e1f1d0-3796-4f4f-8dd3-a394e6732094": {
+      "status": "done",
+      "by": "Recorded: batch 25 A, line 360dee (lawful-use ratio)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "4b5a7715"
+    },
+    "cbf2141e-ef02-42c1-bbc1-53a34a206b41": {
+      "status": "done",
+      "by": "Recorded: batch 25 B at 1867.38 (Staples p. 603 select fire)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "ac7510dc"
+    },
+    "33a7bab7-3d91-4c2f-810b-2929013755bf": {
+      "status": "done",
+      "by": "Recorded: batch 25 C at 3636.95 (multiple attackers)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "081c7b5b"
+    },
+    "83c299ac-bd06-41aa-b2a8-496ad94d9bd6": {
+      "status": "done",
+      "by": "Recorded: batch 21 Dexter Taylor segue at 3336.17",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "46e8c1aa"
+    },
+    "ce574380-cc51-4c5c-a82e-5bd76580891a": {
+      "status": "done",
+      "by": "Audio fixed: antee-tyranny splice (script/fix_antityranny_antee)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "72bf140a"
+    },
+    "dd8654b8-e82f-4596-a921-adcd2ba0d34e": {
+      "status": "done",
+      "by": "Audio fixed: comma after Heller removed (script/fix_opening)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "d1da2b00"
+    },
+    "cf590890-c8dd-4af4-868d-940dd49ce261": {
+      "status": "done",
+      "by": "Recorded: 'distributed and decentralized, meaning organized and spread across the country' (fix_opening)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "47dfdc8c"
+    },
+    "13bfba19-664e-4c27-9f93-3de51127a3a0": {
+      "status": "done",
+      "by": "Audio fixed: 'Their model parsed' (fix_opening)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "6d0eeaf8"
+    },
+    "cce9dafd-de73-4a68-a8b3-2a2861ab9b7b": {
+      "status": "done",
+      "by": "Audio fixed: 'possession, transfer and carry' pauses shortened (fix_opening)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "809b43a9"
+    },
+    "ddab2503-325d-4136-8ead-1008ca8363ea": {
+      "status": "done",
+      "by": "Model fixed 2026-12-09: magwell joins the lower (split_magwell)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "0b324be8"
+    },
+    "63547985-6766-4547-b433-7259805c9c09": {
+      "status": "done",
+      "by": "Model fixed 2026-12-09: magwell joins the lower; magazine separate",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "a9c3cec1"
+    },
+    "9895a136-1cbd-4110-9954-01df44559306": {
+      "status": "done",
+      "by": "Recorded: 'Here, we should concede the military lineage openly' (1052.51)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "0f5a4e6f"
+    },
+    "f4069a71-ad28-4428-9242-14d9b225e6d5": {
+      "status": "done",
+      "by": "Recorded: 'Audit Patterson's answer too' (line a5d8cf at 2074.25)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "a7675cd7"
+    },
+    "e033757b-6811-4fae-921b-1fb8dae5f38b": {
+      "status": "done",
+      "by": "Recorded: 'Let's pause here on Sauer citing...' (line aaa426)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "f94d85ed"
+    },
+    "83c21b66-c1cb-49e1-9f9c-88125268322c": {
+      "status": "done",
+      "by": "Recorded: 'amicus curiae, Latin for friend of the court' (line f87501)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "5d5458fe"
+    },
+    "fac3df4c-681f-4386-a569-c45305ccf3de": {
+      "status": "done",
+      "by": "Recorded: now 'Here is our proposed patch, which goes beyond existing holdings'",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "ed401fc5"
+    },
+    "a0623567-fbae-4552-882e-cbe8437aed3d": {
+      "status": "done",
+      "by": "Recorded: 'A possession ban tries to make a reactive law proactive' (line ea6cef at 3336.17)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "027c5f95"
+    },
+    "21948613-c58b-423c-b8f0-ee6db6a8329a": {
+      "status": "done",
+      "by": "No whitelist or blacklist in any recorded line",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "7ca27d71"
+    },
+    "c733cef4-5294-4fc1-b507-aa0eb722a45e": {
+      "status": "done",
+      "by": "Audio fixed: 'citizen' splice (script/fix_pron20)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "42adcf76"
+    },
+    "ef200df5-38e1-4314-9297-6e57dd01f3a2": {
+      "status": "done",
+      "by": "Audio fixed: 'unanchored' splice in line 09e4b5 (script/fix_pron20)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "a3c6209f"
+    },
+    "a2edca59-2bed-4fb6-bc76-0381dcc5e322": {
+      "status": "done",
+      "by": "Audio fixed: 'vacated' (script/fix_vacated)",
+      "at": "2026-12-15T01:21:19-05:00",
+      "textHash": "97ee4c79"
+    },
+    "0c0ce118-5a1b-48f5-9dd1-a013a94eaf64": {
+      "status": "done",
+      "by": "Miller and both Staples pages now open as PDFs beside the BUG-01 card as each is named",
+      "at": "2026-12-16T11:23:59-05:00",
+      "textHash": "69f1a593"
+    },
+    "898ff6b0-2bf9-4d7d-a5f6-77a4d6b59be8": {
+      "status": "done",
+      "by": "McDonald page 750 PDF is on screen when named (frame checked)",
+      "at": "2026-12-16T11:24:00-05:00",
+      "textHash": "f7f2bba6"
+    },
+    "5e27eb42-878e-4714-b20c-bce72c92478d": {
+      "status": "done",
+      "by": "Caetano pages 411 and 420 PDFs are on screen when named (frame checked)",
+      "at": "2026-12-16T11:24:02-05:00",
+      "textHash": "532cb11c"
+    },
+    "5765d15e-6fa3-4191-94fa-9d1a3165df6e": {
+      "status": "done",
+      "by": "Pistol grip is highlighted and the stock is red. No sign over it: Emmanuel removed it, 2026-12-16",
+      "at": "2026-12-16T20:23:27-05:00",
+      "textHash": "428d3718"
+    },
+    "5c9b48de-7baf-41a8-93b6-ee29b5c93053": {
+      "status": "done",
+      "by": "Map uses one eased pan and zoom, 1.7 s per move (viewAt in UsMap.tsx)",
+      "at": "2026-12-16T11:24:04-05:00",
+      "textHash": "12b52d0b"
+    },
+    "3808c123-d5cb-483a-b1d9-d09fae8b46aa": {
+      "status": "done",
+      "by": "Recorded line 03564c says well trained, distributed and decentralized, and that the command binds the government",
+      "at": "2026-12-16T11:24:04-05:00",
+      "textHash": "52c7f12b"
+    },
+    "9587426d-9b9d-498f-83d8-4df2b207585c": {
+      "status": "done",
+      "by": "Caetano PDF is the large window; the patch sentence now shows the concurrence, page 417",
+      "at": "2026-12-16T11:24:05-05:00",
+      "textHash": "df40bfa9"
+    },
+    "7d8fc1ab-8887-4350-a871-4fc11182a7fe": {
+      "status": "done",
+      "by": "Line 37c702 shows the 3D rifle throughout",
+      "at": "2026-12-16T11:24:05-05:00",
+      "textHash": "32cc3072"
+    },
+    "e04979de-e24f-4deb-9b9f-f74ae89ba424": {
+      "status": "done",
+      "by": "Upper lifts off and a second upper drops on at \"swapping the upper\" (frames checked)",
+      "at": "2026-12-16T11:24:10-05:00",
+      "textHash": "c091d66b"
+    },
+    "2452dcca-d824-4617-b442-a033ede3ff9c": {
+      "status": "done",
+      "by": "Magazine drops out alone, lower stays whole, forward grip is on the rifle (frames checked)",
+      "at": "2026-12-16T11:24:16-05:00",
+      "textHash": "3823bbfa"
+    },
+    "37e1d4c1-86b0-4c6c-b2f0-d5e16e6b3b92": {
+      "status": "done",
+      "by": "New math scene shows 420 / 20,000,000 = 0.0021% (scenesOwners.tsx)",
+      "at": "2026-12-16T11:24:20-05:00",
+      "textHash": "4cf176f1"
+    },
+    "bab4e3d2-d005-494e-b694-8271378132e9": {
+      "status": "done",
+      "by": "New math scene: share bar, one-dot-per-rifle pool, halved pool, and every figure",
+      "at": "2026-12-16T11:24:25-05:00",
+      "textHash": "b478f977"
+    },
+    "0028e782-2a96-46bb-a2c4-2b28f68f641f": {
+      "status": "done",
+      "by": "New England map and state maps play on this line (frames checked)",
+      "at": "2026-12-16T11:24:29-05:00",
+      "textHash": "d35c62d7"
+    },
+    "47981256-acd3-4b2a-a6f2-3916340ba582": {
+      "status": "done",
+      "by": "Grade letters are colored A green to F red, on the map and in the list",
+      "at": "2026-12-16T11:24:33-05:00",
+      "textHash": "fa593040"
+    },
+    "13fb1053-854f-4dfc-ba22-c84b5a1a39a5": {
+      "status": "done",
+      "by": "Import is now Formal.SecondAmendment, on screen and in the Lean files",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "662956c1"
+    },
+    "a0a52f46-a85c-4911-9509-90d2b6747e35": {
+      "status": "done",
+      "by": "Opinions show as large PDF pages on every line checked; Staples page is no longer cut at the left",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "df8fe875"
+    },
+    "b0d03df2-0b1b-4ead-9757-ca22d414ba3b": {
+      "status": "done",
+      "by": "Spliced the good Caetano's from the sentence before; Whisper and phones agree",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "e4b4e443"
+    },
+    "23913ee3-b3e8-475d-b51c-46cc80628403": {
+      "status": "done",
+      "by": "Recorded line aaa426 covers the license, the course, handgun live fire and no stun guns",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "2dec2f7e"
+    },
+    "1d0c37d4-1846-4ba7-8f64-705a82e2a58b": {
+      "status": "done",
+      "by": "Map zooms to D.C. on Congress and the Supreme Court (frames checked)",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "c3579a4b"
+    },
+    "2223d58f-433b-410b-b022-28c7f3a0482f": {
+      "status": "done",
+      "by": "91-tile scorecard is on screen (frames checked)",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "30a5e44d"
+    },
+    "9a630dea-a73a-4a63-9bbe-f150423ca33f": {
+      "status": "done",
+      "by": "registry.chart graphs the counts (frames checked)",
+      "at": "2026-12-16T11:24:39-05:00",
+      "textHash": "04995e22"
+    },
+    "0d23f963-586b-4431-a694-ffa2fbc7d7db": {
+      "status": "done",
+      "by": "Map zooms to Connecticut on this line (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "c75b6e93"
+    },
+    "7e303147-ea16-43df-a66a-f66f142dc5b2": {
+      "status": "done",
+      "by": "New-owner, retailer, date-line and stock facts are listed as spoken (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "f44ece3f"
+    },
+    "864bf2d4-22fc-40b7-a5d0-d2fefa71506b": {
+      "status": "done",
+      "by": "41 legal states green, bans red (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "dafdb34b"
+    },
+    "66d78ff8-a26c-4f6d-b4d5-dd881feb2294": {
+      "status": "done",
+      "by": "trigger.test animation plays on this line (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "1b988bc1"
+    },
+    "6a4fe350-7ad4-448e-b7ba-15f687841e60": {
+      "status": "done",
+      "by": "Forced-reset lane is in the trigger animation (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "75267f65"
+    },
+    "ef6c4bb8-a05a-40cc-a6f6-28563d85a851": {
+      "status": "done",
+      "by": "Cargill page 429 PDF is on screen (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "380c76a2"
+    },
+    "4a6f2e73-51e5-4f65-8375-86ef8c085395": {
+      "status": "done",
+      "by": "Line re-recorded for AR-fifteen (script/new_thoughts/fix_ar15.md, installed)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "d8b9f146"
+    },
+    "d836df45-9330-4a9b-8d04-776857328058": {
+      "status": "done",
+      "by": "Leanings and speaking-time chart is on this line (frames checked)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "da7e26c0"
+    },
+    "4bf1091d-28ba-45b4-9274-393b64260951": {
+      "status": "done",
+      "by": "Main view has the voice ring with portrait, bug chips with icons, and tinted bug sentences",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "1efd5b81"
+    },
+    "ba4f73c3-1d31-4e19-b023-e8172167e6bc": {
+      "status": "done",
+      "by": "Word and bug-sentence highlight both render; dictation reports only real changes, so playback no longer toggles (code checked, not tried with a microphone)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "1ef614c0"
+    },
+    "99129753-d400-484c-a43b-0b9ca0bbaeba": {
+      "status": "done",
+      "by": "Both images are on the Colt revolver line at 6875.63 (scenesEarlyArms.tsx)",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "75245790"
+    },
+    "0c628781-3cfc-4f36-83c8-f468ad4387ef": {
+      "status": "done",
+      "by": "Comment only; recorded line 34c963 uses Thomas's slungshot moment",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "e00f968a"
+    },
+    "note-seed": {
+      "status": "done",
+      "by": "Recorded line 1478fc covers the Kevlar concession and the pivot",
+      "at": "2026-12-16T11:24:40-05:00",
+      "textHash": "d64939cf"
+    },
+    "00e2c96f-171b-4a99-8693-0b41e6c195fc": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"I wrote the Second Amendment in Lean\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "3f1513c2"
+    },
+    "fd95cdc8-52be-4493-9c4a-78e409d43aff": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"rarely fired in defense, that's good news\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "88d281cf"
+    },
+    "1b408c88-e23f-4339-9656-f6511810537d": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"with cancel buried\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "6177ad95"
+    },
+    "095deb41-74cb-473b-9959-b27a9019e25c": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: low ownership \"portrayed as a choice\", \"You ban\", \"Then you cite\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "8c7ff3db"
+    },
+    "39483ccf-4d55-45c2-b112-7292a7425537": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"Let's look at a couple of readings\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "ae70eef6"
+    },
+    "2a4eb8fb-90cd-4f86-9b25-62b8a793ae6f": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: federal dealer checks plus his opinion on printed firearms",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "acc671f9"
+    },
+    "349c1b99-5b17-40c9-9b4f-54f782fd9691": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"we should draw\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "07ccd010"
+    },
+    "6344c016-21c5-4abd-abc0-069fc121faa0": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"we should\" in all seven first-step lines",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "0fec7a82"
+    },
+    "c5d48cb1-b0f8-40f5-86f0-92a9548b2ef4": {
+      "status": "done",
+      "by": "recorded and installed in batch 29, 2026-12-17: \"Mason would know. He enslaved people at Gunston Hall.\"",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "08459ad4"
+    },
+    "e97322f2-2dca-4d31-b1ba-d101dd375439": {
+      "status": "done",
+      "by": "DeShaney page 197 opens when named (frame checked)",
+      "at": "2026-12-17T08:56:38-05:00",
+      "textHash": "9307da44"
+    },
+    "efec90d8-dcb9-41d4-8bbb-310e5c004613": {
+      "status": "done",
+      "by": "Castle Rock page 768 opens when named (frame checked)",
+      "at": "2026-12-17T08:56:39-05:00",
+      "textHash": "b2612438"
+    }
+  }
+}

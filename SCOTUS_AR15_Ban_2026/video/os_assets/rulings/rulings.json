@@ -4330,5 +4330,169 @@
         0.7472564414612521
       ]
     ]
+  },
+  {
+    "id": "deshaney197",
+    "case": "DeShaney v. Winnebago County",
+    "citation": "489 U.S. 189",
+    "opinion_type": "opinion of the Court (Rehnquist, C. J.)",
+    "pin": 197,
+    "pin_note": null,
+    "printed_page": 197,
+    "printed_page_source": "text",
+    "pdf_file": "research/opinions/deshaney_489us189.pdf",
+    "pdf_page": 9,
+    "quote": "As a general matter, then, we conclude that a State's failure to protect an individual against private violence simply does not constitute a violation of the Due Process Clause.",
+    "quote_as_filed": "As a general matter, then, we conclude that a State's failure to protect an individual against private violence simply does not constitute a violation of the Due Process Clause.",
+    "page_image": "rulings/deshaney197_page.png",
+    "crop_image": "rulings/deshaney197_crop.png",
+    "page_size_px": [
+      1318,
+      1983
+    ],
+    "page_size_pts": [
+      431.04,
+      648.96
+    ],
+    "crop_box_page": [
+      0.0,
+      0.08282945019723865,
+      1.0,
+      0.2782713880670611
+    ],
+    "highlights_page": [
+      [
+        0.6379918337045285,
+        0.13958795611439842,
+        0.7832458704528582,
+        0.1548431336291913
+      ],
+      [
+        0.09279881217520415,
+        0.1597741000986193,
+        0.782720861172977,
+        0.17533746301775147
+      ],
+      [
+        0.09047884187082406,
+        0.17949796597633133,
+        0.7828642353377877,
+        0.19490723619329386
+      ],
+      [
+        0.09279881217520415,
+        0.19999229536489152,
+        0.5247262435040831,
+        0.21540156558185405
+      ]
+    ],
+    "highlights_crop": [
+      [
+        0.6379918337045285,
+        0.2904110885093903,
+        0.7832458704528582,
+        0.3684658687733573
+      ],
+      [
+        0.09279881217520415,
+        0.39369569673746785,
+        0.782720861172977,
+        0.4733273412491919
+      ],
+      [
+        0.09047884187082406,
+        0.4946150085939101,
+        0.7828642353377877,
+        0.5734582209817557
+      ],
+      [
+        0.09279881217520415,
+        0.5994764810697448,
+        0.5247262435040831,
+        0.6783196934575904
+      ]
+    ]
+  },
+  {
+    "id": "castle768",
+    "case": "Town of Castle Rock v. Gonzales",
+    "citation": "545 U.S. 748",
+    "opinion_type": "opinion of the Court (Scalia, J.)",
+    "pin": 768,
+    "pin_note": null,
+    "printed_page": 768,
+    "printed_page_source": "text",
+    "pdf_file": "research/opinions/castle_rock_545us748.pdf",
+    "pdf_page": 21,
+    "quote": "We conclude, therefore, that respondent did not, for pur poses of the Due Process Clause, have a property interest in police enforcement of the restraining order against her husband.",
+    "quote_as_filed": "We conclude, therefore, that respondent did not, for purposes of the Due Process Clause, have a property interest in police enforcement of the restraining order against her husband.",
+    "page_image": "rulings/castle768_page.png",
+    "crop_image": "rulings/castle768_crop.png",
+    "page_size_px": [
+      1870,
+      2420
+    ],
+    "page_size_pts": [
+      612.0,
+      792.0
+    ],
+    "crop_box_page": [
+      0.0,
+      0.2723356792929293,
+      1.0,
+      0.44765704797979794
+    ],
+    "highlights_page": [
+      [
+        0.27958292156862746,
+        0.3322453409090909,
+        0.7492736470588235,
+        0.34547724999999996
+      ],
+      [
+        0.26170220261437904,
+        0.3488544318181818,
+        0.749309408496732,
+        0.3620863409090909
+      ],
+      [
+        0.26170220261437904,
+        0.3654635227272727,
+        0.7493451699346405,
+        0.3786954318181818
+      ],
+      [
+        0.26170220261437904,
+        0.38207261363636363,
+        0.3327601797385621,
+        0.39530452272727273
+      ]
+    ],
+    "highlights_crop": [
+      [
+        0.27958292156862746,
+        0.341713403590653,
+        0.7492736470588235,
+        0.4171857158935634
+      ],
+      [
+        0.26170220261437904,
+        0.43644852363614756,
+        0.749309408496732,
+        0.5119208359390582
+      ],
+      [
+        0.26170220261437904,
+        0.5311836436816421,
+        0.7493451699346405,
+        0.6066559559845528
+      ],
+      [
+        0.26170220261437904,
+        0.6259187637271366,
+        0.3327601797385621,
+        0.7013910760300474
+      ]
+    ]
   }
 ]

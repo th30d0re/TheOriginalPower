@@ -236,7 +236,7 @@
     "command": "image.place",
     "params": {
       "parent": 13,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/mcdonald_742.png",
+      "path": "video/os/wireframes/assets/mcdonald_742.png",
       "width": 412,
       "height": 490,
       "name": "MCDONALD OPINION",
@@ -321,7 +321,7 @@
     "command": "image.place",
     "params": {
       "parent": 18,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/caetano_411.png",
+      "path": "video/os/wireframes/assets/caetano_411.png",
       "width": 412,
       "height": 490,
       "name": "CAETANO OPINION",
@@ -406,7 +406,7 @@
     "command": "image.place",
     "params": {
       "parent": 23,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/bruen_29.png",
+      "path": "video/os/wireframes/assets/bruen_29.png",
       "width": 412,
       "height": 490,
       "name": "BRUEN OPINION",
@@ -491,7 +491,7 @@
     "command": "image.place",
     "params": {
       "parent": 28,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/rahimi_680.png",
+      "path": "video/os/wireframes/assets/rahimi_680.png",
       "width": 412,
       "height": 490,
       "name": "RAHIMI OPINION",

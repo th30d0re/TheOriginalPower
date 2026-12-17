@@ -15,6 +15,8 @@ That conclusions follow from definitions. Specifically:
 | `Formal/Circuit.lean` | the node-to-circuit-element mapping, in all five of its readings | `sec:hardware_mapping`, tex 1245 |
 | `Formal/Wage.lean` | `W = ψ_m + jψ_s`, imaginary squaring, solidarity, the phase angle | tex 2883, 2918, 2932 |
 | `Formal/Intersection.lean` | the quaternion model of intersecting axes | tex 15498, 15510 |
+| `Formal/SecondAmendment.lean` | the Second Amendment's text, and what follows from it; imported by `ARBanTests.lean` and `Fallacies.lean` | U.S. Const. amend. II |
+| `Formal/StateViolence.lean` | no level of private violence justifies disarming a targeted group, given Axiom 18.1 and the disarmament loop; shows both premises are needed | Axiom 18.1 (Eq. 18.3), Ch. 19 Divestment-Plus-Disarmament Loop |
 
 ## What this does NOT verify
 

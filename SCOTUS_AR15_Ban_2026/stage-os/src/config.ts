@@ -21,7 +21,7 @@ export function sourceById(id: string): Source | undefined {
 export function workspaceForText(text: string): SceneRule['workspace'] {
   const lower = text.toLocaleLowerCase();
   if (/\bbugs?\b|\bpatch(?:es)?\b|\bexploits?\b|\bbug-\d+\b/.test(lower)) return 'bugs';
-  if (/heller|miller|bruen|rahimi|mcdonald|caetano|ruling|opinion/.test(lower)) return 'rulings';
+  if (/heller|miller|bruen|rahimi|mcdonald|caetano|deshaney|castle rock|ruling|opinion/.test(lower)) return 'rulings';
   if (/proof|lean|theorem|follows/.test(lower)) return 'proofs';
   if (/test|reason|statute|law|ban/.test(lower)) return 'tests';
   return 'tape';

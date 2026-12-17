@@ -197,7 +197,7 @@
     "command": "image.place",
     "params": {
       "parent": 11,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/studio/public/speakers/alito.jpg",
+      "path": "studio/public/speakers/alito.jpg",
       "width": 390,
       "height": 276,
       "name": "ALITO",
@@ -248,7 +248,7 @@
     "command": "image.place",
     "params": {
       "parent": 11,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/studio/public/speakers/prelogar.jpg",
+      "path": "studio/public/speakers/prelogar.jpg",
       "width": 390,
       "height": 276,
       "name": "PRELOGAR",

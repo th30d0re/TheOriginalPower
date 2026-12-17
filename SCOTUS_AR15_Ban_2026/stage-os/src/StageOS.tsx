@@ -30,6 +30,7 @@ import {EarlyArmsScene, earlyArmsStart} from './scenesEarlyArms';
 import {FramersQuotesScene} from './scenesFramers';
 import {PistonScene} from './scenesPiston';
 import {WallsScene} from './scenesWalls';
+import {OwnersScene, ownersPart} from './scenesOwners';
 import type {StageOSProps} from './types';
 import './primitives.css';
 import './styles.css';
@@ -124,6 +125,17 @@ export function StageOS({interjection, ms, words, levels}: StageOSProps) {
       <ManualClock ms={ms} fps={30} interactive>
         <div className="stage-os" data-scene="novotny" data-ms={Math.round(ms)}>
           <NovotnyScene {...sceneProps} enterAt={novotnyAt} />
+        </div>
+      </ManualClock>
+    );
+  }
+
+  const owners = ownersPart(interjection, sceneProps.tokens, resolvedWords, ms);
+  if (owners !== null) {
+    return (
+      <ManualClock ms={ms} fps={30} interactive>
+        <div className="stage-os" data-scene="owners" data-ms={Math.round(ms)}>
+          <OwnersScene {...sceneProps} part={owners} />
         </div>
       </ManualClock>
     );

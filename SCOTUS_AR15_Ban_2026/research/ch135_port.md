@@ -5,7 +5,7 @@ Scope: every argument Emmanuel already made against Massachusetts Chapter 135 (A
 by what carries over to the Supreme Court AR-15 cases. Nothing here was checked on the web. Every
 fact claim is listed in section 4 with its status in the repo.
 
-Paths are relative to the repo root `/Users/emmanuel/Documents/Theory/TheOriginalPower/`.
+Paths are relative to the repo root (`TheOriginalPower/`).
 "MS" means `Paper/The_Original_Power.tex`. "Reply" means
 `Architecting_the_operation/podcasts/chapter135_rebuttal_reply.md`.
 

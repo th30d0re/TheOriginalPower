@@ -11,6 +11,7 @@ type Props = {interjection: Interjection; ms: number; words: WordInterval[]; tok
 const COLORS: Record<string, string> = {Connecticut: '#3fb950', 'New Hampshire': '#e5484d'};
 /** Gun-law fifths, strongest (A) to weakest (F). */
 const GRADES = ['#3fb950', '#9ccc3d', '#e3c744', '#f08c3a', '#e5484d'];
+const gradeColor = (grade: string) => GRADES['ABCDF'.indexOf(grade[0])] ?? '#8aa0b4';
 const FIFTHS = ['#33404d', '#6b5638', '#a3712f', '#d79435', '#ffd27a'];
 
 /** Connecticut beside New Hampshire, then every state by gun homicide, poverty and gun laws. */
@@ -77,7 +78,7 @@ export function StatesScene({ms, words, tokens}: Props) {
                     <Cell id={`states-${s.name}`} key={s.name} revealAt={COLORS[s.name] ? gradesAt : s.at} ms={ms}>
                       <Row columns="330px 190px 1fr 80px" gap={18} align="center">
                         <span className="map-label">{s.name}</span>
-                        <span className="map-label gold">laws {s.grade}</span>
+                        <span className="map-label">laws <span style={{color: gradeColor(s.grade)}}>{s.grade}</span></span>
                         <svg viewBox="0 0 900 40" width="100%" height={40} preserveAspectRatio="none" aria-hidden="true">
                           <rect width={(s.rate! / 2) * 900 * ease((ms - s.at) / 700)} height={40} rx={6} fill={s.color} />
                         </svg>

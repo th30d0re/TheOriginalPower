@@ -2,10 +2,11 @@ import {spawn, type ChildProcess} from 'node:child_process';
 import {mkdir, readFile, rm, writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
 
 const DEFAULT_FERMION =
   process.env.SCRIPTCAST_FERMION ??
-  '/Users/emmanuel/Documents/Theory/TheOriginalPower/.venv-fermion/bin/fermion';
+  fileURLToPath(new URL('../../../.venv-fermion/bin/fermion', import.meta.url));
 
 let child: ChildProcess | null = null;
 let port = 0;

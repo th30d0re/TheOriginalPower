@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import {homedir} from 'node:os';
+import {join} from 'node:path';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {StageOS} from '../src/StageOS';
 import type {Interjection, SoundCue, WordInterval} from '../src/types';
@@ -11,7 +13,7 @@ if (process.env.STAGE_VISUAL_ONLY === '1') {
 
 // Draws every line at many moments, finds what appears on stage, and gives each movement one sound.
 // The sounds come from scriptCast's animation kit. Run with npm run cues, also after new lines are recorded.
-const SFX = '/Users/emmanuel/Dev/Tools/scriptCast/video/public/sfx/';
+const SFX = join(process.env.SCRIPTCAST_ROOT ?? join(homedir(), 'Dev/Tools/scriptCast'), 'video/public/sfx') + '/';
 const STUDIO = '../studio_next/public/';
 const STEP = 300;
 const MIN_GAP = 600;

@@ -1,5 +1,5 @@
 import React, {createContext, useContext} from 'react';
-import {BootIn as KitBootIn} from '/Users/emmanuel/Dev/Tools/scriptCast/video/src/stage/kit/motion/variants/argon/BootIn';
+import {BootIn as KitBootIn} from '@scriptcast-kit/motion/variants/argon/BootIn';
 import {CompactBorder, FitBox, Flicker, QRCode} from '@scriptcast-stage';
 import {QR_SIZE} from './layout';
 import {fitText, MIN_FONT_PX, type FontFamily} from './fit';

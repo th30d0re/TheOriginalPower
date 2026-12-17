@@ -12,7 +12,7 @@ export const PISTON_LINE = 'Justices, the rifle guarding your building is an F N
 // Facts: FN short-stroke piston (research/armory_review.md); Brownells BRN-180 page; PSA JAKL product page
 // (opened 2026-12-05). Feature list: Cook County Code 54-211, as in armoryRules.json.
 const SYSTEMS: {say: string; name: string; kind: Kind; system: string; note: string}[] = [
-  {say: 'short-stroke gas piston', name: 'FN SCAR', kind: 'short', system: 'short-stroke piston', note: 'the Court police rifle'},
+  {say: 'is an F N SCAR', name: 'FN SCAR', kind: 'short', system: 'short-stroke piston', note: 'the Court police rifle'},
   {say: 'direct impingement', name: 'AR-15', kind: 'di', system: 'direct impingement', note: 'gas goes into the bolt carrier'},
   {say: 'Brownells sells', name: 'Brownells BRN-180', kind: 'short', system: 'short-stroke piston', note: 'AR-180 design · any mil-spec lower'},
   {say: 'Palmetto State Armory', name: 'PSA JAKL', kind: 'long', system: 'long-stroke piston', note: 'mil-spec lower + JAKL buffer kit'},
@@ -30,10 +30,12 @@ const GOLD = '#f0a93a';
 const PART = '#8fa3b5';
 const STEEL = '#5d6f80';
 
-/** Side view: muzzle left, receiver right. One cycle every 1.6 s while the card is lit. */
+/** Side view: muzzle left, receiver right. Every shown rifle keeps cycling; the lit one is gold.
+ *  Fast kick back (first 30% of the cycle), slow return to battery (the rest), so the parts never rest. */
 function GasDiagram({kind, ms, lit}: {kind: Kind; ms: number; lit: boolean}) {
-  const t = lit ? (ms % 1600) / 1600 : 0;
-  const kick = t < 0.35 ? Math.sin((t / 0.35) * Math.PI) : 0;
+  const period = lit ? 1600 : 2600;
+  const t = (((ms % period) + period) % period) / period;
+  const kick = t < 0.3 ? Math.sin((t / 0.3) * (Math.PI / 2)) : 1 - (t - 0.3) / 0.7;
   const gas = t < 0.3 ? t / 0.3 : 1;
   const carrierX = 360 + kick * (kind === 'di' ? 18 : 22);
   return (
@@ -96,7 +98,7 @@ export function PistonScene({ms, words, tokens}: Props) {
                         <span>{s.name}</span>
                         <small>{s.system}</small>
                       </div>
-                      <GasDiagram kind={s.kind} ms={ms - s.at} lit={lit} />
+                      <GasDiagram kind={s.kind} ms={ms - s.at + systems.indexOf(s) * 433} lit={lit} />
                       <div className="piston-note">{s.note}</div>
                     </div>
                   </Cell>

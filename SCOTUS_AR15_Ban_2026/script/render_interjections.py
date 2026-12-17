@@ -25,7 +25,7 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 CASE_DIR = SCRIPT_DIR.parent
-BOOK_REPO = Path("/Users/emmanuel/Documents/Theory/TheOriginalPower")
+BOOK_REPO = CASE_DIR.parent
 TRANSCRIPT = SCRIPT_DIR / "KHAYA_v_COOK_COUNTY.md"
 VOICES = SCRIPT_DIR / "voices.yaml"
 OUT_DIR = Path(os.environ["IX_OUT"]) if os.environ.get("IX_OUT") else CASE_DIR / "studio" / "public" / "interjections"

@@ -99,3 +99,14 @@ python3 -I script/render_interjections.py --all   # or use resume script above
 ## Slides with payload
 
 When a slide defines `payload`, the stage shows a summary panel until `@studio-kit/renderPayload` is wired in. Slides without `payload` use the built-in kind-specific renderer.
+## Note tracker
+
+Done marks for notes live in `notes_status.json`, separate from `project.json`, so an open page that saves its project copy cannot erase them. In the chat header, "Notes: N open · M done" counts them; ↑/↓ jump between open notes; "Hide done" hides finished ones. Each note has a Done / Reopen button. A note edited after it was marked opens again.
+
+From the shell (marks go through the running studio, or straight to the file when it is not running):
+
+```bash
+python3 scripts/notes.py list            # open notes only
+python3 scripts/notes.py done <id> "what fixed it"
+python3 scripts/notes.py stats
+```

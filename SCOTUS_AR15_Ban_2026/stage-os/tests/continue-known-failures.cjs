@@ -1,10 +1,7 @@
 // Supplemental run only. The unmodified npm test still reports its original failures.
 const assert = require('node:assert/strict');
-const known = [
-  /^Gas systems · the JAKL line must change within 3s window /,
-  /^Walls · the four-wall test must change within 3s window /,
-  /^Proofs · Bruen and Rahimi must change within 3s window /, // the proof scene holds still for over 3 s (same kind as JAKL and Walls)
-];
+// Empty since 2026-12-15: JAKL, Walls and the proof scene now move in every 3 s window.
+const known = [];
 const observed = [];
 for (const method of ['deepEqual', 'notEqual', 'match', 'ok', 'equal', 'doesNotMatch']) {
   const original = assert[method];

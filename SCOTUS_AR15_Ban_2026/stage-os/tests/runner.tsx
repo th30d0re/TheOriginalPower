@@ -11,6 +11,8 @@ import {gallerySamples} from '../src/gallery';
 import {layoutErrors} from '../src/layout';
 import {Layer} from '../src/primitives';
 import {LEAN_DECKS} from '../src/scenesLean';
+import {caetanoPage, frameRulingViewBox} from '../src/scenes';
+import rulingRows from '../src/rulings.json';
 import {normalizedWords} from '../src/timing';
 import './sources2A.test';
 import './policeScar.test';
@@ -45,7 +47,7 @@ assert.throws(
 );
 
 // 4. Scene selection rules
-const expected = ['stop-tape', 'real-ruling', 'test-reason', 'exploits', 'bug-patch', 'default', 'default', 'default', 'piston', 'walls', 'default', 'proof-lines'];
+const expected = ['stop-tape', 'real-ruling', 'test-reason', 'exploits', 'bug-patch', 'default', 'default', 'default', 'piston', 'walls', 'default', 'proof-lines', 'default'];
 assert.deepEqual(
   gallerySamples.map((sample) => selectScene(sample.interjection).scene),
   expected,
@@ -86,6 +88,22 @@ for (const sample of gallerySamples) {
   }
 }
 
+// 5b. Emmanuel's notes: the denominator math, the PDF pages on the Miller/Staples line, whole passages in frame
+{
+  const owners = gallerySamples.find((s) => s.interjection.id === 'sample-owners')!.interjection;
+  const at = (pct: number) => renderToStaticMarkup(<StageOS interjection={owners} ms={owners.duration * 1000 * pct} words={normalizedWords(owners)} />);
+  assert.match(at(0.2), /6\.5%/, 'the share of all Americans is worked out');
+  assert.match(at(0.98), /99\.9958%/, 'the lawful share of the halved pool is shown');
+  assert.equal((420 / 20e6 * 100).toFixed(4) + (420 / 10e6 * 100).toFixed(4), '0.00210.0042');
+  assert.equal(`${Math.round(20e6 / 420)} ${Math.round(10e6 / 420)} ${(18 / 277 * 100).toFixed(1)}`, '47619 23810 6.5');
+  for (const row of rulingRows.filter((r) => r.highlights_page?.length)) {
+    const [w, h] = row.page_size_px;
+    const [x, , vw] = frameRulingViewBox(w, h, row.highlights_page, row.crop_box_page).viewBox;
+    assert.ok(x <= Math.min(...row.highlights_page.map((r) => r[0])) * w && x + vw >= Math.max(...row.highlights_page.map((r) => r[2])) * w, `${row.id}: the highlighted lines are not cut at the sides`);
+  }
+  assert.equal(caetanoPage("The patch: adopt Justice Alito's Caetano concurrence framework", 'The patch:'), 'caetano417');
+}
+
 // 6. Accuracy & wording checks
 const stopHtml = renderToStaticMarkup(
   <StageOS interjection={gallerySamples[0].interjection} ms={gallerySamples[0].interjection.duration * 1000 * 0.78} />,
@@ -107,8 +125,14 @@ const proofSample = gallerySamples.find((sample) => sample.interjection.id === '
 const proofHtml = renderToStaticMarkup(
   <StageOS interjection={proofSample.interjection} ms={proofSample.interjection.duration * 1000 * 0.55} />,
 );
-assert.match(proofHtml, /reason_does_not_cover_ban/, 'Proof scene names reason_does_not_cover_ban');
-assert.match(proofHtml, /ar15_5rd/, 'Proof scene shows ar15_5rd counterexample');
+// The Bruen and Rahimi line has its own proof (formal/Formal/Bruen.lean), not the AR-15 reason test.
+assert.match(proofHtml, /Bruen\.lean/, 'Proof scene opens Bruen.lean');
+assert.match(proofHtml, /Upheld/, 'Proof scene shows the two-step definition');
+assert.doesNotMatch(proofHtml, /reason_does_not_cover_ban/, 'Bruen line no longer shows the AR-15 reason test');
+assert.match(proofHtml, /class="lean-gutter"/, 'Proof scene marks the row Lean is checking');
+const proofEnd = renderToStaticMarkup(<StageOS interjection={proofSample.interjection} ms={proofSample.interjection.duration * 1000 - 200} />);
+assert.match(proofEnd, /beyond_founding_practice_fails/, 'Proof scene ends on beyond_founding_practice_fails');
+assert.match(proofEnd, />rahimi</, 'Proof scene shows the Rahimi theorem');
 assert.match(proofHtml, /#f2ba54/, 'Proof Lean row includes keyword gold');
 assert.match(proofHtml, /#66d3f4/, 'Proof Lean row includes theorem cyan');
 

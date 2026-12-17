@@ -69,6 +69,8 @@ Completed batches:
    - *Select Militia (`2868.90`):* Opened `research/opinions/heller_554us570.pdf` (rendered p. 598 visually for verbatim quote), Cook County § 54-212(a)(1) (*Khaya* Pet.App. 38a–39a: official-duty police/military exemption), and Conn. Gen. Stat. § 53-202c(b) (`cga.ct.gov`: sworn police/correction officers on duty and off duty, plus military).
 
 ## Open Questions for Emmanuel
+
+> 2026-12-15: all 8 below are closed. Checked against the recorded studio: 1 (1943.74), 2 (Glock-switch turn recorded at 5100.84), 4 (replaced; first sentence kept), 5 (crime lines at 6959.40, all under 80 s), 6 (3814.84), 7 (7943.48), 8 (all five Batch 5 placements recorded). 3: SIG P365 stays out; the recorded line uses the Glock 19.
 1. **0:32:09 (`3a94b97a`):** Turn 6 pushes *Heller* p. 629's handgun comparison after Patterson's brief handgun line—confirm?
 2. **1:24:10 (`488aa6ad`):** Confirm keeping Glock switches omitted (illegal machine guns; `script_source.md` L207 covers `T7`; handgun-ban risk).
 3. **1:38:12 (`39dde3d3`):** Leave SIG P365 omitted (Cloudflare-gated) or provide a local spec PDF?
@@ -106,6 +108,8 @@ Existing spoken turns (outside `script/script_source.md:155`, which `batch_08.md
 - Passed `python3 ../tools/check_antithesis.py script/new_thoughts/batch_11.md` with zero banned constructions (2 plain factual negations in review only).
 
 ### Open Questions for Emmanuel (Batch 11)
+
+> 2026-12-15: #1 closed: the recorded 3964.36 line (0a910d) already says "As a first step toward parity, keep the select-fire boundary clean for rifles" (tone pass). #3 closed: batch_08/09 moved to new_thoughts/archive/. #2 (Lean mentions) and #4 (BUG-02/03 summaries) still need Emmanuel's answer.
 1. **Remaining select-fire turns outside the 24-turn cap:** `script/script_source.md:296` (`3964.36`, statutory bump-stock/FRT boundary), `script/script_source.md:336` / `batch_01.md:46` (`5207.87`, Jackson body-armor / *Staples* bucket), and `batch_03.md:11` ("Keep the select-fire boundary clear under Staples") were left untouched to stay within 24 turns. Keep as-is, or add "as a first step" framing in a follow-up?
 2. **Three non-defining mentions of "Lean":** `script_source.md:115` (`618.07`, "Our Lean proof shows..."), `script_source.md:357` (`5365.41`, "Lean builds a world..."), and `script_source.md:600` (`8195.57`, "checkable in Lean") name Lean without redefining it. Keep as recorded, or swap to "the proof" later?
 3. **Superseding `batch_08.md` and `batch_09.md`:** `batch_11.md` replaces both unrecorded drafts (keeping their verified facts). Record `batch_11.md` in their place; confirm whether to archive or keep `batch_08.md` and `batch_09.md` for reference.
@@ -212,3 +216,27 @@ Existing spoken turns (outside `script/script_source.md:155`, which `batch_08.md
 - 2026-12-14: Post-ban and nj-compliant presets use a pinned and welded brake (`brakePinned`, label "Brake, pinned, welded"), because a removable muzzle device means a threaded barrel, which counts next to the pistol grip under the 1994 and NJ two-feature tests. Emmanuel's choice: most compliant rifles come that way from the gunsmith. `muzzle.brake` is now the FOSSCAD 5.56 brake at true size (9th arg of build_kit.py; GPL v3, credited); `muzzle.brakePinned` adds one weld spot on the wrench flat. Tests cover both. Kits installed, studio embed updated.
 - 2026-12-14: Gallery bug fixed. Sample 4 became the exploits opening, so the gallery had no proof scene. Added sample `sample-proof` (recorded Bruen and Rahimi line, 37.75 s) after the armory sample (armory stays at ?scene=10; armoryScene test now checks index 10). Expected scene list updated; Proof tests read sample-proof and pass. continue-known-failures: removed gallery-list and Proof lines, added `Proofs · Bruen and Rahimi` 3 s windows (9 windows; the proof scene holds still over 3 s, same kind as JAKL and Walls). Supplemental run: 30 known failures, exit 0. Typecheck ok, embed run, cues unchanged. Backups scratchpad/pre_galfix.
 - 2026-12-14: Push: TheOriginalPower main = origin/main, nothing to push. Lead RESULTS.md is live (HTTP 200). SCOTUS_AR15_Ban_2026 (10 GB) is untracked in that public repo; not added.
+- 2026-12-15: Local paths removed from committed files. scriptCast is found by `SCRIPTCAST_ROOT`, else ~/Dev/Tools/scriptCast (vite configs, cues, map scripts); tsconfig paths are relative. Repo paths (three, .venv-fermion, BOOK_REPO) are relative to the file. New alias `@scriptcast-kit` (primitives.tsx BootIn). m4.py reads `AR15_CAD_DIR`. Wireframe JSON image paths are relative to the case folder. Blender text chunks stripped from the 14 variant PNGs (pixels identical). Prelogar portrait confirmed as the DOJ Commons file (public domain); source added to speaker CREDITS; stage speaker folder now has CREDITS.md. Typecheck ok, 30 known failures, embed unchanged, cues unchanged. Backups scratchpad/pre_paths. The first commit (e3194ce) still holds the old paths in history.
+
+## 2026-12-15 — Note tracker, proof view, motion, archive
+- Note tracker: done marks live in studio_next/notes_status.json (not project.json, so an open page cannot erase them). Studio shows "Notes: N open · M done", ↑/↓ to open notes, Hide done, and a Done/Reopen button per note. An edited note opens again (text hash). CLI: `python3 studio_next/scripts/notes.py list` (open only), `done <id> "<what fixed it>"`, `wontfix`, `reopen`, `stats`. Triage: 45 done with evidence (recorded line, fix folder or state entry), 47 open.
+- Proof view: the Bruen/Rahimi line (b4472d1e) now has its own Lean deck from formal/Formal/Bruen.lean (Upheld, Analogue, rahimi, one_analogue_suffices, beyond_founding_practice_fails; compiles, no axioms). It no longer shows the AR-15 reason test. Gallery sample-proof text synced to the recording (40.39 s).
+- Motion: JAKL (rifles keep cycling; SCAR card on "F N SCAR"), Walls (labels come in one by one; tracers cross the walls) and Lean decks (orange checking bar in the gutter). npm test passes with no known failures. Cues changed only for b4472d1e (ticks on the new rows) and c3975fb1 (SCAR click 4.48 s -> 1.95 s).
+- Archive: batch_08.md and batch_09.md moved to new_thoughts/archive/.
+- CAD: lower and magazine wait for Emmanuel's Shapr3D STEP export (file list in the session log).
+
+## Open notes pass, 2026-12-16
+
+- Notes tracker: 79 of 92 done, 13 open. Each mark has a reason (studio_next/scripts/notes.py list).
+- Stage: scenesOwners.tsx (denominator math on line 360dee60), Miller/Staples pages on the BUG-01 patch, Staples page no longer cut at the left, Caetano p. 417 on the concurrence patch, grade letters colored A to F. The stock on bd04d92a is red with NO sign (Emmanuel removed it). New checks in tests/runner.tsx; gallery sample "Owners · the denominator math".
+- Audio: line 0043370e, second "Caetano's" replaced with the good one from the sentence before. Same file length, no timing moved. Whisper and phones.py agree.
+- Draft: batch_29_record.md, 16 sentence swaps in 13 lines. NOT recorded; waiting for Emmanuel.
+- Needs his yes: DeShaney (789 KB) and Castle Rock (418 KB) PDFs from tile.loc.gov, notes e97322f2 and efec90d8.
+- Checks: stage npm test passes; studio tsc passes; studio vitest 159 pass, 1 old failure (layoutLint .du-phrase-toast).
+
+## Batch 29 and the two opinions, 2026-12-17
+
+- 16 sentences recorded and spliced into 13 installed lines (script/fix_29: plan.json, splice.log, check.py, seams.py). Whisper is clean on all takes and joins. Words, peaks, display, cues and bugs.json rebuilt. Line ids did not change.
+- DeShaney p. 197 and Castle Rock p. 768: PDFs in research/opinions, make_rulings.py, sources.json, RULING_NAMES. They open on lines e3c9ff17 and aaa42617.
+- The "I wrote the Second Amendment in Lean" wording is also the scene anchor (scenesLean.tsx, scenesExploits.tsx, tests).
+- Notes: 90 of 92 done. Open: ae262c29 (which side the "state cannot act" line takes) and 75e410fe (spoken line for the "or dangerous" switch).

@@ -2,7 +2,7 @@
 # Dictation API smoke on port 5181 (start Vite there first). Does not use CDP fake mic.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-MIC="${MIC:-/private/tmp/claude-501/-Users-emmanuel-Documents-R-sum-/fc480f29-fa91-4874-a2f5-ae4a7c9a91ea/scratchpad/mic.wav}"
+MIC="${MIC:-${TMPDIR:-/tmp}/mic.wav}"
 TMPWEBM="$(mktemp /tmp/studio-dictate.XXXXXX).webm"
 trap 'rm -f "$TMPWEBM"' EXIT
 curl -sf "http://127.0.0.1:5181/" >/dev/null

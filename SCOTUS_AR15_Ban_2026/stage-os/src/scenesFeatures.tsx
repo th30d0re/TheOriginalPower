@@ -43,6 +43,7 @@ export const FEATURE_SETS: Record<string, Feature[]> = {
   ],
   "Now let's check the two statutes": [
     {say: 'magazine over ten rounds', law: 'Cook County', label: 'takes over 10 rounds', ...MAGAZINE},
+    // Red stock only. Emmanuel removed the 🚫 sign; note 5765d15e is older than that decision.
     {say: 'pistol grip with no stock', law: 'Cook County', label: 'pistol grip, no stock', ...GRIP, also: [{part: 'stock', tone: 'red'}], note: 'this rifle has a stock'},
     {say: 'protruding forward grip', law: 'Cook County', label: 'forward grip', ...FOREGRIP},
     {say: 'telescoping stock', law: 'Cook County', label: 'telescoping stock', ...STOCK},

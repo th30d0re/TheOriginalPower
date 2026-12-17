@@ -21,13 +21,16 @@
     "baseUrl": ".",
     "paths": {
       "@scriptcast-stage": [
-        "/Users/emmanuel/Dev/Tools/scriptCast/video/src/stage/api.ts"
+        "../../../../../Dev/Tools/scriptCast/video/src/stage/api.ts"
+      ],
+      "@scriptcast-kit/*": [
+        "../../../../../Dev/Tools/scriptCast/video/src/stage/kit/*"
       ],
       "three": [
-        "/Users/emmanuel/Documents/Theory/TheOriginalPower/website/node_modules/@types/three"
+        "../../website/node_modules/@types/three"
       ],
       "three/examples/jsm/*": [
-        "/Users/emmanuel/Documents/Theory/TheOriginalPower/website/node_modules/@types/three/examples/jsm/*"
+        "../../website/node_modules/@types/three/examples/jsm/*"
       ]
     },
     "types": [

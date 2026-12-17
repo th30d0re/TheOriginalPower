@@ -196,7 +196,7 @@
     "command": "image.place",
     "params": {
       "parent": 11,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/heller_627_crop.png",
+      "path": "video/os/wireframes/assets/heller_627_crop.png",
       "width": 1040,
       "height": 742,
       "name": "HELLER 627 CROP",

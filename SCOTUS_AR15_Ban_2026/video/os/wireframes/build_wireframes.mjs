@@ -50,7 +50,7 @@ class Doc {
         textAutoResize: resize, textAlign: align, ...props}}, true);
   }
   image(parent, imagePath, width, height, name, mode = 'crop') {
-    return this.add('image.place', {parent, path: path.resolve(imagePath), width, height, name, mode}, true);
+    return this.add('image.place', {parent, path: path.relative(process.cwd(), path.resolve(imagePath)), width, height, name, mode}, true);
   }
   vector(parent, points, stroke = C.cyan, strokeWeight = 4, name = 'WAVEFORM') {
     return this.add('node.create', {type: 'vector', parent, name, points,

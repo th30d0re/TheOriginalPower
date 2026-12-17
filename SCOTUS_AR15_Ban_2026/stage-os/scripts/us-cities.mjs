@@ -1,7 +1,9 @@
 // The city picker in the studio's Maps app: node scripts/us-cities.mjs (same shapes and projection as us-map.mjs)
 import fs from 'node:fs';
 import {createRequire} from 'node:module';
-const need = createRequire('/Users/emmanuel/Dev/Tools/scriptCast/package.json');
+import {homedir} from 'node:os';
+import {join} from 'node:path';
+const need = createRequire(join(process.env.SCRIPTCAST_ROOT ?? join(homedir(), 'Dev/Tools/scriptCast'), 'package.json'));
 const {geoEqualEarth, geoPath} = need('d3-geo');
 const topojson = need('topojson-client');
 const us = JSON.parse(fs.readFileSync('scripts/data/counties-10m.json'));

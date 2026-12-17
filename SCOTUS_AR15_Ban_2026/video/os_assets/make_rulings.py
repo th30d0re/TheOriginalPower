@@ -43,6 +43,9 @@ PDFS = {
     "cargill": "research/opinions/cargill_602us406.pdf",
     # 1803 Cranch scan with OCR text layer (long s read as f), from Paper/research/ia_scotus_pdfs.
     "marbury": "research/opinions/marbury_5us137.pdf",
+    # U.S. Reports scans from the Library of Congress (tile.loc.gov), downloaded 2026-12-17.
+    "deshaney": "research/opinions/deshaney_489us189.pdf",
+    "castle": "research/opinions/castle_rock_545us748.pdf",
 }
 
 OTC = "opinion of the Court"
@@ -256,6 +259,14 @@ QUOTES = [
          opinion_type="statement respecting denial of certiorari (Kavanaugh, J.)",
          quote="The Court\u2019s later Second Amendment decisions in Bruen and Rahimi did not disturb the "
                "historically based \u201ccommon use\u201d test with respect to the possession of particular weapons."),
+    dict(id="deshaney197", case="DeShaney v. Winnebago County", citation="489 U.S. 189",
+         pdf="deshaney", pins=[197], opinion_type=OTC + " (Rehnquist, C. J.)",
+         quote="As a general matter, then, we conclude that a State's failure to protect an individual against "
+               "private violence simply does not constitute a violation of the Due Process Clause."),
+    dict(id="castle768", case="Town of Castle Rock v. Gonzales", citation="545 U.S. 748",
+         pdf="castle", pins=[768], opinion_type=OTC + " (Scalia, J.)",
+         quote="We conclude, therefore, that respondent did not, for purposes of the Due Process Clause, have a "
+               "property interest in police enforcement of the restraining order against her husband."),
     dict(id="cargill415", case="Garland v. Cargill", citation="602 U.S. 406",
          pdf="cargill", pins=[415], opinion_type=OTC + " (Thomas, J.)",
          quote="With or without a bump stock, a shooter must release and reset the trigger between every shot."),

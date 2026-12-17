@@ -2155,3 +2155,19 @@ html[data-font='dyslexic'] .word-span.word-active::before {
     letter-spacing: 0.04em;
   }
 }
+
+/* Note tracker: done notes fade, edited notes show a warning edge. */
+.gc-note-tracker {
+  gap: 0.35rem;
+  font-size: 11px;
+  color: var(--amber);
+}
+.gc-note-tracker .gc-note-count { margin-right: auto; }
+.pin-note.is-done {
+  opacity: 0.45;
+  border-left-color: var(--muted, #a8977c);
+  background: transparent;
+}
+.pin-note.is-done .marker-label { text-decoration: line-through; }
+.pin-note.is-changed { border-left-color: var(--red, #e05252); }
+.pin-note .note-done-btn[aria-pressed='false'] { border-color: var(--amber); }

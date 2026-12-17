@@ -181,7 +181,7 @@
     "command": "image.place",
     "params": {
       "parent": 10,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/miller_178.png",
+      "path": "video/os/wireframes/assets/miller_178.png",
       "width": 570,
       "height": 700,
       "name": "MILLER 178",
@@ -246,7 +246,7 @@
     "command": "image.place",
     "params": {
       "parent": 14,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/video/os/wireframes/assets/staples_603.png",
+      "path": "video/os/wireframes/assets/staples_603.png",
       "width": 570,
       "height": 700,
       "name": "STAPLES 603",

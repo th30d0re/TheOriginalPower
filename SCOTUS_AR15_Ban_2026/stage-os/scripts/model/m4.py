@@ -2,7 +2,7 @@
 import sys; sys.path.insert(0,'.')
 from swx import streams; from swmesh import faces,tris
 import numpy as np, os, pickle, xml.etree.ElementTree as ET
-D='/Users/emmanuel/GFiles/AR/AR15 Complete/'
+D=os.environ.get('AR15_CAD_DIR', os.path.expanduser('~/GFiles/AR/AR15 Complete'))+'/'
 G={'lower':['AR-15A3 LOWER','TRIGGER GUARD','TRIGGER','MAG RELEASE BUTTON','SLIDE RELEASE','SAFETY SWITCH','REAR PIVOT PIN','FRONT PIVOT PIN'],
 'upper':['M4-upper receiver','AR15-foward assist','AR15-charging handle','AR15-charge handle latch','AR15-eject port cover'],
 'barrel':['M4-barrel','AR15-barrel nut','AR15-front sight','AR15-front sight post','AR15-sling swivel','FRONT STOCK RELEASE'],

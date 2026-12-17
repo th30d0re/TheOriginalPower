@@ -32,13 +32,13 @@ const leanLine = {
   id: 'ix-lean-still',
   duration: 28,
   text:
-    'We wrote the Second Amendment in Lean, a proof assistant that checks logic the way a compiler checks code. In the code, the people, Arms, and infringed each become a name, and no valid law may infringe the right. Lean then proves the first consequence: a law that infringes is void. Let\'s look at the militia clause. The sentence itself says the militia is necessary. Whether you read it as a reason or a condition, the command comes out the same. A militia-only reading is a weaker, different rule. Lean cannot prove a constitution is wise, and the text leaves infringed undefined. Your opinions, Justices, fill it in. Downstream, our proofs about the right import this sentence.',
+    'I wrote the Second Amendment in Lean, a proof assistant that checks logic the way a compiler checks code. In the code, the people, Arms, and infringed each become a name, and no valid law may infringe the right. Lean then proves the first consequence: a law that infringes is void. Let\'s look at the militia clause. The sentence itself says the militia is necessary. Whether you read it as a reason or a condition, the command comes out the same. A militia-only reading is a weaker, different rule. Lean cannot prove a constitution is wise, and the text leaves infringed undefined. Your opinions, Justices, fill it in. Downstream, our proofs about the right import this sentence.',
 };
 
 assert.equal(selectScene(amendment).scene, 'amendment-diagram', 'specification line selects amendment diagram');
 assert.equal(selectScene(cruikshank).scene, 'cruikshank-logan', 'Sauer history line selects Cruikshank/Logan cards');
 assert.ok(!LEAN_DECKS.some((d) => d.match.includes("Let's start with the specification")), 'Lean no longer owns the specification line');
-assert.ok(LEAN_DECKS.some((d) => d.match.includes('We wrote the Second Amendment in Lean')), 'Lean still owns the Lean line');
+assert.ok(LEAN_DECKS.some((d) => d.match.includes('I wrote the Second Amendment in Lean')), 'Lean still owns the Lean line');
 
 const amdWords = normalizedWords(amendment);
 const amdEarly = renderToStaticMarkup(<StageOS interjection={amendment} ms={1500} words={amdWords} />);
@@ -58,7 +58,7 @@ assert.doesNotMatch(amdLate, /meme|shall not be questioned|Reed|Kellogg/i, 'no m
 assert.notEqual(amdEarly.replace(/data-ms="\d+"/, ''), amdMid.replace(/data-ms="\d+"/, ''), 'diagram changes as narration advances');
 
 const leanHtml = renderToStaticMarkup(<StageOS interjection={leanLine} ms={8000} words={normalizedWords(leanLine)} />);
-assert.match(leanHtml, /data-scene="lean"/, 'Lean scene still owns We wrote the Second Amendment in Lean');
+assert.match(leanHtml, /data-scene="lean"/, 'Lean scene still owns I wrote the Second Amendment in Lean');
 
 const cruikWords = normalizedWords(cruikshank);
 const beforeCruik = renderToStaticMarkup(<StageOS interjection={cruikshank} ms={2000} words={cruikWords} />);

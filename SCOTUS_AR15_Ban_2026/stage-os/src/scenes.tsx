@@ -1015,6 +1015,25 @@ export function BugPatchScene(props: SceneProps) {
           </Column>
         </Window>
 
+        {staplesLine && [
+          {id: 'miller178', title: 'miller_307us174.pdf', from: millerAt, to: staplesAt},
+          {id: 'staples603', title: 'staples_511us600.pdf', from: staplesAt, to: lawfulAt},
+          {id: 'staples611_b', title: 'staples_511us600.pdf', from: lawfulAt, to: Infinity},
+        ].filter((p) => props.ms >= p.from && props.ms < p.to).map((p) => {
+          const page = rulings.find((r) => r.id === p.id)!;
+          const [width, height] = page.page_size_px;
+          const framed = frameRulingViewBox(width, height, page.highlights_page, page.crop_box_page);
+          return (
+            <Window key={p.id} slot="stack-front" title={p.title} enterAt={p.from} enterMode="snap" active>
+              <Cell id={'bug-page-' + p.id} grow align="center" justify="center" className="ruling-focus-page">
+                <RulingPage src={publicAsset(page.page_image)} alt={p.title + ', official U.S. Reports page'} pageWidth={width} pageHeight={height}
+                  viewBox={framed.viewBox} scrollTag={`${p.id}:${framed.scrollTag}`} ms={props.ms}
+                  bands={[{rects: page.highlights_page, at: p.from + 550, fill: 'rgba(232, 173, 66, 0.36)', staggerMs: 130, sweepMs: 240}]} />
+              </Cell>
+            </Window>
+          );
+        })}
+
         {!staplesLine && <Window slot="stack-front" title="patch.diff" enterAt={pStart} enterMode="snap" active={patchOpen}>
           <Column gap={20} grow justify="space-between">
             <Column gap={18}>
@@ -1194,7 +1213,7 @@ export function DefaultScene(props: SceneProps) {
         eyebrow: 'LIVE TRANSCRIPT · NO. 25-238',
         title: dock
           ? pageFocus
-            ? `${dock.term} · U.S. Reports`
+            ? `${dock.term === 'Castle' ? 'Castle Rock' : dock.term} · U.S. Reports`
             : `${dock.term} · Precedent Dock`
           : 'Khaya v. Cook County',
         detail: dock?.subtitle ?? `Active workspace · ${workspace}`,
@@ -1304,7 +1323,7 @@ export function DefaultScene(props: SceneProps) {
   );
 }
 
-const RULING_NAMES = ['Heller', 'Miller', 'Bruen', 'Rahimi', 'McDonald', 'Caetano', 'Staples', 'Cargill', 'Marbury'];
+const RULING_NAMES = ['Heller', 'Miller', 'Bruen', 'Rahimi', 'McDonald', 'Caetano', 'Staples', 'Cargill', 'Marbury', 'DeShaney', 'Castle'];
 
 /** The ruling he is talking about now. It opens with the sentence that names it. */
 export function rulingAt(tokens: string[], words: [number, number][], ms: number) {
@@ -1343,6 +1362,8 @@ const RULING_PDF_TITLE: Record<string, string> = {
   Rahimi: 'rahimi_602us680.pdf',
   Cargill: 'cargill_602us406.pdf',
   Marbury: 'marbury_5us137.pdf',
+  DeShaney: 'deshaney_489us189.pdf',
+  Castle: 'castle_rock_545us748.pdf',
 };
 
 /** left-wide body is ~1100×540 after chrome; keep opinion lines ≥26px on the 1920×1080 stage. */
@@ -1367,8 +1388,9 @@ export function frameRulingViewBox(
   let x0 = Math.max(0, Math.min(...hls.map((r) => r[0])) - 0.035);
   let x1 = Math.min(1, Math.max(...hls.map((r) => r[2])) + 0.035);
   if (x1 - x0 > 0.62) {
-    x0 = Math.max(x0, PAGE_VIEW.cropX);
-    x1 = Math.min(x1, PAGE_VIEW.cropX + PAGE_VIEW.cropW);
+    // PAGE_VIEW was measured on a Heller page. Other scans have wider text, so never cut the passage itself.
+    x0 = Math.max(x0, Math.min(PAGE_VIEW.cropX, Math.min(...hls.map((r) => r[0])) - 0.02));
+    x1 = Math.min(x1, Math.max(PAGE_VIEW.cropX + PAGE_VIEW.cropW, Math.max(...hls.map((r) => r[2])) + 0.02));
   }
 
   let y0 = Math.max(0, Math.min(...hls.map((r) => r[1])) - 0.04);
@@ -1468,7 +1490,9 @@ function inferDock(text: string, spoken = '', sentenceText = '', heard = '') {
 }
 
 /** Caetano has a per curiam and a two-justice concurrence. Show the page the sentence is about. */
-export function caetanoPage(_sentenceText: string, heard: string): string {
+export function caetanoPage(sentenceText: string, heard: string): string {
+  // "Adopt Justice Alito's Caetano concurrence": the page is the concurrence from the first word.
+  if (/Alito's (?:\S+ )?Caetano (?:concurrence|framework)/i.test(sentenceText)) return 'caetano417';
   if (/two-hundred-thousand|200,000/i.test(heard)) return 'caetano420c';
   // Time the page cut to the spoken cue inside the line (411 → 417).
   if (/concurrence|conjunctive/i.test(heard)) return 'caetano417';

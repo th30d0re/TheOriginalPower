@@ -29,7 +29,7 @@ const IMPORT: LeanRow = {say: '', code: 'import Formal.SecondAmendment', text: '
 
 export const LEAN_DECKS: LeanDeck[] = [
   {
-    match: 'We wrote the Second Amendment in Lean',
+    match: 'I wrote the Second Amendment in Lean',
     file: 'SecondAmendment.lean',
     rows: [
       {say: '', code: 'def SecondAmendment (w : World) : Prop :=', text: 'The sentence, as code.'},
@@ -108,9 +108,23 @@ export const LEAN_DECKS: LeanDeck[] = [
       {say: "Washington's twenty twenty-three", plain: 'RCW 9.41.390(2)(d)', text: 'Expired July 2023. Still there.'},
     ],
   },
+  {
+    // The Bruen and Rahimi line. Its own proof, so the screen matches the words (it showed the AR-15 reason test before).
+    match: 'Bruen in twenty twenty-two ended balancing',
+    file: 'Bruen.lean',
+    sources: ['bruen17', 'rahimi691'],
+    rows: [
+      {say: '', code: 'def Upheld (covers : Bool) (past : List Law)', text: "Bruen's two steps."},
+      {say: 'Plain text creates presumptive protection', code: '  covers = false ∨ ∃ h ∈ past, Analogue h law', text: 'Step 1: text. Step 2: history.'},
+      {say: 'two metrics', code: '  law.how ≤ old.how ∧ law.why = old.why', text: 'How it burdens. Why it exists.'},
+      {say: 'Rahimi in twenty twenty-four', code: 'theorem rahimi (surety order : Law)', text: 'Rahimi: surety laws match.'},
+      {say: 'never trapped in amber', code: 'theorem one_analogue_suffices', text: 'One match is enough.'},
+      {say: 'still fail when they burden', code: 'theorem beyond_founding_practice_fails', text: 'Heavier burden: it fails.'},
+    ],
+  },
 ];
 
-/** Where each symbol is first explained. The decks come first. The reason-test proof (ProofScene) is off stage: no Lean before "We wrote the Second Amendment in Lean". */
+/** Where each symbol is first explained. The decks come first. The reason-test proof (ProofScene) is off stage: no Lean before "I wrote the Second Amendment in Lean". */
 export const LEAN_KEYS = firstUses([
   ...LEAN_DECKS.map((d) => ({key: d.match, lines: d.rows.map((r) => r.code ?? '')})),
   {key: 'proof', lines: proofLines.map(([code]) => code)},
@@ -134,6 +148,14 @@ export function LeanScene({deck, ms, words, tokens}: Props) {
   const rows = deck.rows.map((r) => ({...r, at: r.say ? phraseAt(tokens, words, r.say) : start + 500 + 1600 * opening++}));
   const current = rows.reduce((best, r, i) => (ms >= r.at && (best < 0 || r.at >= rows[best].at) ? i : best), -1);
   const done = rows.every((r) => ms >= r.at);
+  // Lean's editor marks the line it is checking with an orange bar in the gutter. Ours fills until the next row starts.
+  const nextAt = (i: number) => rows.slice(i + 1).reduce((min, r) => Math.min(min, r.at), Infinity);
+  const endMs = Math.max(...rows.map((r) => (Number.isFinite(r.at) ? r.at : 0)), 0) + 4000;
+  const checking = (i: number) => {
+    const from = rows[i].at;
+    const to = Number.isFinite(nextAt(i)) ? nextAt(i) : endMs;
+    return i === current && ms < to ? Math.max(0, Math.min(1, (ms - from) / Math.max(1, to - from))) : null;
+  };
   const legend = keyAt(LEAN_KEYS.get(deck.match), current);
   const columns = deck.textFirst ? '700px 84px 1fr' : '920px 84px 1fr';
   const size = (text: string, mono: boolean, maxWidth: number) =>
@@ -162,6 +184,11 @@ export function LeanScene({deck, ms, words, tokens}: Props) {
               const lean = (
                 <Cell id={`lean-code-${i}`} key="code" revealAt={r.at} revealMode="wipe" fadeDuration={600} ms={ms}>
                   <div className={'proof-code' + tone} style={{fontSize: size(code, true, deck.textFirst ? 770 : 860), lineHeight: 1.15}}>
+                    {checking(i) !== null && (
+                      <span className="lean-gutter" aria-hidden data-progress={Math.round((checking(i) ?? 0) * 100)}>
+                        <i style={{height: `${((checking(i) ?? 0) * 100).toFixed(1)}%`}} />
+                      </span>
+                    )}
                     <ColoredSpansView spans={r.code ? leanSpans(code) : [{text: code, role: 'default'}]} />
                   </div>
                 </Cell>

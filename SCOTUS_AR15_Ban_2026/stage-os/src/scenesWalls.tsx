@@ -44,6 +44,9 @@ const ROW_H = 40;
 
 function WallChart({ms, cue, wallsAt}: {ms: number; cue: Record<Group, number>; wallsAt: number}) {
   const top = 46;
+  // The ten loads come in one by one while he sets up the test, then the walls go up.
+  const introEnd = Number.isFinite(wallsAt) ? Math.max(1500, wallsAt - 300) : 6000;
+  const labelAt = (i: number) => 400 + (i * (introEnd - 400)) / LOADS.length;
   const h = top + LOADS.length * ROW_H + 44;
   const wallsOn = ease((ms - wallsAt + 150) / 520);
   return (
@@ -78,7 +81,7 @@ function WallChart({ms, cue, wallsAt}: {ms: number; cue: Record<Group, number>; 
         return (
           <g key={load.label}>
             {sep && <line x1={0} x2={1100} y1={y - ROW_H / 2} y2={y - ROW_H / 2} stroke="#6b7a88" strokeDasharray="6 6" />}
-            <text x={LABEL_W} y={y + 7} textAnchor="end" fontSize={20} fill={p > 0 ? '#f1e6d2' : '#8b98a3'} fontFamily="IBM Plex Mono, monospace">
+            <text x={LABEL_W} y={y + 7} textAnchor="end" fontSize={20} fill={p > 0 ? '#f1e6d2' : '#8b98a3'} opacity={ease((ms - labelAt(i)) / 360)} fontFamily="IBM Plex Mono, monospace">
               {load.label}
             </text>
             {p > 0 && (
@@ -86,6 +89,13 @@ function WallChart({ms, cue, wallsAt}: {ms: number; cue: Record<Group, number>; 
                 <line x1={LABEL_W + 20} x2={x2} y1={y} y2={y} stroke={color} strokeWidth={5} strokeLinecap="round" />
                 {p >= 1 && !load.exited && <circle cx={WALL_X[3]} cy={y} r={9} fill={PART} stroke="#0f1b26" strokeWidth={2} />}
                 {p >= 1 && load.exited && <path d={`M${EXIT_X - 14} ${y - 10} L${EXIT_X + 4} ${y} L${EXIT_X - 14} ${y + 10} Z`} fill={RED} />}
+                {p >= 1 && (() => {
+                  // Tracer: a round keeps crossing the walls on its row, out through the last wall when it exited.
+                  const loop = 2400;
+                  const u = (((ms - cue[load.group] - 1100 + i * 170) % loop) + loop) % loop / loop;
+                  const tx = LABEL_W + 20 + (end - LABEL_W - 20) * u;
+                  return <circle cx={tx} cy={y} r={5} fill={load.exited ? '#ffd1d4' : '#d9e3ec'} opacity={0.9 - 0.5 * u} />;
+                })()}
               </>
             )}
           </g>

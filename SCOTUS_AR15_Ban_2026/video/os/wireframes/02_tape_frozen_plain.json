@@ -188,7 +188,7 @@
     "command": "image.place",
     "params": {
       "parent": 8,
-      "path": "/Users/emmanuel/Documents/Theory/TheOriginalPower/SCOTUS_AR15_Ban_2026/studio/public/speakers/prelogar.jpg",
+      "path": "studio/public/speakers/prelogar.jpg",
       "width": 570,
       "height": 360,
       "name": "PRELOGAR",

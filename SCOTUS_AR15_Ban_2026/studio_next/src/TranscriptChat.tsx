@@ -14,6 +14,8 @@ import {type PhraseRange} from './flaggedPhrases';
 import {BubbleText} from './bubbleText';
 import {type EditTimeline, editToSource, sourceToEdit} from './edit';
 import {type FcClaim} from './fcClaims';
+import {noteState, openCount} from './noteStatus';
+import {useNoteStatus} from './useNoteStatus';
 import {activeFocusVisible, findActiveChatMessage, scrollMessageIntoChat, selectingInChat} from './chatFollowScroll';
 
 async function centerInScroller(el: HTMLElement) {
@@ -519,6 +521,10 @@ export function TranscriptChat(props: Props) {
   const lastFollowIndex = useRef(activeTurnIndex);
   const [search, setSearch] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
+  const {status: noteStatus, setMark} = useNoteStatus();
+  const [hideDone, setHideDone] = useState(() => localStorage.getItem('argument-studio:hide-done-notes') === '1');
+  const [openAt, setOpenAt] = useState(0);
+  const notesOpen = openCount(project.notes, noteStatus);
   const [searchAt, setSearchAt] = useState(0);
   const [expanded, setExpanded] = useState<Set<number>>(new Set());
   const [filterSpeaker, setFilterSpeaker] = useState<string | null>(null);
@@ -696,11 +702,34 @@ export function TranscriptChat(props: Props) {
 
   const inlineNotes = useMemo(
     () => [
-      ...project.notes.map((n) => ({id: n.id, time: n.time, label: n.text, note: n as Note | null})),
-      ...project.slides.map((s) => ({id: s.id, time: s.in, label: s.title, note: null})),
+      ...project.notes
+        .map((n) => ({id: n.id, time: n.time, label: n.text, note: n as Note | null, ns: noteState(n, noteStatus)}))
+        .filter((n) => !(hideDone && n.ns.state !== 'open')),
+      ...project.slides.map((s) => ({id: s.id, time: s.in, label: s.title, note: null, ns: null})),
     ],
-    [project.notes, project.slides],
+    [project.notes, project.slides, noteStatus, hideDone],
   );
+
+  const openNoteIds = useMemo(
+    () => [...project.notes].sort((a, b) => a.time - b.time).filter((n) => noteState(n, noteStatus).state === 'open').map((n) => n.id),
+    [project.notes, noteStatus],
+  );
+  const stepOpenNote = (dir: number) => {
+    if (!openNoteIds.length) return;
+    const next = (openAt + dir + openNoteIds.length) % openNoteIds.length;
+    setOpenAt(next);
+    const el = chatRef.current?.querySelector<HTMLElement>(`[data-note-id="${openNoteIds[next]}"]`);
+    if (el) {
+      detachFollow();
+      void centerInScroller(el);
+    }
+  };
+  const toggleHideDone = () => {
+    setHideDone((h) => {
+      localStorage.setItem('argument-studio:hide-done-notes', h ? '0' : '1');
+      return !h;
+    });
+  };
 
   const jumpNow = () => {
     setFollow(true);
@@ -738,6 +767,22 @@ export function TranscriptChat(props: Props) {
             ⌕
           </button>
         </div>
+        {project.notes.length > 0 && (
+          <div className="gc-head-line gc-note-tracker" aria-label="Note tracker">
+            <span className="gc-note-count">
+              Notes: <b>{notesOpen}</b> open · {project.notes.length - notesOpen} done
+            </span>
+            <button type="button" className="os-btn icon-only" aria-label="Previous open note" onClick={() => stepOpenNote(-1)} disabled={!notesOpen}>
+              ↑
+            </button>
+            <button type="button" className="os-btn icon-only" aria-label="Next open note" onClick={() => stepOpenNote(1)} disabled={!notesOpen}>
+              ↓
+            </button>
+            <button type="button" className={`os-btn${hideDone ? ' active' : ''}`} aria-pressed={hideDone} onClick={toggleHideDone}>
+              {hideDone ? 'Show done' : 'Hide done'}
+            </button>
+          </div>
+        )}
         {searchOpen && (
           <div className="gc-search-drawer">
             <input
@@ -830,7 +875,12 @@ export function TranscriptChat(props: Props) {
                   inlineNotes
                     .filter((n) => turnIndex(turns, n.time) === row.index)
                     .map((n) => (
-                      <div className="inline-note pin-note" key={n.id}>
+                      <div
+                        className={`inline-note pin-note${n.ns && n.ns.state !== 'open' ? ' is-done' : ''}${n.ns?.changed ? ' is-changed' : ''}`}
+                        key={n.id}
+                        data-note-id={n.note ? n.id : undefined}
+                        title={n.ns?.mark ? `${n.ns.changed ? 'Changed after it was marked. ' : ''}${n.ns.mark.status === 'wontfix' ? 'Will not fix' : 'Done'}: ${n.ns.mark.by}` : undefined}
+                      >
                         <span className="pin-glyph" aria-hidden>
                           ●
                         </span>
@@ -843,6 +893,17 @@ export function TranscriptChat(props: Props) {
                         </button>
                         {n.note && (
                           <>
+                            <button
+                              type="button"
+                              className="os-btn note-done-btn"
+                              aria-pressed={n.ns?.state !== 'open'}
+                              onClick={() => {
+                                const note = n.note!;
+                                void setMark(note, n.ns?.state === 'open' ? {status: 'done', by: 'Marked done in the studio'} : null);
+                              }}
+                            >
+                              {n.ns?.state === 'open' ? (n.ns.changed ? 'Changed · Done?' : 'Done') : 'Reopen'}
+                            </button>
                             <button
                               type="button"
                               className="os-btn"
