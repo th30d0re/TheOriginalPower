@@ -122,6 +122,8 @@ theorem p5_separate_comparators_do_not_supply_combination :
 
 ### P6 — Sliding from a protection against bans into immunity from state action
 
+> Emmanuel's decision, 2026-12-17: the video no longer lists this as an error. It takes Patterson's yes as right about bans. The point below stays true: a rule against bans leaves other laws possible, and the line says so.
+
 - **Speaker:** MR. PATTERSON.
 - **Timestamp:** 0:34:00, answering Kagan at 0:32:53.
 - **Quote:** “Yes, because if the American people continue to own them in large numbers and they continue to be widely legal across the country”

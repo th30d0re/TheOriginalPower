@@ -240,3 +240,5 @@ Existing spoken turns (outside `script/script_source.md:155`, which `batch_08.md
 - DeShaney p. 197 and Castle Rock p. 768: PDFs in research/opinions, make_rulings.py, sources.json, RULING_NAMES. They open on lines e3c9ff17 and aaa42617.
 - The "I wrote the Second Amendment in Lean" wording is also the scene anchor (scenesLean.tsx, scenesExploits.tsx, tests).
 - Notes: 90 of 92 done. Open: ae262c29 (which side the "state cannot act" line takes) and 75e410fe (spoken line for the "or dangerous" switch).
+- 2026-12-17: batch_30_record.md drafted (state cannot act, or-dangerous switch, I wrote, audit count). NOT recorded; waiting for Emmanuel.
+- 2026-12-17: Batch 30 recorded and installed (script/fix_30). New line 751ce4f3fb506e1b at 1393.76 (154 lines now). ced8bd6d, bfc0101d and 8b8183a4 respliced. The splice cut "First," from bfc0101d; repair_first.py put it back. Run neighbours.py after every splice: seams.py does not check the words beside a join. Notes 92 of 92 done. Not committed.

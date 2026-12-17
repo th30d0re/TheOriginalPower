@@ -540,6 +540,18 @@
       "by": "Castle Rock page 768 opens when named (frame checked)",
       "at": "2026-12-17T08:56:39-05:00",
       "textHash": "b2612438"
+    },
+    "ae262c29-e4ff-45eb-b2d3-dfd33f029147": {
+      "status": "done",
+      "by": "Line ced8bd6d now takes his side: even then, the state cannot ban them; the state wields the most violence. Audit line bfc0101d lists 5 issues, not 6 (batch 30).",
+      "at": "2026-12-17T12:54:31-05:00",
+      "textHash": "f27f3310"
+    },
+    "75e410fe-7db3-4dfb-84fe-a551e56af84b": {
+      "status": "done",
+      "by": "New spoken line 751ce4f3 at 23:13 states the switch, with no claim about her reason (batch 30).",
+      "at": "2026-12-17T12:54:31-05:00",
+      "textHash": "5f1b5569"
     }
   }
 }
