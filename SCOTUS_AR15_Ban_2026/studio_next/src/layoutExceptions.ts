@@ -5,6 +5,7 @@ export type LayoutException = {pattern: RegExp; reason: string};
 export const LAYOUT_EXCEPTIONS: LayoutException[] = [
   {pattern: /^body::before$/, reason: 'Viewport minimum-width guard'},
   {pattern: /\.toast\b/, reason: 'Transient status toast (global popover)'},
+  {pattern: /\.du-phrase-toast\b/, reason: 'Dangerous-and-unusual phrase toast over the player'},
   {pattern: /^\.error\b/, reason: 'Error banner (global popover)'},
   {pattern: /\.modal-backdrop\b/, reason: 'Window manager modal scrim'},
   {pattern: /\.window-desktop\b/, reason: 'Window manager stack host'},
