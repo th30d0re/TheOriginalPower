@@ -77,6 +77,8 @@ test('every line has a screen form; cardinals are digits; ordinals stay words ex
     for (const [k, tok] of row.entries()) {
       // The law's name, not a count.
       if (tok === 'One' && row.slice(k + 1, k + 4).join(' ').startsWith('Big Beautiful Bill')) continue;
+      // A pronoun, not a count: "some who want one", "harms no one". The same list as FIXED in screen_text.py.
+      if (/^one\W*$/.test(tok) && /^(want|this|every|buys|uses|no|own|afford|single)$/i.test(row[k - 1] ?? '')) continue;
       if (!tok || tok === 'Five-Seven') continue;
       const bare = tok.replace(/^[^\p{L}\p{N}.]+|[^\p{L}\p{N}]+$/gu, '');
       if (!bare || bare === 'Five-Seven') continue;
@@ -86,6 +88,7 @@ test('every line has a screen form; cardinals are digits; ordinals stay words ex
 
   const joined = Object.values(all).map((row) => row.filter(Boolean).join(' ')).join('\n');
   expect(joined).toMatch(/day-1/);
+  expect(joined).toMatch(/some who want one\./);
   expect(joined).toMatch(/step-2/);
   expect(joined).toMatch(/\.22 LR/);
   expect(joined).toMatch(/5\.56/);

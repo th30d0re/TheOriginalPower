@@ -24,13 +24,13 @@ export function BugFooterCard({bugs}: {bugs: StageBug[]}) {
   return (
     <div className={`source-slot source-meta-card bug-footer bugs-${bugs.length}`} data-source-id="context-meta">
       <div className="source-meta-eyebrow">{bugs.length === 1 ? `OPEN BUG · ${bugs[0].id}` : `${bugs.length} OPEN BUGS`}</div>
-      {bugs.map((bug) => (
+      <div className="bug-footer-rows">{bugs.map((bug) => (
         <div className="bug-footer-row" key={bug.id} data-bug={bug.id}>
           <Icon d={bug.icon} size={34} color={COLOR[bug.level]} />
           <span className="source-meta-title">{bug.short}</span>
           <span className="bug-footer-level" style={{background: COLOR[bug.level]}}><Icon d={levelOf(bug.level).icon} size={24} color="#0b1826" />{bug.level}</span>
         </div>
-      ))}
+      ))}</div>
       {bugs.length === 1 && <div className="source-meta-detail">{levelOf(bugs[0].level).name}: {levelOf(bugs[0].level).means.toLowerCase()}</div>}
     </div>
   );

@@ -6,7 +6,7 @@ import {
 } from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
-export type PartName = 'lower' | 'upper' | 'barrel' | 'muzzle' | 'shroud' | 'stock' | 'tube' | 'grip' | 'magazine' | 'wood' | 'action' | 'foregrip';
+export type PartName = 'lower' | 'upper' | 'barrel' | 'muzzle' | 'shroud' | 'stock' | 'tube' | 'grip' | 'magazine' | 'wood' | 'action' | 'foregrip' | 'launcher';
 
 /** One feature on screen. `level` runs 0 to 1 as it arrives and back to 0 as it leaves. */
 export type PartFocus = {
@@ -31,6 +31,8 @@ export type RifleKit = {
   hide: string[];
   muzzleAt?: [number, number, number];
   callout?: string;
+  /** 0..1 opens the rifle on its front pin. */
+  open?: number;
 };
 
 /** `half` is half the width of the view in decimeters. Use the same value to compare two rifles at true scale. */
@@ -60,6 +62,8 @@ const FIN = new Color('#8eacc6');
 const LINE = new Color('#e8c99b');
 const RED = new Color('#e05252');
 const ALTERNATE = new Color('#4fc3e8');
+/** Strength of the highlight. The armory uses the same number. */
+const GLOW = 0.14;
 
 /** A red circle with a slash, drawn on a canvas so it looks the same on every machine. */
 function noSign(): Sprite {
@@ -87,10 +91,14 @@ function noSign(): Sprite {
   return sprite;
 }
 
+/** The pin at the front of the lower, where the rifle opens. */
+const FRONT_PIN = [-1.77, -0.18] as const;
+const OPEN_ANGLE = 0.34;
+
 const boxCorners = ({min, max}: Box3) =>
   [min.x, max.x].flatMap((x) => [min.y, max.y].flatMap((y) => [min.z, max.z].map((z) => new Vector3(x, y, z))));
 
-type RenderPart = {group: Group; base: Color; fill: MeshStandardMaterial; line: LineBasicMaterial; lineRest: number; center: Vector3; top: number; corners: Vector3[]};
+type RenderPart = {group: Group; base: Color; fill: MeshStandardMaterial; line: LineBasicMaterial; lineBase: Color; lineRest: number; center: Vector3; top: number; corners: Vector3[]};
 
 type VariantPart = RenderPart & {replaces: string};
 
@@ -137,7 +145,7 @@ function adopt(mesh: Mesh, base: Color, edge = 42, lineColor = LINE, lineRest = 
   const group = new Group();
   group.add(new Mesh(geometry, fill), new LineSegments(new EdgesGeometry(geometry, edge), line));
   const box = new Box3().setFromObject(group);
-  return {group, base, fill, line, lineRest, center: box.getCenter(new Vector3()), top: box.max.y, corners: boxCorners(box)};
+  return {group, base, fill, line, lineBase: new Color(lineColor), lineRest, center: box.getCenter(new Vector3()), top: box.max.y, corners: boxCorners(box)};
 }
 
 /** An exterior rifle model. The picture depends only on the input props. */
@@ -207,7 +215,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
         const name = (mesh.name || mesh.parent?.name || '').replace(/^mini_/, '');
         const base = name.endsWith('wood') ? WOOD : BASE;
         const part = adopt(mesh, base);
-        whole.union(new Box3().setFromObject(part.group));
+        if (name !== 'launcher') whole.union(new Box3().setFromObject(part.group));
         scene.add(part.group);
         parts.set(name, part);
         if (name === 'muzzle') {
@@ -216,11 +224,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
         }
         const partName = name as PartName;
         if (UPPER_PARTS.has(partName)) {
-          const alternate = adopt(mesh, ALTERNATE);
-          alternate.fill.metalness = 0.42;
-          alternate.fill.roughness = 0.44;
-          alternate.line.color.set('#c7f3ff');
-          alternate.line.opacity = 0.62;
+          const alternate = adopt(mesh, base, 42, ALTERNATE, 0.9);
           alternate.group.visible = false;
           scene.add(alternate.group);
           alternateParts.set(partName, alternate);
@@ -274,11 +278,28 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       p.group.visible = !hidden.has(name);
       p.group.position.set(0, 0, 0);
       p.group.scale.set(1, 1, 1);
+      p.group.rotation.z = 0;
       p.fill.color.copy(p.base);
       p.fill.emissive.set('#000000');
       p.fill.transparent = false;
       p.fill.opacity = 1;
+      p.line.color.copy(p.lineBase);
       p.line.opacity = p.lineRest;
+    }
+    // The grenade launcher is an extra. It rises onto the rail while a feature names it, and the forward grip makes room.
+    const launcher = r.parts.get('launcher');
+    if (launcher) {
+      const on = Math.max(0, ...focus.filter((f) => f.part === 'launcher').map((f) => f.level));
+      launcher.group.visible = on > 0 && !hidden.has('launcher');
+      launcher.group.position.y = -0.9 * (1 - on);
+      const foregrip = r.parts.get('foregrip');
+      for (const [p, level] of [[launcher, on], [foregrip, 1 - on]] as const) {
+        if (!p || on === 0) continue;
+        p.fill.transparent = level < 1;
+        p.fill.opacity = level;
+        p.line.opacity = p.lineRest * level;
+        if (level === 0) p.group.visible = false;
+      }
     }
     for (const [name, p] of r.variants) {
       p.group.visible = shown.has(name);
@@ -286,6 +307,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       p.group.scale.set(1, 1, 1);
       p.fill.color.copy(p.base);
       p.fill.emissive.set('#000000');
+      p.line.color.copy(p.lineBase);
       p.line.opacity = p.lineRest;
     }
     if (active?.muzzleAt) {
@@ -303,8 +325,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       p.group.position.set(shape.shiftX, 0, 0);
       p.group.scale.set(shape.scaleX, 1, 1);
       p.fill.color.copy(p.base);
-      p.fill.emissive.copy(p.base).multiplyScalar(0.12);
-      p.line.opacity = 0.62;
+      p.fill.emissive.copy(ALTERNATE).multiplyScalar(GLOW);
     }
     const lift = (p: RenderPart, f: PartFocus) => {
       if (!p.group.visible || f.level <= 0) return;
@@ -317,9 +338,10 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
     const paint = (p: RenderPart, f: PartFocus) => {
       if (!p.group.visible || f.level <= 0) return;
       const tone = f.tone === 'red' ? RED : f.part === 'grip' ? GRIP_MARK : HOT;
-      p.fill.color.lerp(tone, f.level);
-      p.fill.emissive.copy(tone).multiplyScalar(0.22 * f.level);
-      p.line.opacity = Math.min(1, p.lineRest + 0.4 * f.level);
+      // The same highlight as the armory: a faint glow and bright edges. The part keeps its own color, so its shape stays clear.
+      p.fill.emissive.copy(tone).multiplyScalar(GLOW * f.level);
+      p.line.color.lerp(tone, f.level);
+      p.line.opacity = p.lineRest + (0.9 - p.lineRest) * f.level;
       const [x, y, z] = f.move ?? [0, 0, 0];
       p.group.position.set(p.group.position.x + x * f.level, p.group.position.y + y * f.level, p.group.position.z + z * f.level);
       if (f.scaleY) {
@@ -351,6 +373,16 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       const variant = [...r.variants.values()].find((part) => part.replaces === f.part && part.group.visible);
       const p = variant ?? r.parts.get(f.part);
       if (p) paint(p, f);
+    }
+    // Everything above the seam turns as one piece about the front pin.
+    const turn = OPEN_ANGLE * (active?.open ?? 0);
+    for (const [name, p] of [...r.parts, ...r.variants]) {
+      if (!/^(upper|barrel|shroud|muzzle|gasTube|sling)/.test(name)) continue;
+      const {x, y} = p.group.position;
+      const dx = x - FRONT_PIN[0];
+      const dy = y - FRONT_PIN[1];
+      p.group.rotation.z = turn;
+      if (turn) p.group.position.set(FRONT_PIN[0] + dx * Math.cos(turn) - dy * Math.sin(turn), FRONT_PIN[1] + dx * Math.sin(turn) + dy * Math.cos(turn), p.group.position.z);
     }
     if (active?.callout) {
       const block = r.variants.get(partKey(active.callout));

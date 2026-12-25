@@ -36,6 +36,8 @@ FIXED = [
     (r"\bthree quarters\b", "3/4"), (r"\btwo fifths\b", "2/5"), (r"\bOne Big Beautiful Bill", "One Big Beautiful Bill"), (r"\bfrom two hundred dollars to zero", "from $200 to $0"),
     (r"\b[Tt]wo hundred dollars?\b", "$200"), (r"\btwo-hundred-dollar", "$200"),
     (r"\bnine-millimeter", "9-millimeter"), (r"\bone-year\b", "1-year"), (r"\bfifteens\b", "15s"), (r"\bsixteens\b", "16s"),
+    # "one" as a pronoun stays a word: "some who want one", "harms no one".
+    *((rf"\b{w} one\b(?!-)", f"{w} one") for w in ("want", "this", "Every", "buys", "uses", "no", "own", "afford", "single")),
 ]
 
 

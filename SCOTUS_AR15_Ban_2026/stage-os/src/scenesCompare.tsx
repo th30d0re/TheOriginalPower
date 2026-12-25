@@ -26,7 +26,7 @@ export function compareStart(interjection: Interjection, tokens: string[], words
 
 // Cook County Code 54-211(7)(A)(iii) and (xvii). Conn. Gen. Stat. 53-202a(1)(B) and (E).
 const RIFLES = [
-  {slot: 'half-left', title: 'AR-15.SLDASM', model: 'm4', cook: 'banned by name', conn: 'banned by name', note: '', connBad: true, magazine: 'AR-15 magazine'},
+  {slot: 'half-left', title: 'AR-15.SLDASM', model: 'ar15_colt', cook: 'banned by name', conn: 'banned by name', note: '', connBad: true, magazine: 'AR-15 magazine'},
   {slot: 'half-right', title: 'Mini-14.blend', model: 'mini14', cook: 'banned by name', conn: 'not on the list*', note: '* fixed stock, no listed feature', connBad: false, magazine: 'Ruger magazine'},
 ] as const;
 

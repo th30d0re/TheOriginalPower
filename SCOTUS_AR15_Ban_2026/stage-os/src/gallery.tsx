@@ -55,6 +55,10 @@ export const gallerySamples: Sample[] = [
     label: "Owners · the denominator math",
     interjection: {id: "sample-owners", duration: 75.75, text: "Both lawyers dropped the ball on the denominator right here. Justice Sotomayor divided eighteen million owners by two hundred seventy-seven million Americans to call the group a small percentage, and Patterson answered on that same share-of-population footing. Heller asks whether an arm is in common use for lawful purposes, meaning typically possessed by law-abiding citizens for lawful purposes. That inquiry already assumes the rifle is owned and compares lawful owners and users against unlawful users. Let's check the arithmetic once on the homicide figures just cited. Dividing roughly four hundred twenty annual murders with any rifle by the low end of twenty million rifles, even counting every rifle homicide as an AR-fifteen, comes out to about two thousandths of one percent. Subtract that tiny fraction from one hundred percent, and more than ninety-nine point nine nine percent stay on the lawful side. Cutting the pool in half to ten million owners for multi-rifle households still leaves more than ninety-nine point nine nine percent lawful on the homicide count. I'd ask the Court to measure lawful use against unlawful use inside the pool of owners."},
   },
+  {
+    label: "Trigger · the Cargill cycle",
+    interjection: {id: "sample-cargill-trigger", duration: 42, text: "Justice Sotomayor, your own Court has already drawn this mechanism. In Garland versus Cargill, the majority printed six pictures of an AR-fifteen trigger, and the Court put the animation on its website. Watch the part called the disconnector. After the shot, it catches the hammer, and it holds on for as long as the shooter holds the trigger back. The next shot needs a new trigger movement. Now read footnote four. The machine gun version has one more part, called an auto sear. It lets the hammer go again while the trigger is still held. One hold, many shots. That extra part is the line Congress drew."},
+  },
 ];
 
 declare global {

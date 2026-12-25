@@ -44,6 +44,8 @@ export type SceneName =
   | 'piston'
   | 'walls'
   | 'strip'
+  | 'massachusetts'
+  | 'cargill-trigger'
   | 'default';
 
 export type SceneRule = {

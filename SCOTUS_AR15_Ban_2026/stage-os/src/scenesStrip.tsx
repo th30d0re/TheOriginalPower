@@ -71,7 +71,7 @@ export function StripScene({interjection, ms, words, tokens}: Props) {
         <Window slot="full" title="AR-15.SLDASM" enterAt={0} enterMode="scan" active>
           <Row columns="1150px 1fr" gap={28} grow>
             <Cell id="rifle-model" align="center" justify="center">
-              <Rifle3D url={import.meta.env.BASE_URL + 'assets/models/ar15_dd.glb'} ms={ms} focus={focus} width={1150} height={520} half={4.4} lockScale kit={kit} />
+              <Rifle3D url={import.meta.env.BASE_URL + 'assets/models/ar15_rail.glb'} ms={ms} focus={focus} width={1150} height={520} half={4.4} lockScale kit={kit} />
             </Cell>
             <Column gap={12} grow>
               <Cell id="strip-heading">

@@ -13,6 +13,8 @@ video/source/
 *.stl
 *.step
 *.stp
+video/models_src/armory/m4a1_parts/
+video/models_src/armory/m203/
 # Copyrighted photos and product images
 **/assets/photos/scotus_police_scar.webp
 **/assets/photos/dexter_taylor.webp
@@ -34,3 +36,5 @@ video/os_review/
 research/lead/**/*.zip
 # Voice render work folders (Ableton sessions, render state)
 **/_work/
+video/models_src/armory/step_more/
+video/models_src/armory/waffle/

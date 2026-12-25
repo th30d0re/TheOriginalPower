@@ -19,6 +19,8 @@ type Feature = {
   /** Other parts shown with it, such as a part the wording does not fit. */
   also?: Omit<PartFocus, 'level'>[];
   note?: string;
+  /** Keep the part up this long, also when the next feature has started. */
+  hold?: number;
 };
 
 // Labels follow Cook County Code 54-211(1) and Conn. Gen. Stat. 53-202a(1)(E)(i).
@@ -55,7 +57,7 @@ export const FEATURE_SETS: Record<string, Feature[]> = {
     {say: 'telescoping stock', law: 'Connecticut', label: 'telescoping stock', ...STOCK},
     {say: 'forward grip', law: 'Connecticut', label: 'forward grip', ...FOREGRIP},
     {say: 'flash suppressor', law: 'Connecticut', label: 'flash suppressor', ...MUZZLE},
-    {say: 'grenade launcher', law: 'Connecticut', label: 'grenade launcher', note: 'not on this rifle'},
+    {say: 'grenade launcher', law: 'Connecticut', label: 'grenade launcher', part: 'launcher', hold: 4200, note: 'added to show it'},
     {say: 'pistol grip', law: 'Connecticut', label: 'pistol grip', ...GRIP},
   ],
   'She says you can still get': [
@@ -127,7 +129,7 @@ export function FeaturesScene({interjection, ms, words, tokens}: Props) {
     if (!f.part) return [];
     const keeps = timed[i + 1]?.carry && f.carry ? timed[i + 1].at : 0;
     const kept = timed[i - 1]?.carry && f.carry;
-    const next = Math.max(keeps, Math.min(f.at + 5200, timed[i + 1]?.at ?? Infinity));
+    const next = Math.max(keeps, f.hold ? f.at + f.hold : Math.min(f.at + 5200, timed[i + 1]?.at ?? Infinity));
     const level = Math.min(kept ? (ms >= f.at ? 1 : 0) : ease((ms - f.at + 150) / 520), keeps ? (ms < next ? 1 : 0) : 1 - ease((ms - next) / 520));
     return level > 0
       ? [...[f.part, ...(f.carry ?? [])].map((part) => ({part, level, move: f.move, scaleY: f.scaleY})), ...(f.also ?? []).map((a) => ({...a, level}))]
@@ -150,7 +152,7 @@ export function FeaturesScene({interjection, ms, words, tokens}: Props) {
           <Row columns="1150px 1fr" gap={28} grow>
             <Cell id="rifle-model" align="center" justify="center">
               <Rifle3D
-                url={import.meta.env.BASE_URL + 'assets/models/ar15_dd.glb'}
+                url={import.meta.env.BASE_URL + 'assets/models/ar15_rail.glb'}
                 ms={ms}
                 focus={focus}
                 width={1150}

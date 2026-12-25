@@ -6,6 +6,8 @@ import {BugPatchScene, DefaultScene, ProofScene, RealRulingScene, StopTapeScene,
 import {CompareScene, compareStart} from './scenesCompare';
 import {FeaturesScene} from './scenesFeatures';
 import {StripScene} from './scenesStrip';
+import {MassachusettsScene} from './scenesMassachusetts';
+import {CargillTriggerScene} from './scenesCargillTrigger';
 import {CrimeScene, OfficersScene, officersStart} from './scenesCrime';
 import {MethodScene} from './scenesMethod';
 import {MapScene} from './scenesMap';
@@ -255,6 +257,8 @@ function StageScene({interjection, ms, words, levels}: StageOSProps) {
         {rule.scene === 'piston' && <PistonScene {...sceneProps} />}
         {rule.scene === 'walls' && <WallsScene {...sceneProps} />}
         {rule.scene === 'strip' && <StripScene {...sceneProps} />}
+        {rule.scene === 'massachusetts' && <MassachusettsScene {...sceneProps} />}
+        {rule.scene === 'cargill-trigger' && <CargillTriggerScene {...sceneProps} />}
         {rule.scene === 'default' && <DefaultScene {...sceneProps} />}
       </div>
     </ManualClock>

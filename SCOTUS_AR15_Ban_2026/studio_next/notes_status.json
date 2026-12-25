@@ -582,6 +582,48 @@
       "by": "The bug chip replaces the LIVE TRANSCRIPT card on every line that raises a bug (83 lines, 1 to 3 bugs each).",
       "at": "2026-12-25T11:46:51-05:00",
       "textHash": "a56001ca"
+    },
+    "7b707111-bef6-49f9-a7a2-cefc1093b9fa": {
+      "status": "done",
+      "by": "Re-recorded: the line now starts 'Let's pin that question to the top of the screen.'",
+      "at": "2026-12-25T12:43:52-05:00",
+      "textHash": "97d25300"
+    },
+    "0d8a7f51-9896-4d2f-bb22-ddf578568f16": {
+      "status": "done",
+      "by": "Re-recorded: the line now starts 'Let's stop right there.'",
+      "at": "2026-12-25T12:43:52-05:00",
+      "textHash": "b7faf849"
+    },
+    "c984a7e7-af5b-4521-b31e-3d254717d1d9": {
+      "status": "done",
+      "by": "The rifle now has a Picatinny rail handguard with the forward grip on it (15:42 and every features scene).",
+      "at": "2026-12-25T12:43:52-05:00",
+      "textHash": "849dfdfe"
+    },
+    "1d257a82-62e8-439b-a375-903d642c4e29": {
+      "status": "done",
+      "by": "'one' stays a word when it is a pronoun. Eight more lines had the same mistake.",
+      "at": "2026-12-25T12:43:52-05:00",
+      "textHash": "b0f18048"
+    },
+    "54c52011-8503-4aaf-9915-4f3f5e257033": {
+      "status": "done",
+      "by": "The line now starts 'Let's stop right on that sentence.'",
+      "at": "2026-12-25T13:06:22-05:00",
+      "textHash": "0f1eee6c"
+    },
+    "24023190-d341-4791-a4ad-019a3a5d9e4b": {
+      "status": "done",
+      "by": "Re-recorded the sentence 'The only constitutional right to self-protection on the board...'",
+      "at": "2026-12-25T13:06:22-05:00",
+      "textHash": "4ba72779"
+    },
+    "6de4efc2-cf8a-4a07-beb2-85746e61c451": {
+      "status": "done",
+      "by": "The pause after 'Second Amendment' went from 0.37 to 0.14 seconds.",
+      "at": "2026-12-25T13:06:22-05:00",
+      "textHash": "68f6572a"
     }
   }
 }

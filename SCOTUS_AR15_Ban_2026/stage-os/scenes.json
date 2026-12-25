@@ -238,5 +238,17 @@
     "scene": "strip",
     "workspace": "tests",
     "source": "connecticut_law"
+  },
+  {
+    "match": "Let's build the Massachusetts version",
+    "scene": "massachusetts",
+    "workspace": "tests",
+    "source": "ma_140_121"
+  },
+  {
+    "match": "your own Court has already drawn this mechanism",
+    "scene": "cargill-trigger",
+    "workspace": "tests",
+    "source": "cargill420"
   }
 ]

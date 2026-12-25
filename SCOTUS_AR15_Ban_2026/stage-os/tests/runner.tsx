@@ -18,6 +18,7 @@ import './sources2A.test';
 import './policeScar.test';
 import './batch31.test';
 import './bugFooter.test';
+import './armoryApp.test';
 import './armoryRules.test';
 import './armoryScene.test';
 import './framersQuotes.test';
@@ -49,7 +50,7 @@ assert.throws(
 );
 
 // 4. Scene selection rules
-const expected = ['stop-tape', 'real-ruling', 'test-reason', 'exploits', 'bug-patch', 'default', 'default', 'default', 'piston', 'walls', 'default', 'proof-lines', 'default'];
+const expected = ['stop-tape', 'real-ruling', 'test-reason', 'exploits', 'bug-patch', 'default', 'default', 'default', 'piston', 'walls', 'default', 'proof-lines', 'default', 'cargill-trigger'];
 assert.deepEqual(
   gallerySamples.map((sample) => selectScene(sample.interjection).scene),
   expected,
