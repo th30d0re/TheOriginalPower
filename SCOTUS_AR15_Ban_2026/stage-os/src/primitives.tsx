@@ -1,4 +1,5 @@
 import React, {createContext, useContext} from 'react';
+import {BugFooterCard, LineBugs} from './bugChip';
 import {BootIn as KitBootIn} from '@scriptcast-kit/motion/variants/argon/BootIn';
 import {CompactBorder, FitBox, Flicker, QRCode} from '@scriptcast-stage';
 import {QR_SIZE} from './layout';
@@ -137,6 +138,9 @@ export function Desktop({
   const tabs: SceneRule['workspace'][] = ['tape', 'rulings', 'tests', 'proofs', 'bugs'];
   const sources = source ? (Array.isArray(source) ? source : [source]) : [];
   const compactFooter = sources.length === 0;
+  const bugs = React.useContext(LineBugs);
+  // A bug chip replaces the general case card. A card that credits a chart or a photo stays.
+  const showBugs = bugs.length > 0 && (!footerMeta || footerMeta.eyebrow.startsWith('LIVE TRANSCRIPT'));
   const resolvedMeta: FooterMeta = footerMeta ?? {
     eyebrow: 'DOCKET · NO. 25-238',
     title: 'Khaya v. Cook County',
@@ -171,11 +175,11 @@ export function Desktop({
               <div key={sources[0].id} className="source-slot source-card" data-source-id={sources[0].id}>
                 <SourceCitation label={sources[0].label} url={sources[0].url} />
               </div>
-              <div className="source-slot source-meta-card" data-source-id="context-meta">
+              {showBugs ? <BugFooterCard bugs={bugs} /> : <div className="source-slot source-meta-card" data-source-id="context-meta">
                 <div className="source-meta-eyebrow">{resolvedMeta.eyebrow}</div>
                 <div className="source-meta-title">{resolvedMeta.title}</div>
                 <div className="source-meta-detail">{resolvedMeta.detail}</div>
-              </div>
+              </div>}
             </div>
           )}
           {sources.length > 1 && (

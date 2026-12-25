@@ -101,4 +101,8 @@ assert.match(machineGun, /data-model="assets\/models\/ar15_cad\.glb"/);
 assert.match(machineGun, /carryHandle\.a2/);
 assert.doesNotMatch(machineGun, /\(model pending\)/);
 
+const m4 = htmlAt(1000, [{at: 0, preset: 'm4', jurisdictions: ['california']}]);
+assert.match(m4, /data-model="assets\/models\/ar15_colt\.glb"/);
+assert.match(m4, /data-parts="barrel\.14_5 frontSight\.lug"/, 'the M4 kit has only the parts that ar15_colt_parts.glb holds');
+
 console.log('armory scene tests passed');

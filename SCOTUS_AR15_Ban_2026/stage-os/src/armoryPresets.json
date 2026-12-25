@@ -58,7 +58,7 @@
   {
     "id": "m4",
     "label": "M4",
-    "model": "assets/models/ar15_cad.glb",
+    "model": "assets/models/ar15_colt.glb",
     "platform": "ar-pattern",
     "listedModel": true,
     "slots": {

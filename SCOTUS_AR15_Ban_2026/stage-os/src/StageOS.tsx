@@ -32,11 +32,16 @@ import {GunMurdersScene, gunMurdersStart} from './scenesGunMurders';
 import {PistonScene} from './scenesPiston';
 import {WallsScene} from './scenesWalls';
 import {OwnersScene, ownersPart} from './scenesOwners';
+import {bugsForLine, LineBugs} from './bugChip';
 import type {StageOSProps} from './types';
 import './primitives.css';
 import './styles.css';
 
-export function StageOS({interjection, ms, words, levels}: StageOSProps) {
+export function StageOS(props: StageOSProps) {
+  return <LineBugs.Provider value={bugsForLine(props.interjection.id)}><StageScene {...props} /></LineBugs.Provider>;
+}
+
+function StageScene({interjection, ms, words, levels}: StageOSProps) {
   const rule = selectScene(interjection);
   const resolvedWords = normalizedWords(interjection, words);
   const activeWord = activeWordIndex(interjection, ms, words);

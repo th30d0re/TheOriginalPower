@@ -181,10 +181,11 @@ function bannedMeshes(preset: ArmoryPreset, reasons: Set<string>): PartName[] {
 }
 
 
-/** CAD rifle kit: ar15_dd_parts.glb for the AR-15, ar15_cad_parts.glb for the M4A1. One catalog serves both.
+/** CAD rifle kit: ar15_dd_parts.glb for the AR-15, ar15_colt_parts.glb for the M4, ar15_cad_parts.glb for the M16A2.
+ * One catalog serves all three.
  * Barrels always come from the kit, so the lug can come and go. */
 function kitFor(preset: ArmoryPreset): RifleKit | null {
-  if (!/ar15_(dd|cad)\.glb$/.test(preset.model)) return null;
+  if (!/ar15_(dd|cad|colt)\.glb$/.test(preset.model)) return null;
   const nodes: string[] = [];
   const hide = new Set<string>(['foregrip']);
   const use = (node: string) => {
@@ -211,7 +212,8 @@ function kitFor(preset: ArmoryPreset): RifleKit | null {
     use('carryHandle.a2');
   }
   const barrelNode = nodes.find((node) => node.startsWith('barrel.'));
-  const attach = barrelNode ? PARTS[barrelNode].muzzleAttach : undefined;
+  // The muzzle of the Colt model already sits on its own barrel.
+  const attach = barrelNode && !preset.model.endsWith('ar15_colt.glb') ? PARTS[barrelNode].muzzleAttach : undefined;
   const muzzleAt = attach && attach.length === 3 ? [attach[0], attach[1], attach[2]] as [number, number, number] : undefined;
   return {
     partsUrl: import.meta.env.BASE_URL + preset.model.replace(/\.glb$/, '_parts.glb'),

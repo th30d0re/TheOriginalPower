@@ -35,6 +35,7 @@ out = {'bugs': [{'id': b, 'bug': field(b, 'Bug'), 'patch': field(b, 'Patch'), 'l
 own = json.loads((CASE / 'analysis/bug_owners.json').read_text())
 for b in out['bugs']: b.update(own['bugs'][b['id']])
 out['levels'] = own['levels']
+(CASE / 'stage-os/src/lineBugs.json').write_text(json.dumps({h['id']: h['bugs'] for h in hits}, indent=1))
 (CASE / 'stage-os/src/bugCards.json').write_text(json.dumps({'levels': own['levels'], 'bugs': [{k: b[k] for k in ('id', 'level', 'short', 'icon', 'owner', 'why')} for b in out['bugs']]}, ensure_ascii=False, indent=1))
 (HERE / 'public/data/bugs.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')))
 print('lines with bugs', len(hits), '| not in script', missed); print({b: seen[b] for b in sorted(seen)}); print(links.most_common(8)); print(who.most_common(8))

@@ -1,10 +1,11 @@
 import React from 'react';
 import cards from './bugCards.json';
+import {COLOR, Icon, levelOf} from './bugChip';
 import {sourceById} from './config';
 import {Cell, Column, Desktop, Row, Window, WindowStack} from './primitives';
 
 const ORDER = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
-export const COLOR: Record<string, string> = {P0: '#ff7a85', P1: '#f2ba54', P2: '#5cc3ea'};
+export {COLOR, Icon};
 /** The board opens each bug's turn, then that turn's own pictures take over. */
 const CARD_MS = 9000;
 
@@ -72,12 +73,7 @@ function Card({bug, ms}: {bug: (typeof cards.bugs)[number]; ms: number}) {
   );
 }
 
-const levelOf = (id: string) => cards.levels[id as keyof typeof cards.levels];
 const surname = (id: string) => id[0].toUpperCase() + id.slice(1);
-
-export function Icon({d, size, color}: {d: string; size: number; color: string}) {
-  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={d} /></svg>;
-}
 
 function Level({id}: {id: string}) {
   return <span className="bug-level" style={{color: COLOR[id], borderColor: COLOR[id]}}><Icon d={levelOf(id).icon} size={28} color={COLOR[id]} />{id} {levelOf(id).name}</span>;

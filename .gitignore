@@ -200,3 +200,6 @@ voices/candidates/emmanuel_*.wav
 
 # Vendored SVGO clone (upstream repo with its own .git)
 tools/svgo/
+
+# OpenSW clone (upstream repo with its own .git, AGPL-3.0)
+tools/OpenSW/

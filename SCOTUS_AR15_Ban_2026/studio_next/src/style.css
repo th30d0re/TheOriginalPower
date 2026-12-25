@@ -333,10 +333,25 @@ main {
   cursor: pointer;
 }
 
-.stage .stage-bug .bug-icon {
+.stage .stage-bug > .bug-icon {
   width: 26px;
   height: 26px;
   color: var(--bug-color, var(--parchment));
+}
+
+/* The level icon stays dark on the colored badge. In the badge color it reads as an empty gap. */
+.stage .stage-bug .level-chip {
+  justify-content: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.stage .stage-bug .level-chip .bug-icon {
+  width: 20px;
+  height: 20px;
 }
 
 .stage .stage-bug.level-P0 { --bug-color: #ff6b6b; }
@@ -1458,6 +1473,17 @@ html[data-font='dyslexic'] .word-span.word-active::before {
   font-size: 10px;
   padding: 0.15rem 0.5rem;
   color: var(--amber);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+/* A long note wraps. A row wider than the chat lets the whole chat slide sideways. */
+.inline-note .marker-label {
+  flex: 1 1 12rem;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
 }
 
 .marker-label {

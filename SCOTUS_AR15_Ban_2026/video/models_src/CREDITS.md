@@ -1,10 +1,11 @@
 # 3D model credits (for the video description)
 
-Outside parts only. Every .glb that `stage-os/src` loads is covered here (checked 2026-12-14).
+Outside parts only. Every .glb that `stage-os/src` loads is covered here (checked 2026-12-25).
 
 | Shown as | Source | Author | Licence / note |
 |---|---|---|---|
-| M4A1 and M16A2 base rifle (`ar15_cad.glb`) | "M4A1 - CAD Assembly and Schematics", `GFiles/AR/M4A1/M4A1.step`, 2020-03-24; signed in `M4A1.txt` | JStark1809 | none stated |
+| M4 (`ar15_colt.glb`) | SolidWorks assembly "COLT AR-15A3", `GFiles/AR/AR15 Complete/`, created 2017-05-01, saved 2018-07-05; read with OpenSW | **not known**: the files name no author | none stated. Its magazine is from `ar15_cad.glb` |
+| M16A2 base rifle (`ar15_cad.glb`) | "M4A1 - CAD Assembly and Schematics", `GFiles/AR/M4A1/M4A1.step`, 2020-03-24; signed in `M4A1.txt` | JStark1809 | none stated |
 | Civilian AR-15 base rifle (`ar15_dd.glb`) | "AR-15 CAD and Blueprints" V1.1 | Deterrence Dispensed | ReadMe: use the models as a base for parts; no formal licence |
 | Fin grip (`grip.fin`) | "AR-15 Compliant Fin Grip Mk I - Left Handed Remix", https://www.thingiverse.com/thing:3015586 | drstock; remix of a grip by jveta172, https://www.thingiverse.com/thing:2031729 | **CC BY: credit required.** Changed: scaled and fitted to the rifle |
 | 10-round magazine (`magazine.10`) | Waffle Mag 2.0, "AR Ten Round Mag Body" + "AR Mag Baseplate" (STEP) | Spooky (Det_Disp); original AR magazine model by Ivan | see the Waffle ReadMe |

@@ -570,6 +570,18 @@
       "by": "The voice said 'I twill trace'. Spliced in the clean 'will' from 'We will play' in the same take. The extra t sound is gone; Whisper and the stutter check are clean.",
       "at": "2026-12-25T11:05:34-05:00",
       "textHash": "23c7388a"
+    },
+    "ade625f4-68f4-40b0-aa46-f0dbd5b5d235": {
+      "status": "done",
+      "by": "The Bugs screen on the stage now shows the timeline and a short bug summary only. All 10 bugs fit inside the frame.",
+      "at": "2026-12-25T11:46:50-05:00",
+      "textHash": "825d274c"
+    },
+    "bfbc523f-2a12-414a-a8a2-2a2de5f58a70": {
+      "status": "done",
+      "by": "The bug chip replaces the LIVE TRANSCRIPT card on every line that raises a bug (83 lines, 1 to 3 bugs each).",
+      "at": "2026-12-25T11:46:51-05:00",
+      "textHash": "a56001ca"
     }
   }
 }

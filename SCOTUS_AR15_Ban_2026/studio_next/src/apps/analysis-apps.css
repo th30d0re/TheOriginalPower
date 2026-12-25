@@ -1116,6 +1116,16 @@ html[data-font='dyslexic'] .analysis-app-shell {
   padding-bottom: 20px;
 }
 
+/* On stage the timeline and one short bug summary fill the frame. The rest is for the Bugs window. */
+.analysis-app-shell.presentation.bugs-app .bugs-timeline-card .section-title,
+.analysis-app-shell.presentation.bugs-app .bugs-timeline-card ~ .bug-detail .bug-patch,
+.analysis-app-shell.presentation.bugs-app .bugs-timeline-card ~ .bug-detail .bug-places {
+  display: none;
+}
+.analysis-app-shell.presentation.bugs-app .bugs-timeline-card ~ .bug-detail p {
+  margin: 0 0 6px;
+}
+
 /* Lean vs. phrasing */
 .analysis-app-shell .lean-phrasing { margin-top: 18px; }
 .analysis-app-shell .lean-phrasing-grid { display: grid; gap: 6px; }
