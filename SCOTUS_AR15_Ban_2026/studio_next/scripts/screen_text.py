@@ -25,7 +25,7 @@ MONTH = "January|February|March|April|May|June|July|August|September|October|Nov
 
 # Names and citations that follow their own style.
 FIXED = [
-    (r"\bfive-five-six\b", "5.56"), (r"\btwo-two-three\b", ".223"), (r"\bthirty-aught-six\b", ".30-06"), (r"\bthree-fifty Legend", ".350 Legend"),
+    (r"\bfive-five-six\b", "5.56"), (r"\btwo-two-three\b", ".223"), (r"\bthirty-aught-six\b", ".30-06"), (r"\bthree-fifty Legend", ".350 Legend"), (r"\bthree-hundred Blackout", ".300 Blackout"),
     (r"\btwenty-two long rifle", ".22 LR"), (r"\bpoint three-five-seven to point five-one-five", ".357 to .515"),
     (r"\bfive-point-seven\b", "5.7"), (r"\bFive-Seven\b", "Five-Seven"), (r"\bMini-fourteen five-F", "Mini-14 5F"), (r"\bfive-F\b", "5F"),
     (r"\bM-fourteen slash twenty-C-F", "M-14/20CF"), (r"\bM-one\b", "M1"), (r"\bPS-ninety\b", "PS90"), (r"\bP-ninety\b", "P90"),

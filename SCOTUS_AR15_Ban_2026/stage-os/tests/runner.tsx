@@ -21,6 +21,7 @@ import './bugFooter.test';
 import './armoryApp.test';
 import './armoryRules.test';
 import './armoryScene.test';
+import './timelineOptions.test';
 import './framersQuotes.test';
 import './dc-heller597.test';
 

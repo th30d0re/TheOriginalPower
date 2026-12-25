@@ -15,6 +15,8 @@ import {RegistryScene, TriggerScene} from './scenesMachineGun';
 import {BenchScene} from './scenesBench';
 import {BugBoardScene, bugBoardAt} from './scenesBugs';
 import {StatesScene} from './scenesStates';
+import {OptionsScene} from './scenesOptions';
+import {TimelineScene} from './scenesTimeline';
 import {ScorecardScene} from './scenesScorecard';
 import {LeanScene, leanDeckAt} from './scenesLean';
 import {ExploitsScene} from './scenesExploits';
@@ -247,6 +249,8 @@ function StageScene({interjection, ms, words, levels}: StageOSProps) {
         {rule.scene === 'trigger' && <TriggerScene {...sceneProps} />}
         {rule.scene === 'bench' && <BenchScene {...sceneProps} />}
         {rule.scene === 'registry' && <RegistryScene {...sceneProps} />}
+        {rule.scene === 'timeline' && <TimelineScene {...sceneProps} />}
+        {rule.scene === 'options' && <OptionsScene {...sceneProps} />}
         {rule.scene === 'scorecard' && <ScorecardScene {...sceneProps} />}
         {rule.scene === 'amendment-diagram' && <AmendmentDiagramScene {...sceneProps} />}
         {rule.scene === 'cruikshank-logan' && <CruikshankLoganScene {...sceneProps} />}

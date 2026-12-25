@@ -10,8 +10,6 @@ type Law = (typeof laws)[number];
 type Step = {say: string; label: string; count: string; heading: string; lit: (l: Law) => boolean};
 
 const all = () => true;
-const passes = (l: Law) => l.possession && Boolean(l.window) && l.neutral;
-const left = (...ids: string[]) => (l: Law) => ids.includes(l.id);
 
 // Each step lights its tiles when its words are spoken, and adds a row beside the grid.
 const SETS: {match: string; steps: Step[]}[] = [
@@ -19,18 +17,6 @@ const SETS: {match: string; steps: Step[]}[] = [
     {say: 'Put the', label: 'Laws and cases', count: '91', heading: 'All 91 laws and cases', lit: all},
     {say: 'The seventeen ninety-one window', label: '1791 window, to 1801', count: '8', heading: 'Inside the 1791 window', lit: (l) => l.window === '1791'},
     {say: 'and the eighteen sixty-eight window', label: '1868 window, 1813–1871', count: '25', heading: 'Inside the 1868 window', lit: (l) => l.window === '1868'},
-  ]},
-  {match: "Let's run the three filters", steps: [
-    {say: 'Run the', label: 'Laws and cases', count: '91', heading: 'All 91 laws and cases', lit: all},
-    {say: 'regulates possession', label: 'Regulates possession', count: '45', heading: 'Filter 1: possession', lit: (l) => l.possession},
-    {say: 'inside the seventeen', label: 'Inside either window', count: '33', heading: 'Filter 2: the right dates', lit: (l) => Boolean(l.window)},
-    {say: 'race-neutral in', label: 'Race-neutral text', count: '85', heading: 'Filter 3: race-neutral', lit: (l) => l.neutral},
-  ]},
-  {match: 'Intersect all three filters', steps: [
-    {say: 'Intersect all', label: 'Pass all three filters', count: '4', heading: 'What passes all three', lit: passes},
-    {say: 'leaving three', label: 'Georgia 1837: struck down', count: '3', heading: 'Georgia drops out', lit: left('W5', 'W6', 'W9')},
-    {say: 'leaving two', label: 'Nebraska 1858: intent only', count: '2', heading: 'Nebraska drops out', lit: left('W5', 'W6')},
-    {say: 'Neither reached', label: 'Laws about a firearm', count: '0', heading: 'New York and Vermont, 1849: slungshots', lit: left('W5', 'W6')},
   ]},
 ];
 
@@ -55,9 +41,8 @@ export function ScorecardScene({interjection, ms, words, tokens}: Props) {
                   {laws.map((l, i) => {
                     const on = now.lit(l);
                     const enter = now === steps[0] ? ease((ms - now.at - i * 12) / 300) : 1;
-                    const final = now.lit === steps[steps.length - 1].lit && steps[0].count === '4';
                     return <rect key={l.id} x={(i % 13) * cell + 4} y={Math.floor(i / 13) * rowH + 4} width={cell - 8} height={rowH - 8} rx={6}
-                      fill={on ? '#f0a93c' : '#33404d'} opacity={enter} stroke={on && final ? '#f1e6d2' : 'none'} strokeWidth={3} />;
+                      fill={on ? '#f0a93c' : '#33404d'} opacity={enter} />;
                   })}
                 </svg>
               </Cell>

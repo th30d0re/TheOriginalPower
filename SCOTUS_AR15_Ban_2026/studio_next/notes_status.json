@@ -702,6 +702,48 @@
       "by": "Three sentences recorded again. Each \"or\" is louder than the line, and \"dangerous ... or\" has a pause (fix_40).",
       "at": "2026-12-25T17:57:25-05:00",
       "textHash": "415d1891"
+    },
+    "1fddb60d-0072-4dd2-b660-89782bbb5b4f": {
+      "status": "done",
+      "by": "\"Sentence two: For seven centuries, lawmakers\" is recorded again (fix_40).",
+      "at": "2026-12-25T17:58:14-05:00",
+      "textHash": "5e0bddfc"
+    },
+    "85fb2cda-e66e-45c4-b56a-c722b7236538": {
+      "status": "done",
+      "by": "The sentence is recorded again. \"P-ninety\" has two parts now (fix_40).",
+      "at": "2026-12-25T17:58:14-05:00",
+      "textHash": "cbb00f03"
+    },
+    "f7bdca4b-90be-4938-a00e-39d136a2494b": {
+      "status": "done",
+      "by": "\"high-capacity\" stands in quotes on screen and in the script.",
+      "at": "2026-12-25T17:58:14-05:00",
+      "textHash": "5cc1f925"
+    },
+    "bc68e448-90c1-419c-a1ce-d0bbe5493ea7": {
+      "status": "done",
+      "by": "Timeline scene: 91 dots by year, both windows marked, for this line and the next one (scenesTimeline.tsx).",
+      "at": "2026-12-25T17:58:14-05:00",
+      "textHash": "3e3e3b75"
+    },
+    "81dc31b7-73ee-4fe9-aae3-063b6e179430": {
+      "status": "done",
+      "by": "Both versions made: hard cuts on a turning rifle, then parts that swing in, lock and flash (scenesOptions.tsx).",
+      "at": "2026-12-25T17:58:14-05:00",
+      "textHash": "8f663e37"
+    },
+    "81da9d6a-4fe9-409e-b505-b10ddd60bd1f": {
+      "status": "done",
+      "by": "New line after \"Nobody can look up who voted for the ban\" (7e33588d, 37.9 s).",
+      "at": "2026-12-25T18:43:23-05:00",
+      "textHash": "1fdaf4b7"
+    },
+    "094df12f-0ea9-46ff-8292-6275dd5cf647": {
+      "status": "done",
+      "by": "New line before the magazine and wounding line: an AR-15 bullet (2d1fe808, 39.2 s).",
+      "at": "2026-12-25T18:43:23-05:00",
+      "textHash": "a81e18c1"
     }
   }
 }

@@ -13,6 +13,7 @@ Outside parts only. Every .glb that `stage-os/src` loads is covered here (checke
 | 10-round magazine (`magazine.10`) | Waffle Mag 2.0, "AR Ten Round Mag Body" + "AR Mag Baseplate" (STEP) | Spooky (Det_Disp); original AR magazine model by Ivan | see the Waffle ReadMe |
 | A2 carry handle (`carryHandle.a2`) | "Printable Carry Handle and FSB" (STEP), ReadMe dated 3-27-25 | SCSM | see its ReadMe |
 | Muzzle brake (`muzzle.brake`, `muzzle.brakePinned`) | "5.56/.223 Muzzle Brake", FOSSCAD MEGA PACK v4.8 (Ishikawa) | FOSSCAD; the ReadMe names no author | pack licence: GPL v3. Changed: weld spot added on the pinned version |
+| Accessories in the "all kinds of varieties" scenes (`ar15_options.glb`, built by `build_options.py`) | parts above, plus: Waffle Mag 2.0, 20 and 40 rounds; SOPMOD stock; Minimalist stock; Phantom flash hider; 75-round drum; angled grip; FTN.2 mini suppressor | Spooky (Det_Disp); Shanrilivan; WarFairy; LTS; nils; @abrenoch; FTN.2 names no author | the stocks, flash hider and drum are from FOSSCAD MEGA PACK v4.8 (GPL v3); angled grip and suppressor state no licence |
 | Mini-14 (`mini14.glb`) | Blend Swap 68521 | 7bdidkw | page says CC0 and also "fan art, no commercial use"; the video is not monetized |
 
 Draft text for the description:
@@ -22,6 +23,8 @@ Draft text for the description:
 > Muzzle brake from the FOSSCAD MEGA PACK v4.8 (GPL v3), modified.
 > Fin grip: "AR-15 Compliant Fin Grip Mk I - Left Handed Remix" by drstock, after jveta172
 > (thingiverse.com/thing:3015586), CC BY, modified.
+> Accessories: SOPMOD stock by Shanrilivan, Minimalist stock by WarFairy, Phantom flash hider by LTS and 75-round drum by nils
+> (FOSSCAD MEGA PACK v4.8, GPL v3), angled grip by @abrenoch, FTN.2 suppressor.
 > Grenade launcher: "M203 - Airsoft" by De_Biasi8 (thingiverse.com/thing:2112813), CC BY, modified.
 
 Only in the armory app (`armory_extra.glb`, port 5197). Add these to the description if a picture from the armory goes in the video:

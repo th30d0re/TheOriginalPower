@@ -78,6 +78,12 @@
     "source": "connecticut_law"
   },
   {
+    "match": "Let's pause on Elizabeth Prelogar's two sentences",
+    "scene": "options",
+    "workspace": "tests",
+    "source": "docket"
+  },
+  {
     "match": "Let's put the ninety-one-row",
     "scene": "scorecard",
     "workspace": "tests",
@@ -85,13 +91,13 @@
   },
   {
     "match": "Let's run the three filters",
-    "scene": "scorecard",
+    "scene": "timeline",
     "workspace": "tests",
     "source": "docket"
   },
   {
     "match": "Intersect all three filters",
-    "scene": "scorecard",
+    "scene": "timeline",
     "workspace": "tests",
     "source": "docket"
   },

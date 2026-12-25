@@ -29,6 +29,8 @@ export type SceneName =
   | 'map'
   | 'states'
   | 'scorecard'
+  | 'timeline'
+  | 'options'
   | 'trigger'
   | 'bench'
   | 'registry'

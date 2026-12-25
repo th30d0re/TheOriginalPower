@@ -50,6 +50,12 @@ type Props = {
   /** Skip the fit loop so two views that share `half` stay at one scale. */
   lockScale?: boolean;
   kit?: RifleKit | null;
+  /** Moves a part or a kit node away from its place, in model units. */
+  offsets?: Record<string, [number, number, number]>;
+  /** Turns the rifle to this angle in radians. The view then stays still, also when a part lights up. */
+  yaw?: number;
+  /** Draws the base rifle as a dark outline, so the kit parts stand out. */
+  silhouette?: boolean;
 };
 
 const NO_FOCUS: PartFocus[] = [];
@@ -62,6 +68,7 @@ const FIN = new Color('#8eacc6');
 const LINE = new Color('#e8c99b');
 const RED = new Color('#e05252');
 const ALTERNATE = new Color('#4fc3e8');
+const SHADE = new Color('#07090c');
 /** Strength of the highlight. The armory uses the same number. */
 const GLOW = 0.14;
 
@@ -165,7 +172,7 @@ const smooth = (value: number) => {
   return x * x * (3 - 2 * x);
 };
 
-export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, upperSwap = 0, frame = 'legacy', lockScale = false, kit = null}: Props) {
+export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, upperSwap = 0, frame = 'legacy', lockScale = false, kit = null, offsets, yaw: fixedYaw, silhouette = false}: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const rig = useRef<Rig | null>(null);
   const kitRef = useRef(kit);
@@ -287,6 +294,10 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       p.fill.opacity = 1;
       p.line.color.copy(p.lineBase);
       p.line.opacity = p.lineRest;
+      if (silhouette) {
+        p.fill.color.copy(SHADE);
+        p.line.opacity = p.lineRest * 0.4;
+      }
     }
     // The grenade launcher is an extra. It rises onto the rail while a feature names it, and the forward grip makes room.
     const launcher = r.parts.get('launcher');
@@ -386,6 +397,14 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       p.group.rotation.z = turn;
       if (turn) p.group.position.set(FRONT_PIN[0] + dx * Math.cos(turn) - dy * Math.sin(turn), FRONT_PIN[1] + dx * Math.sin(turn) + dy * Math.cos(turn), p.group.position.z);
     }
+    for (const [name, [x, y, z]] of Object.entries(offsets ?? {})) {
+      const p = r.variants.get(partKey(name)) ?? r.parts.get(name);
+      p?.group.position.add(new Vector3(x, y, z));
+    }
+    if (fixedYaw !== undefined) {
+      target.copy(r.center);
+      zoom = 0;
+    }
     if (active?.callout) {
       const block = r.variants.get(partKey(active.callout));
       if (block) {
@@ -416,7 +435,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       zoom = Math.max(zoom, Math.min(1, upperSwap * 1.2));
     }
     const comparing = frame !== 'width' && half !== 4.35;
-    const yaw = frame === 'width' ? 0.16 * Math.sin(ms / 7000) : (comparing ? 0.2 : 0.3) * Math.sin(ms / 7000) - (comparing ? 0 : 0.34);
+    const yaw = fixedYaw !== undefined ? fixedYaw : frame === 'width' ? 0.16 * Math.sin(ms / 7000) : (comparing ? 0.2 : 0.3) * Math.sin(ms / 7000) - (comparing ? 0 : 0.34);
     const pitch = frame === 'width' ? 0.1 + 0.04 * Math.sin(ms / 5200) : 0.16 + 0.05 * Math.sin(ms / 5200);
     const fit = half / (Math.tan((12 * Math.PI) / 180) * r.camera.aspect);
     const floor = frame === 'width' || lockScale ? 0 : (comparing ? 0 : 2.05) / Math.tan((12 * Math.PI) / 180);
@@ -453,7 +472,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       canvas.current.dataset.shown = [...r.variants].filter(([, part]) => part.group.visible).map(([name]) => name).join(' ');
     }
     r.renderer.render(r.scene, r.camera);
-  }, [ms, focus, ready, half, upperSwap, frame, lockScale, width, height]);
+  }, [ms, focus, ready, half, upperSwap, frame, lockScale, width, height, offsets, fixedYaw, silhouette]);
 
   return <canvas ref={canvas} data-model-ready={ready ? '1' : '0'} width={width} height={height} style={{width, height, display: 'block'}} />;
 }
