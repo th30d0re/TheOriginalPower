@@ -609,14 +609,14 @@
     },
     "54c52011-8503-4aaf-9915-4f3f5e257033": {
       "status": "done",
-      "by": "The line now starts 'Let's stop right on that sentence.'",
-      "at": "2026-12-25T13:06:22-05:00",
+      "by": "First repair went into the wrong line (e3c9ff). Corrected in bd582e and 86255dc3. (fix_37)",
+      "at": "2026-12-25T15:17:57-05:00",
       "textHash": "0f1eee6c"
     },
     "24023190-d341-4791-a4ad-019a3a5d9e4b": {
       "status": "done",
-      "by": "Re-recorded the sentence 'The only constitutional right to self-protection on the board...'",
-      "at": "2026-12-25T13:06:22-05:00",
+      "by": "First repair went into the wrong line (e3c9ff). Corrected in bd582e and 86255dc3. (fix_37)",
+      "at": "2026-12-25T15:17:57-05:00",
       "textHash": "4ba72779"
     },
     "6de4efc2-cf8a-4a07-beb2-85746e61c451": {
@@ -624,6 +624,24 @@
       "by": "The pause after 'Second Amendment' went from 0.37 to 0.14 seconds.",
       "at": "2026-12-25T13:06:22-05:00",
       "textHash": "68f6572a"
+    },
+    "80051038-a7f7-45fe-bf52-6d2ebb454cf4": {
+      "status": "done",
+      "by": "Bd582e now opens 'Let's stop right on that sentence'. The extra copy in e3c9ff is removed. (fix_37)",
+      "at": "2026-12-25T15:17:42-05:00",
+      "textHash": "2e0d7607"
+    },
+    "f508b9bd-b0cd-4889-8d7e-ba996a1954c1": {
+      "status": "done",
+      "by": "First two sentences of 86255dc3 recorded again; 'readings of her sentence' is clear. (fix_37)",
+      "at": "2026-12-25T15:17:42-05:00",
+      "textHash": "5dd963cd"
+    },
+    "90ae318e-da55-4060-884e-a190057ac477": {
+      "status": "done",
+      "by": "'the ban removes' in e3c9ff17 recorded again with one s; stutter check 0. (fix_37)",
+      "at": "2026-12-25T15:17:42-05:00",
+      "textHash": "d9bab6ed"
     }
   }
 }
