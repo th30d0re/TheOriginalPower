@@ -11,19 +11,22 @@ export function payloadSummary(payload:unknown):string{
  if(!keys.length)return 'object (no keys)';
  return keys.slice(0,6).map(k=>{const v=o[k];const t=v===null?'null':Array.isArray(v)?`array(${v.length})`:typeof v;return `${k}: ${t}`;}).join(' · ')+(keys.length>6?` · +${keys.length-6} more`:'');
 }
+/** A highlighted passage as it stands in a note, with the line it comes from. */
+export const quoteLine=(q:{text:string;who:string;at:string})=>`"${q.text.replace(/[\s,;:]+$/,'')}" (${q.who}, ${q.at})`;
 export type Project={version:1;notes:Note[];slides:Slide[]};
 export const empty:Project={version:1,notes:[],slides:[]};
 export function turnIndex(turns:Turn[],time:number){let lo=0,hi=turns.length;while(lo<hi){const mid=(lo+hi)>>>1;if(turns[mid].start<=time)lo=mid+1;else hi=mid;}return lo-1;}
 export function turnAt(turns:Turn[],time:number){const t=turns[turnIndex(turns,time)];return t&&time<t.end?t:undefined;}
 export const slideAt=(slides:Slide[],time:number)=>slides.find(s=>s.in<=time&&time<=s.out);
 export function clock(t:number){t=Math.max(0,Math.floor(t));return `${Math.floor(t/3600)}:${String(Math.floor(t/60)%60).padStart(2,'0')}:${String(t%60).padStart(2,'0')}`;}
-export type Action={type:'add';note:Note}|{type:'promote';id:string;slideId:string}|{type:'edit';slide:Slide}|{type:'delete';id:string}|{type:'deleteNote';id:string}|{type:'move';id:string;delta:number};
+export type Action={type:'add';note:Note}|{type:'promote';id:string;slideId:string}|{type:'edit';slide:Slide}|{type:'delete';id:string}|{type:'deleteNote';id:string}|{type:'append';id:string;text:string}|{type:'move';id:string;delta:number};
 export function reducer(p:Project,a:Action):Project{
  switch(a.type){
  case 'add':return {...p,notes:[...p.notes,a.note]};
  case 'promote':{const n=p.notes.find(n=>n.id===a.id);if(!n)return p;return {...p,slides:[...p.slides,{id:a.slideId,kind:'commentary',title:'Interjection',body:n.text,cite:'',refs:[],in:n.time,out:n.time+8,mode:'pause-tape',source_note_id:n.id}]};}
  case 'edit':return {...p,slides:p.slides.map(s=>s.id===a.slide.id?a.slide:s)};
  case 'delete':return {...p,slides:p.slides.filter(s=>s.id!==a.id)};
+ case 'append':return {...p,notes:p.notes.map(n=>n.id===a.id?{...n,text:`${n.text}\n\n${a.text}`}:n)};
  case 'deleteNote':return {...p,notes:p.notes.filter(n=>n.id!==a.id)};
  case 'move':{const slides=[...p.slides],i=slides.findIndex(s=>s.id===a.id),j=i+a.delta;if(i<0||j<0||j>=slides.length)return p;[slides[i],slides[j]]=[slides[j],slides[i]];return {...p,slides};}
  }

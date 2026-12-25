@@ -6,7 +6,7 @@ import {
 } from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
-export type PartName = 'lower' | 'upper' | 'barrel' | 'muzzle' | 'shroud' | 'stock' | 'tube' | 'grip' | 'magazine' | 'wood' | 'action' | 'foregrip' | 'launcher';
+export type PartName = 'lower' | 'upper' | 'barrel' | 'muzzle' | 'shroud' | 'stock' | 'tube' | 'grip' | 'magazine' | 'wood' | 'action' | 'foregrip' | 'launcher' | 'gasTube' | 'rearSight';
 
 /** One feature on screen. `level` runs 0 to 1 as it arrives and back to 0 as it leaves. */
 export type PartFocus = {
@@ -149,13 +149,15 @@ function adopt(mesh: Mesh, base: Color, edge = 42, lineColor = LINE, lineRest = 
 }
 
 /** An exterior rifle model. The picture depends only on the input props. */
-const UPPER_PARTS = new Set<PartName>(['upper', 'barrel', 'shroud', 'muzzle', 'foregrip']);
+const UPPER_PARTS = new Set<PartName>(['upper', 'barrel', 'shroud', 'muzzle', 'foregrip', 'gasTube', 'rearSight']);
 const SHORT_UPPER: Partial<Record<PartName, {scaleX: number; shiftX: number}>> = {
   upper: {scaleX: 1, shiftX: 0},
   shroud: {scaleX: 0.78, shiftX: -0.396},
   barrel: {scaleX: 0.7, shiftX: -0.54},
   muzzle: {scaleX: 1, shiftX: 1.003}, // tuned to the barrel of ar15_dd.glb (the barrel scales about x=0)
   foregrip: {scaleX: 1, shiftX: 0.42},
+  gasTube: {scaleX: 0.7, shiftX: -0.54},
+  rearSight: {scaleX: 1, shiftX: 0},
 };
 
 const smooth = (value: number) => {
@@ -377,7 +379,7 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
     // Everything above the seam turns as one piece about the front pin.
     const turn = OPEN_ANGLE * (active?.open ?? 0);
     for (const [name, p] of [...r.parts, ...r.variants]) {
-      if (!/^(upper|barrel|shroud|muzzle|gasTube|sling)/.test(name)) continue;
+      if (!/^(upper|barrel|shroud|muzzle|gasTube|rearSight|sling)/.test(name)) continue;
       const {x, y} = p.group.position;
       const dx = x - FRONT_PIN[0];
       const dy = y - FRONT_PIN[1];

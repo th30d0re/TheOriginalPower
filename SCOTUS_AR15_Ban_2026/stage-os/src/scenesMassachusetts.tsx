@@ -52,7 +52,7 @@ export function MassachusettsScene({interjection, ms, words, tokens}: Props) {
     partsUrl: import.meta.env.BASE_URL + PARTS_URL,
     nodes: [
       ...(swapped(stockAt) ? ['stock.featureless'] : []),
-      ...(swapped(threadAt) ? ['barrel.16', 'muzzle.brakePinned', 'gasTube', 'sling.side'] : []),
+      ...(swapped(threadAt) ? ['barrel.16', 'muzzle.brakePinned', 'sling.side'] : []),
       ...(ms >= lockAt ? ['magLock.open', 'magazine.10'] : []),
     ],
     hide: [

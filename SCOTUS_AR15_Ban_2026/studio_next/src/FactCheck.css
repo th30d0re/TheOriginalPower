@@ -178,3 +178,21 @@
 .fc-mark.fc-opinion {
   text-decoration: underline dotted var(--cyan) 2px;
 }
+/* "Add to a note": the open notes, in the highlight popup. */
+.fc-note-list {
+  width: min(340px, 80vw);
+  max-height: min(300px, 45vh);
+  margin: 0.3rem 0 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.fc-note-list button {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

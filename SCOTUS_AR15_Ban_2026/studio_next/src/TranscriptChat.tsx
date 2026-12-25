@@ -15,7 +15,7 @@ import {BubbleText} from './bubbleText';
 import {type EditTimeline, editToSource, sourceToEdit} from './edit';
 import {type FcClaim} from './fcClaims';
 import {noteState, openCount} from './noteStatus';
-import {useNoteStatus} from './useNoteStatus';
+import type {useNoteStatus} from './useNoteStatus';
 import {activeFocusVisible, findActiveChatMessage, scrollMessageIntoChat, selectingInChat} from './chatFollowScroll';
 
 async function centerInScroller(el: HTMLElement) {
@@ -47,6 +47,8 @@ type Props = {
   hostSpoken: number;
   activeSpeaker: string | null;
   chatSnapEpoch: number;
+  /** Done marks of the notes, shared with the highlight menu. */
+  noteMarks: ReturnType<typeof useNoteStatus>;
   onOpenBug: (id: string) => void;
 };
 
@@ -521,7 +523,7 @@ export function TranscriptChat(props: Props) {
   const lastFollowIndex = useRef(activeTurnIndex);
   const [search, setSearch] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
-  const {status: noteStatus, setMark} = useNoteStatus();
+  const {status: noteStatus, setMark} = props.noteMarks;
   const [hideDone, setHideDone] = useState(() => localStorage.getItem('argument-studio:hide-done-notes') === '1');
   const [openAt, setOpenAt] = useState(0);
   const notesOpen = openCount(project.notes, noteStatus);

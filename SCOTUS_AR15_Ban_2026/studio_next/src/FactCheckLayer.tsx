@@ -4,16 +4,25 @@ import React, {useEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import {type Selection} from './FactCheck';
 import {expandSelectionToWords} from './selectionWords';
+import type {Note} from './model';
+
+/** The highlighted words and the line they stand in (`turn-12`, or `ix-` and a line id). */
+export type NotePick = Selection & {lineId: string};
 
 type Props = {
   open: boolean;
   onOpen: (selection: Selection) => void;
   onBubble: (at: {x: number; y: number} | null) => void;
   spokenLine: (id: string) => string | undefined;
+  /** Open notes, nearest to the playhead first. Leave out to hide the note buttons. */
+  notes?: {note: Note; clock: string}[];
+  onNewNote?: (pick: NotePick) => void;
+  onAddToNote?: (pick: NotePick, id: string) => void;
 };
 
-export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
-  const [pick, setPick] = useState<Selection | null>(null);
+export function FactCheckLayer({open, onOpen, onBubble, spokenLine, notes, onNewNote, onAddToNote}: Props) {
+  const [pick, setPick] = useState<NotePick | null>(null);
+  const [choosing, setChoosing] = useState(false);
   const [at, setAt] = useState<React.CSSProperties | null>(null);
   const last = useRef<HTMLElement | null>(null);
   const shown = useShown();
@@ -21,6 +30,7 @@ export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
   useEffect(() => {
     const close = () => {
       setPick(null);
+      setChoosing(false);
       setAt(null);
       onBubble(null);
     };
@@ -50,12 +60,14 @@ export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
       const spoken = spokenLine(id);
       const text = spoken ? toSpoken(spoken, shown[id], picked) : picked;
       last.current = document.activeElement as HTMLElement;
-      const selection: Selection = {
+      const selection: NotePick = {
+        lineId: n.dataset.fcId ?? '',
         text,
         speaker: n.dataset.fcSpeaker || 'Unknown',
         page_line: n.dataset.fcPage,
         context: n.textContent || '',
       };
+      setChoosing(false);
       setPick(selection);
       const r = s.getRangeAt(0).getBoundingClientRect();
       const pos = {x: Math.min(innerWidth - 120, Math.max(8, r.left)), y: Math.max(8, r.top - 44)};
@@ -65,7 +77,7 @@ export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
     const req = (e: Event) => {
       const d = (e as CustomEvent).detail as Selection;
       if (!d?.text) return;
-      setPick(d);
+      setPick({...d, lineId: ''});
       onOpen(d);
     };
     window.addEventListener('mouseup', select);
@@ -91,6 +103,13 @@ export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
   }, [open, onBubble]);
 
   if (!pick || open || !at) return null;
+  const done = () => {
+    setPick(null);
+    setChoosing(false);
+    setAt(null);
+    onBubble(null);
+    window.getSelection()?.removeAllRanges();
+  };
   const host = document.querySelector('.window-desktop');
   if (!host) return null;
 
@@ -108,6 +127,27 @@ export function FactCheckLayer({open, onOpen, onBubble, spokenLine}: Props) {
       >
         Fact-check
       </button>
+      {onNewNote && (
+        <button type="button" className="os-btn" onMouseDown={(e) => e.preventDefault()} onClick={() => (onNewNote(pick), done())}>
+          New note
+        </button>
+      )}
+      {onAddToNote && notes && notes.length > 0 && (
+        <button type="button" className="os-btn" aria-expanded={choosing} onMouseDown={(e) => e.preventDefault()} onClick={() => setChoosing((c) => !c)}>
+          Add to a note
+        </button>
+      )}
+      {choosing && onAddToNote && (
+        <ul className="fc-note-list" aria-label="Open notes">
+          {notes?.map(({note, clock}) => (
+            <li key={note.id}>
+              <button type="button" className="os-btn" onMouseDown={(e) => e.preventDefault()} onClick={() => (onAddToNote(pick, note.id), done())}>
+                <b>{clock}</b> {note.text.slice(0, 90)}
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>,
     host,
   );

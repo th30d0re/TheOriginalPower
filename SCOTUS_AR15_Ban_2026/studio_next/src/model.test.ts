@@ -3,6 +3,7 @@ import {
   clock,
   empty,
   exportMarkdown,
+  quoteLine,
   reducer,
   slideAt,
   turnAt,
@@ -77,6 +78,8 @@ describe('reducer', () => {
   });
 
   it('promote', () => {
+    const added = reducer(reducer(empty, {type: 'add', note}), {type: 'append', id: note.id, text: quoteLine({text: 'any words,', who: 'You', at: '0:55:36'})});
+    expect(added.notes[0].text).toBe(`${note.text}\n\n"any words" (You, 0:55:36)`);
     const withNote = reducer(empty, {type: 'add', note});
     const p = reducer(withNote, {type: 'promote', id: 'n1', slideId: 'sl1'});
     expect(p.slides[0].source_note_id).toBe('n1');

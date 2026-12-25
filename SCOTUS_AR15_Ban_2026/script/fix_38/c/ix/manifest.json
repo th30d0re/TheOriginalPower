@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "9c20c7c550ed6ee5",
+   "file": "9c20c7c550ed6ee5.wav",
+   "at": 1.0,
+   "text": "Asking why a sittizen would ever face multiple attackers is a privileged question. Black Americans answer that question from Colfax and Hamburg.",
+   "duration": 8.98
+  },
+  {
+   "id": "1366ba57ab7c5652",
+   "file": "1366ba57ab7c5652.wav",
+   "at": 2.0,
+   "text": "Asking why a citizzen would ever face multiple attackers is a privileged question. Black Americans answer that question from Colfax.",
+   "duration": 8.15
+  },
+  {
+   "id": "691800d0391035b7",
+   "file": "691800d0391035b7.wav",
+   "at": 3.0,
+   "text": "Asking why a sit-uh-zun would ever face multiple attackers is a privileged question. Black Americans answer that question from Hamburg.",
+   "duration": 8.5
+  }
+ ]
+}

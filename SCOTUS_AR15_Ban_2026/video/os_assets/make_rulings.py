@@ -77,6 +77,10 @@ QUOTES = [
                "greater than that of some items we would classify along with narcotics and hand grenades, cannot "
                "be said to put gun owners sufficiently on notice of the likelihood of regulation to justify "
                "interpreting \u00a7 5861(d) as not requiring proof of knowledge of a weapon\u2019s characteristics."),
+    dict(id="heller580people", case="District of Columbia v. Heller", citation="554 U.S. 570",
+         pdf="heller", pins=[580], opinion_type=OTC + " (Scalia, J.)",
+         quote="What is more, in all six other provisions of the Constitution that mention \u201cthe people,\u201d the term "
+               "unambiguously refers to all members of the political community, not an unspecified subset."),
     dict(id="heller582", case="District of Columbia v. Heller", citation="554 U.S. 570",
          pdf="heller", pins=[582], opinion_type=OTC + " (Scalia, J.)",
          quote="Some have made the argument, bordering on the frivolous, that only those arms in existence in the "

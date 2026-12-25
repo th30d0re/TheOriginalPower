@@ -642,6 +642,66 @@
       "by": "'the ban removes' in e3c9ff17 recorded again with one s; stutter check 0. (fix_37)",
       "at": "2026-12-25T15:17:42-05:00",
       "textHash": "d9bab6ed"
+    },
+    "0296da02-639f-4544-8d7e-d0f8249f66f2": {
+      "status": "done",
+      "by": "Checked all 22 'Next' endings against the clip that follows. Cut the 7 that were wrong. (fix_38)",
+      "at": "2026-12-25T15:33:20-05:00",
+      "textHash": "7d08b16e"
+    },
+    "4494bb62-8f1a-4d6e-87f8-5d4ff6a5dc7a": {
+      "status": "done",
+      "by": "Gas tube and rear sight added to the rifle (ar15_rail.glb, add_sight.py).",
+      "at": "2026-12-25T15:33:20-05:00",
+      "textHash": "b9ef0737"
+    },
+    "02867ea0-3337-4b83-8704-d2244c384231": {
+      "status": "done",
+      "by": "Sentence recorded again. The highlight menu has 'New note' and 'Add to a note'. (fix_38)",
+      "at": "2026-12-25T15:33:20-05:00",
+      "textHash": "eb8a13cd"
+    },
+    "315acdd6-675e-4edd-9634-cb5ebf92845e": {
+      "status": "done",
+      "by": "The line now opens 'Let's stop the tape.' (fix_38)",
+      "at": "2026-12-25T15:33:20-05:00",
+      "textHash": "baf9c0be"
+    },
+    "1a0fdaf4-0e7b-46b3-bb10-b533adf863c1": {
+      "status": "done",
+      "by": "'citizens' had an s sound for the z. Both sentences recorded again. (fix_38)",
+      "at": "2026-12-25T15:33:20-05:00",
+      "textHash": "b1f6b1bc"
+    },
+    "330792e5-febd-4eca-b9a4-6401a0df6bef": {
+      "status": "done",
+      "by": "New line after the parts list at 55:18: Kagan's 'ordinary people' and 'the people' (4d95ae4f, 53.9 s).",
+      "at": "2026-12-25T16:05:47-05:00",
+      "textHash": "5cf9a6b5"
+    },
+    "c9da49db-3384-4ac0-bb8c-338a74897e82": {
+      "status": "done",
+      "by": "New line before the Boston Massacre line: the answer Sauer missed (98cb1a18, 23.9 s).",
+      "at": "2026-12-25T16:05:47-05:00",
+      "textHash": "84d4d7a4"
+    },
+    "fb09ad10-baef-477b-86ef-d43b9c637449": {
+      "status": "done",
+      "by": "One new sentence after the Deacons for Defense (7a1bf6be).",
+      "at": "2026-12-25T16:05:47-05:00",
+      "textHash": "fd3cb3c9"
+    },
+    "282d191b-9043-4fb3-8813-7abf5ddca5b2": {
+      "status": "done",
+      "by": "The sentence is recorded again. Her name is said 'Jamie'.",
+      "at": "2026-12-25T16:05:47-05:00",
+      "textHash": "fb5d1a13"
+    },
+    "1278a2fc-ebf9-4925-9983-be585559b45e": {
+      "status": "done",
+      "by": "Three sentences recorded again. Each \"or\" is louder than the line, and \"dangerous ... or\" has a pause (fix_40).",
+      "at": "2026-12-25T17:57:25-05:00",
+      "textHash": "415d1891"
     }
   }
 }

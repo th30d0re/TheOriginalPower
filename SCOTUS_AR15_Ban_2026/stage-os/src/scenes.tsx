@@ -1440,6 +1440,8 @@ function inferDock(text: string, spoken = '', sentenceText = '', heard = '') {
       // He names the page, so show that page.
       (term === 'Heller' && /page five ninety-seven|page 597/i.test(sentenceText) ? rulings.find((row) => row.id === 'heller597') : undefined) ??
       (term === 'Heller' && /page five ninety-eight/i.test(spoken) ? rulings.find((row) => row.id === 'heller598') : undefined) ??
+      // Batch 36: "all members of the political community" is 554 U.S. at 580.
+      (term === 'Heller' && /members of the political community/i.test(sentenceText) ? rulings.find((row) => row.id === 'heller580people') : undefined) ??
       (term === 'Caetano' ? rulings.find((row) => row.id === caetanoPage(sentenceText, heard)) : undefined) ??
       // Cargill: the holding (Thomas, at 415), or Alito's concurrence (at 429) when the line names Alito or the concurrence.
       (term === 'Cargill' ? rulings.find((row) => row.id === (/concurrence|Alito/i.test(spoken) ? 'cargill429' : 'cargill415')) : undefined) ??
