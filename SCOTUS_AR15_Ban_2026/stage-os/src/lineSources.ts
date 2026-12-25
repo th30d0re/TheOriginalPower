@@ -188,6 +188,54 @@ export const lineSources: readonly LineSourceRule[] = [
       {source: 'saint_domingue_1802', cue: 'Napoleon sent an army'},
     ],
   },
+  {
+    match: "Earlier, Sauer explained how machine guns came to be banned",
+    sources: [
+      {source: "argument_transcript", cue: "Earlier, Sauer explained"},
+      {source: "bruen_italian_brief", cue: "In nineteen eleven"},
+      {source: "cong_record_1924", cue: "In nineteen twenty-four"},
+      {source: "king_permit_1956", cue: "In nineteen fifty-six"},
+    ],
+  },
+  {
+    match: "Now follow the violence",
+    sources: [
+      {source: "nfa_report_1934", cue: "The committee report gave"},
+      {source: "redlining_2024", cue: "Government redlining helped"},
+    ],
+  },
+  {
+    match: "Here's the bait and switch",
+    sources: [
+      {source: "nfa_hearing_1934", cue: "Here's the bait"},
+      {source: "nfa_report_1934", cue: "Before the bill passed"},
+      {source: "sugarmann_1988", cue: "Fifty-four years later"},
+    ],
+  },
+  {
+    match: "Now look at the power they used",
+    sources: [
+      {source: "nfa_hearing_1934", cue: "Now look at"},
+    ],
+  },
+  {
+    match: "That tax is now undoing the law",
+    sources: [
+      {source: "crs_nfa_2026", cue: "That tax is"},
+    ],
+  },
+  {
+    match: "Then came the freeze",
+    sources: [
+      {source: "cong_record_1986", cue: "Then came"},
+    ],
+  },
+  {
+    match: "Courts have upheld that ban under Congress's power",
+    sources: [
+      {source: "rybar_1996", cue: "Courts have upheld"},
+    ],
+  },
 ];
 
 export function lineSourceAt(

@@ -141,7 +141,7 @@
   },
   {
     "id": "declaration",
-    "label": "National Archives, Declaration transcript",
+    "label": "National Archives, Dunlap broadside and Declaration transcript",
     "url": "https://www.archives.gov/founding-docs/declaration-transcript"
   },
   {
@@ -368,5 +368,60 @@
     "id": "ct_53a_35a",
     "label": "Connecticut General Statutes § 53a-35a, prison terms",
     "url": "https://www.cga.ct.gov/current/pub/chap_952.htm#sec_53a-35a"
+  },
+  {
+    "id": "fbi_ehd_2019",
+    "label": "FBI, murder victims by weapon, 2019, Table 8",
+    "url": "https://ucr.fbi.gov/crime-in-the-u.s/2019/crime-in-the-u.s.-2019/tables/expanded-homicide-data-table-8.xls"
+  },
+  {
+    "id": "bruen_italian_brief",
+    "label": "Bruen brief on Marino Rossi, pages 24 to 26",
+    "url": "https://www.supremecourt.gov/DocketPDF/20/20-843/184048/20210715164037596_Brief.pdf"
+  },
+  {
+    "id": "cong_record_1924",
+    "label": "Congressional Record, March 11, 1924",
+    "url": "https://www.congress.gov/68/crecb/1924/03/11/GPO-CRECB-1924-pt4-v65-14.pdf"
+  },
+  {
+    "id": "king_permit_1956",
+    "label": "Fact check: King denied a pistol permit, 1956",
+    "url": "https://ca.news.yahoo.com/fact-check-posts-martin-luther-130000581.html"
+  },
+  {
+    "id": "nfa_report_1934",
+    "label": "Senate Report 73-1444, 1934, with the House report",
+    "url": "https://www.finance.senate.gov/imo/media/doc/Spt73-1444.pdf"
+  },
+  {
+    "id": "nfa_hearing_1934",
+    "label": "National Firearms Act hearings, 1934",
+    "url": "https://books.google.com/books?id=8AsvAAAAMAAJ"
+  },
+  {
+    "id": "redlining_2024",
+    "label": "Redlining and firearm deaths, 202 cities, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38648643/"
+  },
+  {
+    "id": "sugarmann_1988",
+    "label": "Sugarmann, Assault Weapons, 1988, conclusion",
+    "url": "https://web.archive.org/web/2015/http://www.vpc.org/studies/awaconc.htm"
+  },
+  {
+    "id": "crs_nfa_2026",
+    "label": "Congressional Research Service on the NFA, 2026",
+    "url": "https://archive.org/details/crs-if13353.2"
+  },
+  {
+    "id": "cong_record_1986",
+    "label": "Congressional Record, April 10, 1986",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt5/pdf/GPO-CRECB-1986-pt5-8-1.pdf"
+  },
+  {
+    "id": "rybar_1996",
+    "label": "United States v. Rybar, 3d Cir. 1996",
+    "url": "https://law.resource.org/pub/us/case/reporter/F3/103/103.F3d.273.95-3185.html"
   }
 ]

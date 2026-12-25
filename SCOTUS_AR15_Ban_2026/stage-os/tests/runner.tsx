@@ -16,6 +16,7 @@ import rulingRows from '../src/rulings.json';
 import {normalizedWords} from '../src/timing';
 import './sources2A.test';
 import './policeScar.test';
+import './batch31.test';
 import './armoryRules.test';
 import './armoryScene.test';
 import './framersQuotes.test';

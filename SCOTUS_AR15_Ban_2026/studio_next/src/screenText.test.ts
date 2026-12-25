@@ -74,7 +74,9 @@ test('every line has a screen form; cardinals are digits; ordinals stay words ex
     expect(screen).not.toMatch(/\btwo 1849\b/);
     expect(screen).not.toMatch(/\b14th Amendment\b/);
     expect(screen).not.toMatch(/-fifteen|-sixteen/);
-    for (const tok of row) {
+    for (const [k, tok] of row.entries()) {
+      // The law's name, not a count.
+      if (tok === 'One' && row.slice(k + 1, k + 4).join(' ').startsWith('Big Beautiful Bill')) continue;
       if (!tok || tok === 'Five-Seven') continue;
       const bare = tok.replace(/^[^\p{L}\p{N}.]+|[^\p{L}\p{N}]+$/gu, '');
       if (!bare || bare === 'Five-Seven') continue;
@@ -93,4 +95,5 @@ test('every line has a screen form; cardinals are digits; ordinals stay words ex
   expect(joined).toMatch(/Fourteenth Amendment/);
   expect(joined).toMatch(/nineteenth-century|eighteenth-century/);
   expect(joined).toMatch(/December 2,/);
+  expect(joined).toMatch(/One Big Beautiful Bill cut it from \$200 to \$0/);
 });

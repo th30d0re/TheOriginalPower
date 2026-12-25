@@ -552,6 +552,24 @@
       "by": "New spoken line 751ce4f3 at 23:13 states the switch, with no claim about her reason (batch 30).",
       "at": "2026-12-17T12:54:31-05:00",
       "textHash": "5f1b5569"
+    },
+    "606c1f5b-fa2d-4c29-b762-14b0bc0d31f8": {
+      "status": "done",
+      "by": "Replaced 'militia efficiency' with the clean take of the same words from 2:16:48. Phonemes, Whisper and the stutter check are clean.",
+      "at": "2026-12-25T11:01:19-05:00",
+      "textHash": "b6403432"
+    },
+    "d9fa1bf6-da4d-4781-8797-78681993538a": {
+      "status": "done",
+      "by": "The Dunlap broadside (National Archives) now opens when the Declaration is named. The quoted lines highlight as they are read.",
+      "at": "2026-12-25T11:01:19-05:00",
+      "textHash": "48bc84ae"
+    },
+    "cb83c238-ee01-4b1f-b058-e281bfaa2437": {
+      "status": "done",
+      "by": "The voice said 'I twill trace'. Spliced in the clean 'will' from 'We will play' in the same take. The extra t sound is gone; Whisper and the stutter check are clean.",
+      "at": "2026-12-25T11:05:34-05:00",
+      "textHash": "23c7388a"
     }
   }
 }

@@ -1,5 +1,6 @@
 import React from 'react';
-import {Cell, Column, Desktop, FitText, Window, WindowStack} from './primitives';
+import {Cell, Column, Desktop, FitText, RulingPage, Window, WindowStack} from './primitives';
+import {sourceById} from './config';
 import {phraseAt} from './scenesFeatures';
 import type {Interjection, WordInterval} from './types';
 
@@ -144,6 +145,73 @@ export function TaylorPhotoScene({ms, enterAt = 0}: Props & {enterAt?: number}) 
               <FitText scene="taylor-photo" text={TAYLOR_CREDIT} maxWidth={780} maxHeight={40} size={28} family="mono" weight={400} lineHeight={1.2} className="dock-subtitle" />
             </Cell>
           </Column>
+        </Window>
+      </WindowStack>
+    </Desktop>
+  );
+}
+
+// Top half of the Dunlap broadside, 2969 x 1800 px. National Archives 301682, public domain.
+const DECLARATION_SRC = `${import.meta.env.BASE_URL}assets/photos/declaration_dunlap.webp`;
+const DECLARATION_W = 2969;
+const DECLARATION_H = 1800;
+const DECLARATION_VIEW: [number, number, number, number] = [300, 880, 2380, 760];
+const DECLARATION_CREDIT = 'Dunlap broadside, July 4, 1776 · National Archives';
+const box = (x1: number, y1: number, x2: number, y2: number) => [
+  x1 / DECLARATION_W,
+  y1 / DECLARATION_H,
+  x2 / DECLARATION_W,
+  y2 / DECLARATION_H,
+];
+/** "when a long Train of Abuses and Usurpations, pursu-" / "ing invariably ... such Government," */
+const DECLARATION_LINE_1 = box(1864, 1216, 2652, 1252);
+const DECLARATION_LINE_2 = box(332, 1252, 2652, 1289);
+
+/** The page he quotes from. Opens when he names it and stays until the quote ends. */
+export function declarationStart(
+  interjection: Interjection,
+  tokens: string[],
+  words: WordInterval[],
+  ms: number,
+): number | null {
+  if (!interjection.text.startsWith('We keep running into the common-use bug from Roberts')) return null;
+  const from = phraseAt(tokens, words, 'The Declaration of Independence sets');
+  const to = phraseAt(tokens, words, 'If these rifles are rarely fired');
+  if (!Number.isFinite(from) || !Number.isFinite(to)) return null;
+  return ms >= from && ms < to ? from : null;
+}
+
+export function DeclarationScene({ms, words, tokens, enterAt = 0}: Props & {enterAt?: number}) {
+  const first = phraseAt(tokens, words, 'when a long train');
+  const second = phraseAt(tokens, words, 'invariably the same');
+  const end = phraseAt(tokens, words, 'If these rifles are rarely fired');
+  return (
+    <Desktop
+      workspace="tape"
+      status="National Archives"
+      source={sourceById('declaration')}
+      footerMeta={{
+        eyebrow: 'DOCUMENT · 1776',
+        title: 'The Declaration of Independence',
+        detail: DECLARATION_CREDIT,
+      }}
+    >
+      <WindowStack ms={ms}>
+        <Window slot="full" title="declaration_1776.jpg" enterAt={enterAt} enterMode="snap" active>
+          <Cell id="declaration-page" grow align="center" justify="center" revealAt={enterAt} ms={ms} fadeDuration={400}>
+            <RulingPage
+              src={DECLARATION_SRC}
+              alt="Dunlap broadside of the Declaration of Independence, National Archives"
+              pageWidth={DECLARATION_W}
+              pageHeight={DECLARATION_H}
+              viewBox={DECLARATION_VIEW}
+              ms={ms}
+              bands={[
+                {rects: [DECLARATION_LINE_1], at: first, fill: 'rgba(232, 173, 66, 0.42)', sweepMs: second - first},
+                {rects: [DECLARATION_LINE_2], at: second, fill: 'rgba(232, 173, 66, 0.42)', sweepMs: end - second},
+              ]}
+            />
+          </Cell>
         </Window>
       </WindowStack>
     </Desktop>

@@ -25,9 +25,10 @@ import {
   novotnyStart,
   sources2ASceneAt,
 } from './scenesSources2A';
-import {PoliceScarScene, policeScarStart, TaylorPhotoScene, taylorPhotoStart} from './scenesPhoto';
+import {DeclarationScene, declarationStart, PoliceScarScene, policeScarStart, TaylorPhotoScene, taylorPhotoStart} from './scenesPhoto';
 import {EarlyArmsScene, earlyArmsStart} from './scenesEarlyArms';
 import {FramersQuotesScene} from './scenesFramers';
+import {GunMurdersScene, gunMurdersStart} from './scenesGunMurders';
 import {PistonScene} from './scenesPiston';
 import {WallsScene} from './scenesWalls';
 import {OwnersScene, ownersPart} from './scenesOwners';
@@ -75,6 +76,18 @@ export function StageOS({interjection, ms, words, levels}: StageOSProps) {
     );
   }
 
+  // Before the photo beat, whose 9 s hold runs into the quote.
+  const declarationAt = declarationStart(interjection, sceneProps.tokens, resolvedWords, ms);
+  if (declarationAt !== null) {
+    return (
+      <ManualClock ms={ms} fps={30} interactive>
+        <div className="stage-os" data-scene="declaration" data-ms={Math.round(ms)}>
+          <DeclarationScene {...sceneProps} enterAt={declarationAt} />
+        </div>
+      </ManualClock>
+    );
+  }
+
   const policeScarAt = policeScarStart(interjection, sceneProps.tokens, resolvedWords, ms);
   if (policeScarAt !== null) {
     return (
@@ -103,6 +116,17 @@ export function StageOS({interjection, ms, words, levels}: StageOSProps) {
       <ManualClock ms={ms} fps={30} interactive>
         <div className="stage-os" data-scene="early-arms" data-ms={Math.round(ms)}>
           <EarlyArmsScene {...sceneProps} enterAt={earlyArmsAt} />
+        </div>
+      </ManualClock>
+    );
+  }
+
+  const gunMurdersAt = gunMurdersStart(interjection, sceneProps.tokens, resolvedWords, ms);
+  if (gunMurdersAt !== null) {
+    return (
+      <ManualClock ms={ms} fps={30} interactive>
+        <div className="stage-os" data-scene="gun-murders" data-ms={Math.round(ms)}>
+          <GunMurdersScene {...sceneProps} enterAt={gunMurdersAt} />
         </div>
       </ManualClock>
     );

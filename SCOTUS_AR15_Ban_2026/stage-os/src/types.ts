@@ -39,6 +39,7 @@ export type SceneName =
   | 'msr-chart'
   | 'novotny'
   | 'police-scar'
+  | 'declaration'
   | 'framers-quotes'
   | 'piston'
   | 'walls'

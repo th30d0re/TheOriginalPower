@@ -120,6 +120,34 @@ print(json.dumps(words))
     return [(a, b, c) for a, b, c in raw]
 
 
+def transcribe_pieces(wav: Path) -> list[tuple[str, float, float]]:
+    """Transcribe in 12-20 s pieces cut at pauses. One full pass can skip a passage or loop on a long take."""
+    import tempfile
+
+    with wave.open(str(wav), "rb") as w:
+        params, sr, total = w.getparams(), w.getframerate(), w.getnframes() / w.getframerate()
+        raw, frame = w.readframes(w.getnframes()), w.getsampwidth() * w.getnchannels()
+    peaks = peaks_for_wav(wav)
+    cuts = [0.0]
+    while total - cuts[-1] > 22:
+        lo, hi = int((cuts[-1] + 12) / BUCKET), int((cuts[-1] + 20) / BUCKET)
+        cuts.append(min(range(lo, hi), key=lambda b: sum(peaks[b - 2 : b + 3])) * BUCKET + BUCKET / 2)
+    cuts.append(total)
+    words: list[tuple[str, float, float]] = []
+    with tempfile.TemporaryDirectory() as tmp:
+        for t0, t1 in zip(cuts, cuts[1:]):
+            piece = Path(tmp) / "piece.wav"
+            with wave.open(str(piece), "wb") as out:
+                out.setparams(params)
+                out.writeframes(raw[int(t0 * sr) * frame : int(t1 * sr) * frame])
+            words += [(a, b + t0, c + t0) for a, b, c in transcribe_mlx(piece)]
+    return words
+
+
+def longest_gap(times: list[list[float]]) -> float:
+    return max((b[0] - a[1] for a, b in zip(times, times[1:])), default=0.0)
+
+
 def validate_entry(text: str, times: list[list[float]], clip_dur: float) -> bool:
     words = text.split()
     if len(words) != len(times):
@@ -155,6 +183,9 @@ def main() -> None:
         existing_peaks[iid] = peaks_for_wav(wav)
         w = transcribe_mlx(wav)
         aligned, interp = align_words(it["text"], w, float(dur))
+        if longest_gap(aligned) > 2.5:
+            aligned, interp = align_words(it["text"], transcribe_pieces(wav), float(dur))
+            print(f"  skipped passage: timed again in pieces, longest gap now {longest_gap(aligned):.2f}s", flush=True)
         total_interp += interp
         if not validate_entry(it["text"], aligned, float(dur)):
             print(f"WARN validate failed {iid} words={len(aligned)} script={len(it['text'].split())}", flush=True)

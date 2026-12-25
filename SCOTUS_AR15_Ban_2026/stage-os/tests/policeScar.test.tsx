@@ -44,7 +44,20 @@ assert.doesNotMatch(atBeat, /AR-15|select-fire|semi-auto|semiautomatic/i, 'no AR
 assert.match(atBeat, /data-cell="scar-photo"[^>]*data-hidden="0"/, 'photo cell visible at beat');
 assert.match(atBeat, /fadeDuration|data-fading="1"|data-hidden="0"/, 'fade path present');
 
-const afterHold = renderToStaticMarkup(<StageOS interjection={line} ms={marshalsAt + 9200} words={words} />);
+const quoteAt = phraseMsOf('The Declaration of Independence sets');
+const quoteEnd = phraseMsOf('If these rifles are rarely fired');
+const atQuote = renderToStaticMarkup(<StageOS interjection={line} ms={quoteEnd - 50} words={words} />);
+assert.match(atQuote, /data-scene="declaration"/, 'the quoted document is on screen for the quote');
+assert.match(atQuote, /declaration_dunlap\.webp/, 'the page is the Dunlap broadside');
+assert.match(atQuote, /National Archives/, 'the document has its credit');
+assert.equal((atQuote.match(/rx="3"/g) ?? []).length, 2, 'both quoted lines are highlighted by the end');
+assert.match(
+  renderToStaticMarkup(<StageOS interjection={line} ms={quoteAt + 50} words={words} />),
+  /data-scene="declaration"/,
+  'the document replaces the photo when he names it',
+);
+
+const afterHold = renderToStaticMarkup(<StageOS interjection={line} ms={Math.max(marshalsAt + 9200, quoteEnd + 100)} words={words} />);
 assert.doesNotMatch(afterHold, /data-scene="police-scar"/, 'photo hands back after ~9 s');
 assert.match(afterHold, /data-scene="default"/, 'line returns to default after the beat');
 

@@ -33,7 +33,8 @@ FIXED = [
     (r"\bnine twenty-two g nine", "922(g)(9)"), (r"\bnine twenty-two g eight", "922(g)(8)"), (r"\bg eight\b", "(g)(8)"), (r"\bg nine\b", "(g)(9)"),
     (r"\bfifty-four dash two-twelve and two-thirteen", "54-212 and 213"), (r"\bfifty-three dash two-oh-two-d\b", "53-202d"),
     (r"\btwo eighteen forty-nine\b", "2 1849"), (r"\bnineteen sixty-three to sixty-four", "1963 to 1964"),
-    (r"\bthree quarters\b", "3/4"), (r"\btwo fifths\b", "2/5"), (r"\btwo hundred dollars", "$200"), (r"\btwo-hundred-dollar", "$200"),
+    (r"\bthree quarters\b", "3/4"), (r"\btwo fifths\b", "2/5"), (r"\bOne Big Beautiful Bill", "One Big Beautiful Bill"), (r"\bfrom two hundred dollars to zero", "from $200 to $0"),
+    (r"\b[Tt]wo hundred dollars?\b", "$200"), (r"\btwo-hundred-dollar", "$200"),
     (r"\bnine-millimeter", "9-millimeter"), (r"\bone-year\b", "1-year"), (r"\bfifteens\b", "15s"), (r"\bsixteens\b", "16s"),
 ]
 

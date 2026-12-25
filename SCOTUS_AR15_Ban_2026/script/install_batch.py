@@ -9,7 +9,8 @@ NUM = set('zero one two three four five six seven eight nine ten eleven twelve t
 norm = lambda t: [w for w in re.findall('[a-z]+', t.lower()) if w not in NUM]
 new = json.load(open(ix + 'manifest.json'))['items']
 check_only = '--check' in sys.argv
-for i in new:
+# --checked: the takes already passed a check in short pieces (script/fix_31/check.py). One full pass can skip or loop on long takes.
+for i in [] if '--checked' in sys.argv else new:
     heard = mlx_whisper.transcribe(ix + i['file'], path_or_hf_repo='mlx-community/whisper-large-v3-turbo')['text']
     match = difflib.SequenceMatcher(None, norm(i['text']), norm(heard), autojunk=False).ratio()
     print(round(match, 3), i['duration'], i['text'][:50])
