@@ -50,6 +50,7 @@ _PLATFORM_TITLES = {
     "x": "X Post",
     "youtube": "YouTube Video",
     "tiktok": "TikTok Video",
+    "vimeo": "Vimeo Video",
     "file": "Local File",
 }
 

@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Literal
 from urllib.parse import ParseResult, parse_qs, urlparse
@@ -22,7 +22,7 @@ class UnsupportedSourceError(ValueError):
 @dataclass(frozen=True)
 class Source:
     kind: Literal["url", "file", "dm"]
-    platform: Literal["instagram", "x", "youtube", "tiktok", "file"]
+    platform: Literal["instagram", "x", "youtube", "tiktok", "vimeo", "file"]
     id: str
     url: str | None
     path: str | None
@@ -38,11 +38,13 @@ _X_HOSTS = {"x.com", "www.x.com", "twitter.com", "www.twitter.com", "mobile.twit
 _YOUTUBE_HOSTS = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com"}
 _YOUTUBE_SHORT_HOSTS = {"youtu.be", "www.youtu.be"}
 _TIKTOK_HOSTS = {"tiktok.com", "www.tiktok.com", "m.tiktok.com", "vm.tiktok.com"}
+_VIMEO_HOSTS = {"vimeo.com", "www.vimeo.com", "player.vimeo.com"}
 
 _INSTAGRAM_ID_RE = re.compile(r"^/(?:reel|reels|p|tv)/([A-Za-z0-9_-]+)/?$")
 _X_STATUS_RE = re.compile(r"^/[A-Za-z0-9_]+/status(?:es)?/(\d+)")
 _YOUTUBE_SHORTS_RE = re.compile(r"^/(?:shorts|embed|live|v)/([A-Za-z0-9_-]+)")
 _TIKTOK_VIDEO_RE = re.compile(r"^/@[^/]+/(?:video|photo)/(\d+)")
+_VIMEO_VIDEO_RE = re.compile(r"^/(?:video/)?(\d+)/?$")
 
 
 def parse_source(src: str) -> Source:
@@ -100,7 +102,9 @@ def _parse_url(parsed: ParseResult) -> Source:
         if path == "/watch":
             vid = parse_qs(parsed.query).get("v", [None])[0]
             if vid:
-                return _url_source("youtube", vid, parsed)
+                # The id is in the query, so keep v= and drop the rest.
+                source = _url_source("youtube", vid, parsed)
+                return replace(source, url=f"{source.url}?v={vid}")
         else:
             m = _YOUTUBE_SHORTS_RE.match(path)
             if m:
@@ -113,6 +117,10 @@ def _parse_url(parsed: ParseResult) -> Source:
         m = _TIKTOK_VIDEO_RE.match(path)
         if m:
             return _url_source("tiktok", m.group(1), parsed)
+    elif host in _VIMEO_HOSTS:
+        m = _VIMEO_VIDEO_RE.match(path)
+        if m:
+            return _url_source("vimeo", m.group(1), parsed)
 
     raise UnsupportedSourceError(f"unsupported source URL: {parsed.geturl()}")
 

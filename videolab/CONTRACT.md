@@ -69,7 +69,7 @@ def slug_for(source: Source) -> str
 @dataclass(frozen=True)
 class Source:
     kind: Literal["url", "file", "dm"]
-    platform: Literal["instagram", "x", "youtube", "tiktok", "file"]
+    platform: Literal["instagram", "x", "youtube", "tiktok", "vimeo", "file"]
     id: str
     url: str | None
     path: str | None
@@ -88,6 +88,7 @@ generated filenames consistent with the seven committed `reel_DZtCPIRPT87.*` fil
 | `x.com/user/status/187845…` / `twitter.com/…` | `x` | numeric status id |
 | `youtube.com/watch?v=aqz-KE-bpKQ`, `youtu.be/…` | `youtube` | video id |
 | `tiktok.com/@u/video/123…` | `tiktok` | numeric id |
+| `vimeo.com/123…`, `player.vimeo.com/video/123…` | `vimeo` | numeric id |
 | local path | `file` | first 12 hex of file SHA-256 |
 
 Rules: strip all query strings before extracting an id — Instagram share links carry `?igsh=…`

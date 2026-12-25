@@ -50,7 +50,7 @@ except ImportError:
         parsed = urlparse(src)
         host = parsed.netloc.lower().removeprefix("www.")
         pieces = [piece for piece in parsed.path.split("/") if piece]
-        if host in {"instagram.com", "youtube.com", "youtu.be", "x.com", "twitter.com", "tiktok.com"}:
+        if host in {"instagram.com", "youtube.com", "youtu.be", "x.com", "twitter.com", "tiktok.com", "vimeo.com"}:
             platform = "x" if host in {"x.com", "twitter.com"} else "youtube" if host in {"youtube.com", "youtu.be"} else host.split(".")[0]
             if host == "youtube.com" and parsed.path == "/watch":
                 source_id = parse_qs(parsed.query).get("v", [""])[0]
@@ -147,6 +147,7 @@ def _cookie_domain(source: Source) -> str:
         "youtube": "youtube.com",
         "x": "x.com",
         "tiktok": "tiktok.com",
+        "vimeo": "vimeo.com",
     }.get(source.platform, source.platform)
 
 

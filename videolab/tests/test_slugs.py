@@ -38,6 +38,7 @@ def test_youtube_variants() -> None:
     src = parse_source("https://www.youtube.com/watch?v=aqz-KE-bpKQ&t=42s")
     assert src.platform == "youtube"
     assert src.id == "aqz-KE-bpKQ"
+    assert src.url == "https://www.youtube.com/watch?v=aqz-KE-bpKQ"
     assert parse_source("https://youtu.be/aqz-KE-bpKQ?si=xyz").id == "aqz-KE-bpKQ"
     assert parse_source("https://www.youtube.com/shorts/aqz-KE-bpKQ").id == "aqz-KE-bpKQ"
 
@@ -48,9 +49,18 @@ def test_tiktok_video() -> None:
     assert src.id == "7312345678901234567"
 
 
+def test_vimeo_video() -> None:
+    for url in ("https://vimeo.com/19185561", "https://player.vimeo.com/video/19185561?h=ab"):
+        src = parse_source(url)
+        assert src.platform == "vimeo"
+        assert src.id == "19185561"
+
+
 def test_unknown_host_raises() -> None:
     with pytest.raises(UnsupportedSourceError):
-        parse_source("https://vimeo.com/12345")
+        parse_source("https://example.com/12345")
+    with pytest.raises(UnsupportedSourceError):
+        parse_source("https://vimeo.com/channels/staffpicks")
     with pytest.raises(UnsupportedSourceError):
         parse_source("https://www.instagram.com/explore/")
 
