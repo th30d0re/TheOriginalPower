@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "6bf72ff4230c33e8",
+   "file": "6bf72ff4230c33e8.wav",
+   "at": 1.0,
+   "text": "Let's stop the tape right there. Did you hear what Elizabeth Prelogar just said?",
+   "duration": 4.71
+  },
+  {
+   "id": "51dd58e87f803e68",
+   "file": "51dd58e87f803e68.wav",
+   "at": 2.0,
+   "text": "Let's stop the tape right there. Did you hear what Elizabeth Prelogar just said? Justice Alito asked one plain question.",
+   "duration": 7.36
+  }
+ ]
+}

@@ -5,7 +5,7 @@ Oral Argument (00:00)
 
 Emmanuel Theodore (00:32)
 <!-- VISUAL: bug:BUG-05 -->
-[emphasis] Stop the tape right there. [pause:800ms] Did you hear what Elizabeth Prelogar just said? Justice Alito asked one plain question. Do ordinary hunting rifles also penetrate Kevlar vests? Prelogar hedged, saying she thinks they potentially can. Then she pivoted straight to magazine size, saying most hunting rifles carry a fixed three- to five-round magazine. <!-- SOURCE: transcript/official_aligned.json#122:22-123:3 --> <!-- SOURCE: analysis/precedent_bugs.md#bug-05 -->
+[emphasis] Let's stop the tape right there. [pause:800ms] Did you hear what Elizabeth Prelogar just said? Justice Alito asked one plain question. Do ordinary hunting rifles also penetrate Kevlar vests? Prelogar hedged, saying she thinks they potentially can. Then she pivoted straight to magazine size, saying most hunting rifles carry a fixed three- to five-round magazine. <!-- SOURCE: transcript/official_aligned.json#122:22-123:3 --> <!-- SOURCE: analysis/precedent_bugs.md#bug-05 -->
 
 Emmanuel Theodore (00:51)
 <!-- VISUAL: statutes -->

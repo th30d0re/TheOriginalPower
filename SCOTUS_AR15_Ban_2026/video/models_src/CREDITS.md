@@ -14,6 +14,7 @@ Outside parts only. Every .glb that `stage-os/src` loads is covered here (checke
 | A2 carry handle (`carryHandle.a2`) | "Printable Carry Handle and FSB" (STEP), ReadMe dated 3-27-25 | SCSM | see its ReadMe |
 | Muzzle brake (`muzzle.brake`, `muzzle.brakePinned`) | "5.56/.223 Muzzle Brake", FOSSCAD MEGA PACK v4.8 (Ishikawa) | FOSSCAD; the ReadMe names no author | pack licence: GPL v3. Changed: weld spot added on the pinned version |
 | Accessories in the "all kinds of varieties" scenes (`ar15_options.glb`, built by `build_options.py`) | parts above, plus: Waffle Mag 2.0, 20 and 40 rounds; SOPMOD stock; Minimalist stock; Phantom flash hider; 75-round drum; angled grip; FTN.2 mini suppressor | Spooky (Det_Disp); Shanrilivan; WarFairy; LTS; nils; @abrenoch; FTN.2 names no author | the stocks, flash hider and drum are from FOSSCAD MEGA PACK v4.8 (GPL v3); angled grip and suppressor state no licence |
+| 5-round magazine, cut open (`ar15_block5.glb`, built by `build_block5.py`) | body: the rifle's own 30-round magazine; follower: same magazine set (Deterrence Dispensed); the block, the spring and the cartridges are simple shapes made here | Deterrence Dispensed | as `ar15_dd.glb` |
 | Mini-14 (`mini14.glb`) | Blend Swap 68521 | 7bdidkw | page says CC0 and also "fan art, no commercial use"; the video is not monetized |
 
 Draft text for the description:

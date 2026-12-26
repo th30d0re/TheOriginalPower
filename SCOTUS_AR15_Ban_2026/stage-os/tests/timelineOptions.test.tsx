@@ -4,6 +4,7 @@ import {renderToStaticMarkup} from 'react-dom/server';
 import {StageOS} from '../src/StageOS';
 import {CAROUSEL, carouselAt, FLASH, flashAt, FLASH_MS} from '../src/scenesOptions';
 import {DOTS, TIMELINE_SETS, TIMELINE_W} from '../src/scenesTimeline';
+import {FEATURE_SETS} from '../src/scenesFeatures';
 import {normalizedWords} from '../src/timing';
 
 // Timeline: the numbers on screen are the numbers in the data, and no dot hides another.
@@ -33,4 +34,13 @@ const html = (ms: number) => renderToStaticMarkup(<StageOS interjection={line} m
 const seen = Array.from({length: 40}, (_, i) => html(i * 500));
 assert.ok(seen.some((h) => h.includes('data-options="flash"')) && seen.some((h) => h.includes('data-options="carousel"')), 'both scenes play');
 assert.doesNotMatch(seen[39], /data-options/, 'the comparison goes back to the spoken words');
+
+// The 5-round magazine is the 30-round body with a block, cut open. It is never the squeezed model that clipped.
+const laws = {id: 'sample-laws', duration: 32, text: "Now let's read the two laws before the Supreme Court. Neither law sets a bore-size threshold. Both laws ban an AR-fifteen even with a five-round magazine."};
+const lawWords = normalizedWords(laws);
+const lawHtml = (ms: number) => renderToStaticMarkup(<StageOS interjection={laws} ms={ms} words={lawWords} />);
+assert.match(lawHtml(31000), /30-round body, blocked at 5/);
+assert.ok(Object.values(FEATURE_SETS).flat().every((f) => !f.part?.startsWith('magazine') || !f.scaleY), 'no squeezed magazine');
+assert.ok(FEATURE_SETS["Now let's read the two laws"].some((f) => f.cut));
+
 console.log('timeline and accessory scenes ok');

@@ -1,7 +1,7 @@
 import React from 'react';
 import {sourceById} from './config';
 import {Cell, Column, Desktop, FitText, Row, Window, WindowStack} from './primitives';
-import {Rifle3D, type PartFocus, type PartName} from './rifle3d';
+import {Rifle3D, type PartFocus, type PartName, type RifleKit} from './rifle3d';
 import {normalizeToken, textWords} from './timing';
 import type {Interjection, Source, WordInterval} from './types';
 
@@ -19,6 +19,8 @@ type Feature = {
   /** Other parts shown with it, such as a part the wording does not fit. */
   also?: Omit<PartFocus, 'level'>[];
   note?: string;
+  /** Swap the magazine for the 30-round body that a block limits to 5 rounds, cut open. */
+  cut?: boolean;
   /** Keep the part up this long, also when the next feature has started. */
   hold?: number;
 };
@@ -41,7 +43,8 @@ export const FEATURE_SETS: Record<string, Feature[]> = {
     {say: 'detachable magazine', law: 'Connecticut', label: 'detachable magazine', ...MAGAZINE},
     {say: 'pistol grip', law: 'Connecticut', label: 'pistol grip', ...GRIP},
     {say: 'flash suppressor', law: 'Connecticut', label: 'flash suppressor', ...MUZZLE},
-    {say: 'five-round magazine', law: 'Both laws', label: 'AR-15 with 5 rounds', part: 'magazine', scaleY: 0.45, note: 'still banned'},
+    // Starts four seconds early, so there is time to read the cut-open magazine.
+    {say: 'Both laws ban', law: 'Both laws', label: 'AR-15 with 5 rounds', cut: true, note: 'still banned'},
   ],
   "Now let's check the two statutes": [
     {say: 'magazine over ten rounds', law: 'Cook County', label: 'takes over 10 rounds', ...MAGAZINE},
@@ -103,6 +106,11 @@ FEATURE_SETS["Let's listen to Justice Kagan's phrase"] = [
   {say: 'a barrel shroud', law: 'The features', label: 'barrel shroud', ...SHROUD},
 ];
 
+const BLOCK5_URL = import.meta.env.BASE_URL + 'assets/models/ar15_block5.glb';
+const BLOCK5_PARTS = ['body', 'block', 'spring', 'follower', 'case', 'tip'].map((n) => 'block5.' + n);
+/** Low enough to clear the magazine well, so the 5 rounds at the top show. */
+const BLOCK5_DROP = -0.85;
+
 type Props = {interjection: Interjection; ms: number; words: WordInterval[]; tokens: string[]};
 
 export const ease = (t: number) => {
@@ -135,10 +143,15 @@ export function FeaturesScene({interjection, ms, words, tokens}: Props) {
       ? [...[f.part, ...(f.carry ?? [])].map((part) => ({part, level, move: f.move, scaleY: f.scaleY})), ...(f.also ?? []).map((a) => ({...a, level}))]
       : [];
   });
+  const cutFeature = timed.find((f) => f.cut);
+  const cut = cutFeature ? ease((ms - cutFeature.at + 150) / 700) : 0;
+  const kit: RifleKit | null = cutFeature ? {partsUrl: BLOCK5_URL, nodes: cut > 0 ? BLOCK5_PARTS : [], hide: cut > 0 ? ['magazine'] : []} : null;
+  const offsets = cut > 0 ? Object.fromEntries(BLOCK5_PARTS.map((n) => [n, [0, BLOCK5_DROP * cut, 0] as [number, number, number]])) : undefined;
   const lowerAt = engineering ? phraseAt(tokens, words, 'lower receiver') : Infinity;
   const swapAt = engineering ? phraseAt(tokens, words, 'swapping the upper') : Infinity;
   const persistentLower = engineering ? ease((ms - lowerAt + 150) / 520) : 0;
   const focus: PartFocus[] = [
+    ...(cut > 0 ? [{part: 'magazine' as const, node: 'block5.body', level: cut}] : []),
     ...featureFocus.filter((part) => !(engineering && part.part === 'lower')),
     ...(persistentLower > 0 ? [{part: 'lower' as const, level: persistentLower}] : []),
   ];
@@ -158,6 +171,8 @@ export function FeaturesScene({interjection, ms, words, tokens}: Props) {
                 width={1150}
                 height={520}
                 upperSwap={upperSwap}
+                kit={kit}
+                offsets={offsets}
               />
             </Cell>
             <Column gap={12} grow>
@@ -175,6 +190,22 @@ export function FeaturesScene({interjection, ms, words, tokens}: Props) {
                   </Cell>
                 );
               })}
+              {cutFeature && (
+                <Cell id="magazine-cutaway" align="center">
+                  {/* Always mounted, so the model is ready. It takes no room until its turn. */}
+                  <div style={{width: 440, height: cut > 0 ? 352 : 0, overflow: 'hidden', opacity: cut}}>
+                    <div style={{display: 'grid', gridTemplateColumns: '140px 300px', height: 304}}>
+                      <div style={{display: 'grid', gridTemplateRows: '180px 1fr', paddingTop: 14}}>
+                        {['5 rounds', 'block'].map((label) => (
+                          <FitText key={label} scene="features" text={label} maxWidth={140} maxHeight={42} size={30} family="sans" weight={600} lineHeight={1.25} />
+                        ))}
+                      </div>
+                      <Rifle3D url={BLOCK5_URL} ms={ms} width={300} height={304} half={1} frame="width" />
+                    </div>
+                    <FitText scene="features" text="30-round body, blocked at 5" maxWidth={440} maxHeight={44} size={30} family="sans" weight={600} lineHeight={1.25} className="gold" />
+                  </div>
+                </Cell>
+              )}
             </Column>
           </Row>
         </Window>

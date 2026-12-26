@@ -744,6 +744,18 @@
       "by": "New line before the magazine and wounding line: an AR-15 bullet (2d1fe808, 39.2 s).",
       "at": "2026-12-25T18:43:23-05:00",
       "textHash": "a81e18c1"
+    },
+    "2b14c748-c1a8-4847-9e22-7bcb344e3579": {
+      "status": "done",
+      "by": "The line now opens \"Let's stop the tape right there.\" (1478fc92)",
+      "at": "2026-12-25T20:14:50-05:00",
+      "textHash": "215cc7bc"
+    },
+    "3feb03e9-a14b-42f1-a90e-008cad6c73b3": {
+      "status": "done",
+      "by": "30-round body with a block and 5 rounds, cut open (ar15_block5.glb). It starts at \"Both laws ban\".",
+      "at": "2026-12-25T20:14:51-05:00",
+      "textHash": "93e52322"
     }
   }
 }

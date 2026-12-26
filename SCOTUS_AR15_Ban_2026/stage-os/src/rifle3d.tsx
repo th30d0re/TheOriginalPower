@@ -69,6 +69,11 @@ const LINE = new Color('#e8c99b');
 const RED = new Color('#e05252');
 const ALTERNATE = new Color('#4fc3e8');
 const SHADE = new Color('#07090c');
+/** The parts of the cut-open 5-round magazine have their own colors. */
+const BLOCK5: Record<string, [string, number]> = {
+  block5body: ['#3a4048', 0.6], block5block: ['#3f9fd0', 0.8], block5spring: ['#c3cad2', 0], block5follower: ['#7d8590', 0.3],
+  block5case: ['#d0a548', 0.25], block5tip: ['#c4703f', 0.2],
+};
 /** Strength of the highlight. The armory uses the same number. */
 const GLOW = 0.14;
 
@@ -222,8 +227,9 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
       let muzzleRear = new Vector3();
       for (const mesh of meshes) {
         const name = (mesh.name || mesh.parent?.name || '').replace(/^mini_/, '');
-        const base = name.endsWith('wood') ? WOOD : BASE;
-        const part = adopt(mesh, base);
+        const own = BLOCK5[partKey(name)];
+        const base = own ? new Color(own[0]) : name.endsWith('wood') ? WOOD : BASE;
+        const part = adopt(mesh, base, 42, LINE, own?.[1]);
         if (name !== 'launcher') whole.union(new Box3().setFromObject(part.group));
         scene.add(part.group);
         parts.set(name, part);
@@ -247,7 +253,8 @@ export function Rifle3D({url, ms, focus = NO_FOCUS, width, height, half = 4.35, 
         for (const mesh of extraMeshes) {
           const name = mesh.name || mesh.parent?.name || '';
           const fin = partKey(name) === 'gripfin';
-          const part = fin ? adopt(mesh, FIN, 15, new Color('#fff4e2'), 0.95) : adopt(mesh, BASE);
+          const own = BLOCK5[partKey(name)];
+          const part = fin ? adopt(mesh, FIN, 15, new Color('#fff4e2'), 0.95) : own ? adopt(mesh, new Color(own[0]), 42, LINE, own[1]) : adopt(mesh, BASE);
           part.group.visible = false;
           scene.add(part.group);
           variants.set(partKey(name), {...part, replaces: partRole(name)});

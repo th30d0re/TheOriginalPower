@@ -288,7 +288,7 @@ export function StopTapeScene(props: SceneProps) {
                 <Cell id="pause-headline">
                   <FitHeadline
                     scene="stop-tape"
-                    text="Stop the tape right there."
+                    text="Let's stop the tape right there."
                     maxWidth={584}
                     maxHeight={96}
                     size={40}

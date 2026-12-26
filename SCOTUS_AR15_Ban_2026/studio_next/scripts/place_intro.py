@@ -30,7 +30,7 @@ for suffix, text, data, start, ws in (
     assert len(text.split()) == len(words[id])
     new.append({'id': id, 'file': f'{id}.wav', 'at': 0.0, 'text': text, 'duration': round(len(data) / size / rate, 2)})
 intro = [i for i in items if i['at'] == 0]
-kevlar = [i for i in intro if i['text'].startswith(('Stop the tape right there. Did you hear what Elizabeth', "Now let's read the two laws"))] + [new[0]]
+kevlar = [i for i in intro if i['text'].startswith(("Let's stop the tape right there. Did you hear what Elizabeth", "Now let's read the two laws"))] + [new[0]]
 opening = [new[1]] + [i for i in intro if i is not old and i not in kevlar]
 assert len(kevlar) == 3 and len(opening) == 13
 for i in opening: i['at'] = AFTER_CALL
