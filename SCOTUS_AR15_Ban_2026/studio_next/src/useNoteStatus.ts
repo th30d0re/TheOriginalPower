@@ -13,7 +13,8 @@ export function useNoteStatus() {
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const v: unknown = await r.json();
       if (validStatusFile(v)) {
-        setStatus(v);
+        // Keep the same object when nothing changed, so the page does not draw again for no reason.
+        setStatus((old) => (JSON.stringify(old) === JSON.stringify(v) ? old : v));
         setError(null);
       }
     } catch (e) {
@@ -23,10 +24,19 @@ export function useNoteStatus() {
 
   useEffect(() => {
     void reload();
-    // Pick up marks that tools/notes.py wrote while the page was open.
-    const onFocus = () => void reload();
-    window.addEventListener('focus', onFocus);
-    return () => window.removeEventListener('focus', onFocus);
+    // Pick up marks that scripts/notes.py wrote while the page was open.
+    // Focus events are rare in an embedded pane, so a visible page also checks on a timer.
+    const check = () => {
+      if (!document.hidden) void reload();
+    };
+    window.addEventListener('focus', check);
+    document.addEventListener('visibilitychange', check);
+    const timer = window.setInterval(check, 10_000);
+    return () => {
+      window.removeEventListener('focus', check);
+      document.removeEventListener('visibilitychange', check);
+      window.clearInterval(timer);
+    };
   }, [reload]);
 
   const setMark = useCallback(async (note: Note, mark: Omit<NoteMark, 'textHash' | 'at'> | null) => {
